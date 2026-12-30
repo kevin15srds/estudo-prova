@@ -1,0 +1,9 @@
+# Provas de terceiros com marca d'água / arquivos grandes (mantidos apenas localmente)
+04-provas-anteriores/
+06-pacotes-notebooklm/
+Edital-10-2026-IF-Sudeste-MG-Consolidado.pdf
+
+# Sistema / logs
+.DS_Store
+Thumbs.db
+*.log

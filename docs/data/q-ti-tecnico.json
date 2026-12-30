@@ -1,0 +1,932 @@
+[
+  {
+    "id": "tec-01",
+    "moduleId": "tec-hw-algoritmos",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Hardware — Hierarquia de memória",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Considerando velocidade de acesso (da mais rápida para a mais lenta) e volatilidade, assinale a alternativa CORRETA sobre memórias de computador:",
+    "options": {
+      "A": "Registradores > Cache L1/L2/L3 > RAM (voláteis) > SSD/HD (não voláteis).",
+      "B": "A memória ROM é tipicamente mais rápida que os registradores internos da CPU.",
+      "C": "Cache L3 fica sempre mais próxima dos núcleos que a Cache L1.",
+      "D": "SSD NVMe é mais rápido que a memória cache L1 do processador.",
+      "E": "A memória RAM mantém todos os dados gravados mesmo sem energia elétrica."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "A hierarquia clássica de velocidade vai dos Registradores (mais rápidos/menores/mais caros por bit), passando por Cache L1 → L2 → L3 e RAM (todas voláteis), até o armazenamento secundário não volátil (SSD/HD).",
+      "wrong": {
+        "B": "Registradores são o nível mais rápido de toda a arquitetura.",
+        "C": "L1 é a mais próxima e rápida; L3 é maior e compartilhada entre núcleos.",
+        "D": "SSD é ordens de magnitude mais lento que cache L1.",
+        "E": "RAM é volátil: perde o conteúdo ao desligar a energia."
+      },
+      "legalRef": "Hardware — Organização de computadores e memórias.",
+      "tip": "Subiu na pirâmide = mais rápido, menor capacidade, maior custo por bit."
+    }
+  },
+  {
+    "id": "tec-02",
+    "moduleId": "tec-hw-algoritmos",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Hardware — Periféricos e interfaces",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Assinale a alternativa que contém exclusivamente periféricos HÍBRIDOS (de entrada e saída simultaneamente):",
+    "options": {
+      "A": "Tela touchscreen, impressora multifuncional e headset.",
+      "B": "Monitor comum, caixa de som e projetor.",
+      "C": "Teclado, mouse e scanner.",
+      "D": "Pen drive, teclado e monitor comum.",
+      "E": "Microfone, webcam e plotter."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Tela sensível ao toque (exibe imagem + recebe toque), impressora multifuncional (imprime + digitaliza) e headset (fones + microfone) atuam tanto na entrada quanto na saída de dados.",
+      "wrong": {
+        "B": "Todos são apenas de saída.",
+        "C": "Todos são apenas de entrada.",
+        "D": "Teclado é entrada e monitor comum é saída.",
+        "E": "Microfone e webcam são entrada; plotter é saída."
+      },
+      "legalRef": "Hardware — Tipos de periféricos.",
+      "tip": "Classificação de periféricos é ponto garantido nas provas de Técnico em TI do Instituto ACCESS!"
+    }
+  },
+  {
+    "id": "tec-03",
+    "moduleId": "tec-hw-algoritmos",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Hardware — BIOS/UEFI e POST",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Ao ligar o computador, o firmware da placa-mãe executa um autoteste inicial para verificar processador, memória RAM, vídeo e teclado antes de carregar o sistema operacional. Esse procedimento é chamado de:",
+    "options": {
+      "A": "RAID 0.",
+      "B": "DHCP Discover.",
+      "C": "POST (Power-On Self-Test).",
+      "D": "SWAP.",
+      "E": "Hyper-Threading."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "O POST (Power-On Self-Test) é a rotina executada pela BIOS/UEFI na energização do equipamento para diagnosticar hardware essencial e sinalizar erros (bipes/LEDs) se necessário.",
+      "wrong": {
+        "A": "RAID 0 é striping de discos para desempenho sem redundância.",
+        "B": "DHCP Discover solicita endereço IP na rede.",
+        "D": "SWAP é memória virtual em disco gerenciada pelo SO.",
+        "E": "Hyper-Threading (SMT) duplica threads lógicas por núcleo físico."
+      },
+      "legalRef": "Organização e manutenção de computadores.",
+      "tip": "Ligou o PC: POST → identifica dispositivo de boot (UEFI/MBR/GPT) → bootloader → kernel do SO."
+    }
+  },
+  {
+    "id": "tec-04",
+    "moduleId": "tec-hw-algoritmos",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Álgebra booleana — Leis de De Morgan",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "De acordo com as Leis de De Morgan da álgebra booleana, a negação lógica da expressão ¬(A ∧ B) é logicamente equivalente a:",
+    "options": {
+      "A": "¬A ∧ ¬B",
+      "B": "A ∧ B",
+      "C": "A ∨ ¬B",
+      "D": "¬A ∧ B",
+      "E": "¬A ∨ ¬B"
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Primeira Lei de De Morgan: ¬(A ∧ B) ≡ ¬A ∨ ¬B. Segunda Lei: ¬(A ∨ B) ≡ ¬A ∧ ¬B. Nega-se cada termo e troca-se E por OU (ou OU por E).",
+      "wrong": {
+        "A": "É equivalente a ¬(A ∨ B), não a ¬(A ∧ B).",
+        "B": "Não houve negação.",
+        "C": "Mantém A sem negar.",
+        "D": "Mantém B sem negar e mantém ∧."
+      },
+      "legalRef": "Algoritmos e lógica — Álgebra booleana.",
+      "tip": "Macete De Morgan: 'quebra a barra, troca o sinal' (AND vira OR; OR vira AND)."
+    }
+  },
+  {
+    "id": "tec-05",
+    "moduleId": "tec-hw-algoritmos",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Estruturas de dados — Pilha vs. Fila",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Considere uma Pilha (LIFO) e uma Fila (FIFO) inicialmente vazias. Após inserir os elementos 10, 20 e 30 nessa ordem, e remover um elemento de cada estrutura, os valores removidos da Pilha e da Fila serão, respectivamente:",
+    "options": {
+      "A": "20 e 10.",
+      "B": "10 e 30.",
+      "C": "30 e 30.",
+      "D": "10 e 10.",
+      "E": "30 e 10."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Pilha é LIFO (Last-In, First-Out): o último inserido (30) sai primeiro. Fila é FIFO (First-In, First-Out): o primeiro inserido (10) sai primeiro.",
+      "wrong": {
+        "A": "20 está no meio das estruturas.",
+        "B": "Inverteu Pilha e Fila.",
+        "C": "Fila remove o mais antigo (10).",
+        "D": "Pilha remove o topo (30)."
+      },
+      "legalRef": "Estruturas de dados básicas — Pilhas e Filas.",
+      "tip": "Pilha de pratos (LIFO) · Fila de banco (FIFO)."
+    }
+  },
+  {
+    "id": "tec-06",
+    "moduleId": "tec-hw-algoritmos",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Algoritmos de busca — Busca binária",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Qual é a pré-condição obrigatória para aplicar o algoritmo de BUSCA BINÁRIA em um vetor (array) de n elementos, e qual sua complexidade de tempo no pior caso?",
+    "options": {
+      "A": "Vetor com número par de itens; O(n²).",
+      "B": "Vetor previamente ordenado; O(log n).",
+      "C": "Vetor vazio; O(1).",
+      "D": "Vetor contendo apenas strings; O(n log n).",
+      "E": "Vetor sem requisitos de ordem; O(n)."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "A busca binária divide o espaço de busca pela metade a cada comparação — exigindo vetor previamente ORDENADO e obtendo complexidade O(log n) no pior caso.",
+      "wrong": {
+        "A": "Funciona para tamanho par ou ímpar e não é quadrática.",
+        "C": "Não é útil nem condiz com a regra.",
+        "D": "Funciona para qualquer tipo comparável.",
+        "E": "Sem ordenação exige-se busca linear/sequencial O(n)."
+      },
+      "legalRef": "Algoritmos — Busca linear vs. binária.",
+      "tip": "No máximo log₂(n) + 1 comparações! Para 1.024 elementos ordenados, bastam cerca de 10–11 passos."
+    }
+  },
+  {
+    "id": "tec-07",
+    "moduleId": "tec-hw-algoritmos",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Recursão e rastreio",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Considere a função recursiva em pseudocódigo:\nfuncao f(n):\n  se n <= 1 entao retorne 1\n  senao retorne n * f(n - 1)\nQual é o valor retornado por f(5)?",
+    "options": {
+      "A": "60",
+      "B": "720",
+      "C": "24",
+      "D": "120",
+      "E": "15"
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "A função calcula o fatorial: 5 × f(4) = 5 × 4 × 3 × 2 × 1 = 120.",
+      "wrong": {
+        "A": "Falta multiplicar por 2.",
+        "B": "720 é f(6).",
+        "C": "24 é f(4).",
+        "E": "15 seria a soma 5+4+3+2+1."
+      },
+      "legalRef": "Algoritmos — Rastreio e recursão.",
+      "tip": "Sempre cheque o caso-base (n <= 1 retorna 1) para evitar recursão infinita (stack overflow)."
+    }
+  },
+  {
+    "id": "tec-08",
+    "moduleId": "tec-hw-algoritmos",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Estruturas — Árvores binárias",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Em uma Árvore Binária de Busca (BST), qual percurso (travessia) visita e imprime todos os nós em ORDEM CRESCENTE?",
+    "options": {
+      "A": "Pré-ordem (raiz, esquerda, direita).",
+      "B": "Em largura (BFS).",
+      "C": "Em-ordem / In-order (esquerda, raiz, direita).",
+      "D": "Reverso arbitrário.",
+      "E": "Pós-ordem (esquerda, direita, raiz)."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Em uma BST (menores à esquerda, maiores à direita), o percurso EM-ORDEM (esquerda → raiz → direita) produz sempre os valores em ordem crescente.",
+      "wrong": {
+        "A": "Pré-ordem visita a raiz primeiro (útil para serializar/clonar árvore).",
+        "B": "BFS percorre por nível (usando uma fila).",
+        "D": "Não garante ordenação.",
+        "E": "Pós-ordem visita a raiz por último (útil para remover/liberar nós)."
+      },
+      "legalRef": "Estruturas de Dados — Árvores binárias.",
+      "tip": "O nome diz onde fica a RAIZ: PRÉ = antes · EM = no meio (gera ordenado na BST!) · PÓS = depois."
+    }
+  },
+  {
+    "id": "tec-09",
+    "moduleId": "tec-hw-algoritmos",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Manutenção — Compartilhamento de periféricos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Em uma rede local Windows/Linux de um campus federal, o protocolo nativamente utilizado pelo Windows e pelo serviço Samba (Linux) para compartilhamento de arquivos e impressoras em rede é o:",
+    "options": {
+      "A": "ICMP.",
+      "B": "SNMP (porta UDP 161).",
+      "C": "SMB/CIFS (porta TCP 445).",
+      "D": "BGP (porta TCP 179).",
+      "E": "POP3 (porta TCP 110)."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "SMB (Server Message Block) / CIFS permite compartilhar arquivos e impressoras entre estações Windows e servidores Linux com Samba (porta TCP 445).",
+      "wrong": {
+        "A": "ICMP serve para diagnóstico/controle (ex.: ping).",
+        "B": "SNMP faz gerenciamento e monitoramento de dispositivos de rede.",
+        "D": "BGP é protocolo de roteamento entre sistemas autônomos.",
+        "E": "POP3 é protocolo de recebimento de e-mail."
+      },
+      "legalRef": "Manutenção e compartilhamento em rede de periféricos.",
+      "tip": "SMB/Samba = TCP 445. NFS = compartilhamento típico Linux/Unix (porta 2049). IPP = impressão via rede (631)."
+    }
+  },
+  {
+    "id": "tec-10",
+    "moduleId": "tec-ts-shell-web",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "TypeScript — Tipagem estática",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Sobre o TypeScript em relação ao JavaScript, assinale a alternativa CORRETA:",
+    "options": {
+      "A": "TypeScript impede o uso de funções e bibliotecas JavaScript existentes.",
+      "B": "Os navegadores executam código .ts diretamente sem compilação/transpilação.",
+      "C": "TypeScript é um superconjunto tipado (superset) de JavaScript que é transpilado para JavaScript antes da execução.",
+      "D": "No TypeScript, interfaces são convertidas em tabelas SQL.",
+      "E": "A tipagem do TypeScript ocorre obrigatoriamente apenas em tempo de execução no navegador."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "TypeScript adiciona tipagem estática opcional, interfaces e checagem em tempo de compilação sobre o JavaScript; o compilador (tsc) gera JavaScript puro (.js) que roda em navegadores ou Node.js.",
+      "wrong": {
+        "A": "É compatível com bibliotecas JS (frequentemente com definições @types).",
+        "B": "Navegadores nativamente executam JavaScript (os tipos do TS são apagados na transpilação).",
+        "D": "Interfaces TS nem existem no JS emitido.",
+        "E": "A checagem de tipos é estática (compile-time), não runtime."
+      },
+      "legalRef": "Linguagens de Programação — TypeScript.",
+      "tip": "Guarde: TypeScript = JS + tipagem estática verificada em compilação (erased at runtime)."
+    }
+  },
+  {
+    "id": "tec-11",
+    "moduleId": "tec-ts-shell-web",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Shell Script — Shebang e variáveis",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Em um Shell Script Bash no Linux, qual variável especial armazena o CÓDIGO DE SAÍDA (exit status) do último comando executado (onde 0 significa sucesso)?",
+    "options": {
+      "A": "$$",
+      "B": "$?",
+      "C": "$@",
+      "D": "$#",
+      "E": "$0"
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "$? retorna o status de saída do último comando executado: 0 indica sucesso e valores diferentes de 0 indicam erro.",
+      "wrong": {
+        "A": "$$ retorna o PID (identificador do processo) do próprio shell.",
+        "C": "$@ expande todos os argumentos posicionais.",
+        "D": "$# indica o número total de argumentos passados ao script.",
+        "E": "$0 contém o nome do script executado."
+      },
+      "legalRef": "Shell Script (Bash) — Variáveis especiais.",
+      "tip": "Quarteto Bash cobrado em prova: $? (exit status) · $# (qtd args) · $0 (nome script) · $$ (PID)."
+    }
+  },
+  {
+    "id": "tec-12",
+    "moduleId": "tec-ts-shell-web",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Shell Script — Redirecionamento",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No Bash, o comando 'backup.sh >> /var/log/backup.log 2>&1' realiza qual operação?",
+    "options": {
+      "A": "Apaga o arquivo /var/log/backup.log antes de gravar.",
+      "B": "Envia a saída apenas para a tela.",
+      "C": "Sobrescreve o log e descarta erros.",
+      "D": "Anexa (append) a saída padrão (stdout) ao arquivo de log e redireciona a saída de erro (stderr) para o mesmo destino.",
+      "E": "Executa backup.sh duas vezes seguidas."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "'>>' anexa stdout (descritor 1) ao final do arquivo sem apagar o conteúdo anterior; '2>&1' redireciona stderr (descritor 2) para onde stdout (1) estiver apontando.",
+      "wrong": {
+        "A": "Preserva todo o conteúdo existente.",
+        "B": "Ambas as saídas vão para o arquivo de log.",
+        "C": "Sobrescrever seria '>' (simples); descartar erros seria '2>/dev/null'.",
+        "E": "Executa apenas uma vez."
+      },
+      "legalRef": "Shell Script / Linux — Descritores e redirecionamento.",
+      "tip": "0 = stdin · 1 = stdout · 2 = stderr. '>' sobrescreve · '>>' anexa!"
+    }
+  },
+  {
+    "id": "tec-13",
+    "moduleId": "tec-ts-shell-web",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Servidor Web Nginx",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Qual diretiva principal dentro de um bloco 'location' do arquivo de configuração do Nginx transforma o servidor em um PROXY REVERSO encaminhando requisições HTTP para uma aplicação Spring Boot na porta 8080?",
+    "options": {
+      "A": "proxy_pass http://127.0.0.1:8080;",
+      "B": "DocumentRoot /var/8080;",
+      "C": "redirect_port 8080;",
+      "D": "iptables -A INPUT 8080;",
+      "E": "chmod 755 8080;"
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "proxy_pass define o protocolo e endereço do servidor upstream (back-end) para o qual o Nginx encaminha a requisição como proxy reverso.",
+      "wrong": {
+        "B": "DocumentRoot é diretiva do Apache HTTP Server.",
+        "C": "Diretiva inexistente no Nginx.",
+        "D": "iptables é comando de firewall Linux, não diretiva Nginx.",
+        "E": "chmod altera permissões de arquivo no Linux."
+      },
+      "legalRef": "Servidor Web — Noções do Nginx.",
+      "tip": "Para testar a sintaxe do Nginx antes de recarregar: 'nginx -t'!"
+    }
+  },
+  {
+    "id": "tec-14",
+    "moduleId": "tec-ts-shell-web",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "HTTP 1.1 vs. 2.0 vs. 3.0",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Uma inovação fundamental do protocolo HTTP/3 em comparação ao HTTP/1.1 e ao HTTP/2 é a substituição do protocolo de transporte TCP pelo:",
+    "options": {
+      "A": "QUIC (executado sobre UDP, com criptografia TLS 1.3 integrada).",
+      "B": "FTP passivo.",
+      "C": "ARP.",
+      "D": "ICMP.",
+      "E": "Telnet."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "O HTTP/3 usa o protocolo QUIC sobre UDP (reduzindo latência de handshake e eliminando head-of-line blocking na camada de transporte). HTTP/2 introduziu multiplexação binária sobre TCP.",
+      "wrong": {
+        "B": "FTP transfere arquivos.",
+        "C": "ARP resolve IP para MAC na rede local.",
+        "D": "ICMP é protocolo de controle/diagnóstico, não transporte web.",
+        "E": "Telnet é acesso remoto inseguro em texto claro."
+      },
+      "legalRef": "Protocolos Web — HTTP 1.1, 2.0 e 3.0.",
+      "tip": "HTTP/1.1 = texto sobre TCP · HTTP/2 = binário + multiplexação sobre TCP · HTTP/3 = QUIC sobre UDP!"
+    }
+  },
+  {
+    "id": "tec-15",
+    "moduleId": "tec-ts-shell-web",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Códigos de status HTTP",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Assinale a alternativa que relaciona corretamente o código de status HTTP ao seu significado oficial:",
+    "options": {
+      "A": "201 — Recurso não encontrado.",
+      "B": "500 — Redirecionamento permanente.",
+      "C": "404 — Erro interno do servidor.",
+      "D": "401 — Unauthorized (ausência ou falha de autenticação).",
+      "E": "301 — Proibido (autenticado, mas sem permissão)."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "401 Unauthorized indica que a requisição exige autenticação válida (falta login/token). Já 403 Forbidden indica usuário autenticado, porém sem permissão de acesso.",
+      "wrong": {
+        "A": "201 Created indica criação bem-sucedida de recurso.",
+        "B": "500 Internal Server Error é erro interno do servidor.",
+        "C": "404 Not Found indica recurso não encontrado (erro do cliente).",
+        "E": "301 Moved Permanently é redirecionamento permanente."
+      },
+      "legalRef": "Protocolo HTTP — Códigos de resposta.",
+      "tip": "Clássica de prova: 401 = não sei quem você é (autenticação). 403 = sei quem você é, mas não pode entrar (autorização)."
+    }
+  },
+  {
+    "id": "tec-16",
+    "moduleId": "tec-ts-shell-web",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "WebSocket vs. WebHook vs. Ajax",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Para construir um chat em tempo real ou painel ao vivo com comunicação bidirecional full-duplex persistente entre navegador e servidor sobre uma única conexão TCP, deve-se utilizar:",
+    "options": {
+      "A": "FTP.",
+      "B": "SMTP.",
+      "C": "WebHook.",
+      "D": "WebSocket.",
+      "E": "GET síncrono com reload da página."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "WebSocket (ws:// / wss://) inicia com um handshake HTTP (101 Switching Protocols) e mantém conexão persistente full-duplex, permitindo que cliente e servidor enviem mensagens a qualquer instante.",
+      "wrong": {
+        "A": "FTP transfere arquivos.",
+        "B": "SMTP envia e-mails.",
+        "C": "WebHook é uma chamada HTTP POST de callback disparada por um servidor para uma URL de outro sistema quando ocorre um evento.",
+        "E": "Causa alto overhead e não é tempo real bidirecional."
+      },
+      "legalRef": "Aplicações Web — Protocolos e comunicação assíncrona.",
+      "tip": "Full-duplex em tempo real = WebSocket. Notificação HTTP servidor→servidor por evento = WebHook."
+    }
+  },
+  {
+    "id": "tec-17",
+    "moduleId": "tec-ts-shell-web",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "JSF 2.2+ e JPA 2.0+",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No ecossistema Java EE, qual é o papel respectivo do JSF (JavaServer Faces) e da JPA (Java Persistence API)?",
+    "options": {
+      "A": "JSF é protocolo de rede; JPA substitui o DNS.",
+      "B": "JSF é um framework web MVC baseado em componentes de interface; JPA é a especificação de mapeamento objeto-relacional (ORM).",
+      "C": "JPA é usada apenas para arquivos CSS.",
+      "D": "Ambos são servidores de banco de dados.",
+      "E": "JSF faz mapeamento ORM; JPA desenha telas web."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "JSF (ex.: com Facelets/PrimeFaces) constrói interfaces web orientadas a componentes e ciclo de vida no servidor. JPA padroniza o ORM (implementada por Hibernate, EclipseLink etc.).",
+      "wrong": {
+        "A": "Não são protocolos de rede.",
+        "C": "Nada a ver com CSS.",
+        "D": "Não são SGBDs.",
+        "E": "Inverteu totalmente os papéis."
+      },
+      "legalRef": "Plataformas e frameworks — Java EE 7+, JSF 2.2+, JPA 2.0+.",
+      "tip": "Na JPA, lembre das anotações básicas: @Entity, @Id, @GeneratedValue, @ManyToOne, @OneToMany."
+    }
+  },
+  {
+    "id": "tec-18",
+    "moduleId": "tec-bd-so-redes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Banco de Dados — Triggers e Stored Procedures",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No contexto de SGBDs relacionais (SQL Server 2017+, PostgreSQL 12+, MySQL 8+), a principal diferença entre uma TRIGGER (gatilho) e uma STORED PROCEDURE é que:",
+    "options": {
+      "A": "Triggers substituem completamente chaves primárias.",
+      "B": "Triggers só podem ser chamadas manualmente pelo usuário.",
+      "C": "Stored procedures não aceitam parâmetros de entrada.",
+      "D": "MySQL 8 não suporta triggers.",
+      "E": "A trigger é disparada automaticamente em resposta a um evento de banco (ex.: INSERT, UPDATE, DELETE), enquanto a stored procedure é executada por invocação explícita."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "TRIGGER executa automaticamente (BEFORE/AFTER/INSTEAD OF) quando ocorre um evento DML (ou DDL em alguns SGBDs). STORED PROCEDURE é invocada explicitamente (ex.: CALL / EXEC).",
+      "wrong": {
+        "A": "Não substituem PKs.",
+        "B": "O oposto: trigger não é chamada diretamente.",
+        "C": "Stored procedures aceitam parâmetros IN, OUT e INOUT.",
+        "D": "MySQL 8, PostgreSQL e SQL Server suportam triggers."
+      },
+      "legalRef": "Bancos de Dados Relacionais — Triggers e Stored Procedures.",
+      "tip": "Automático por evento = TRIGGER. Chamado explicitamente = STORED PROCEDURE (ou FUNCTION)."
+    }
+  },
+  {
+    "id": "tec-19",
+    "moduleId": "tec-bd-so-redes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "SQL Server / MySQL — Consultas e recursos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "No MySQL 8.x, o motor de armazenamento padrão que oferece suporte completo a transações ACID, chaves estrangeiras e bloqueio em nível de linha (row-level locking) é o:",
+    "options": {
+      "A": "BLACKHOLE.",
+      "B": "CSV.",
+      "C": "MyISAM.",
+      "D": "InnoDB.",
+      "E": "MEMORY."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "InnoDB é o storage engine padrão do MySQL 8.x, oferecendo suporte a transações ACID, chaves estrangeiras (FK), recuperação de falhas e row-level locking.",
+      "wrong": {
+        "A": "BLACKHOLE descarta todos os dados gravados.",
+        "B": "CSV grava linhas em texto separado por vírgulas.",
+        "C": "MyISAM não suporta transações ACID nem chaves estrangeiras.",
+        "E": "MEMORY mantém dados apenas em RAM."
+      },
+      "legalRef": "MySQL 8.x — Storage Engines.",
+      "tip": "Pergunta recorrente em Técnico de TI: MyISAM (sem transação/FK) vs. InnoDB (padrão, ACID + FK)!"
+    }
+  },
+  {
+    "id": "tec-20",
+    "moduleId": "tec-bd-so-redes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Sistemas Operacionais — MBR vs. GPT",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No particionamento de discos rígidos/SSDs modernos, qual vantagem a tabela de partições GPT (GUID Partition Table) apresenta sobre o padrão legado MBR?",
+    "options": {
+      "A": "Só funciona em disquetes.",
+      "B": "Exige exclusivamente BIOS de 16 bits.",
+      "C": "Suporta discos muito maiores que 2 TB e até 128 partições primárias por padrão (no Windows), além de cópia de backup da tabela e CRC.",
+      "D": "Limita discos a no máximo 2 TB.",
+      "E": "Permite no máximo 4 partições primárias."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "GPT (padrão do UEFI) supera o limite de 2 TB e o limite de 4 partições primárias do MBR, suportando até 128 partições (no Windows) e mantendo cópia redundante com checksum CRC32.",
+      "wrong": {
+        "A": "É o padrão atual de discos HDD/SSD/NVMe.",
+        "B": "GPT associa-se ao UEFI (não à BIOS legada).",
+        "D": "Esse é o limite do MBR (endereçamento 32 bits).",
+        "E": "Esse é o limite do MBR."
+      },
+      "legalRef": "Sistemas Operacionais — Particionamento de discos.",
+      "tip": "MBR = legado, máx. 2 TB, máx. 4 partições primárias. GPT = UEFI, > 2 TB, 128 partições + redundância."
+    }
+  },
+  {
+    "id": "tec-21",
+    "moduleId": "tec-bd-so-redes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Linux — Permissões (chmod)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "No Linux, executar o comando 'chmod 750 script.sh' atribui quais permissões ao dono, ao grupo e aos outros usuários, respectivamente?",
+    "options": {
+      "A": "rwx / --- / r-x",
+      "B": "r-x / rwx / --x",
+      "C": "rw- / r-- / ---",
+      "D": "rwx / r-x / ---",
+      "E": "rwx / rw- / r-x"
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "No modo octal: r=4, w=2, x=1. Logo: 7 = 4+2+1 (rwx) para o dono; 5 = 4+0+1 (r-x) para o grupo; 0 = 0 (---) para outros.",
+      "wrong": {
+        "A": "Corresponderia a 705.",
+        "B": "Corresponderia a 571.",
+        "C": "Corresponderia a 640.",
+        "E": "Corresponderia a 765."
+      },
+      "legalRef": "Administração Linux — Permissões de arquivos.",
+      "tip": "Sempre some: r=4, w=2, x=1. E lembre: 'chown' muda dono/grupo!"
+    }
+  },
+  {
+    "id": "tec-22",
+    "moduleId": "tec-bd-so-redes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Linux — Contas de usuários e comandos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Em sistemas Linux modernos, em qual arquivo ficam armazenados os hashes das senhas dos usuários locais (acessível apenas ao root por segurança)?",
+    "options": {
+      "A": "/etc/passwd",
+      "B": "/var/log/auth",
+      "C": "/etc/hosts",
+      "D": "/etc/fstab",
+      "E": "/etc/shadow"
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "/etc/shadow guarda os hashes das senhas e políticas de expiração com permissão restrita ao root. /etc/passwd é legível por todos e exibe apenas 'x' no campo da senha.",
+      "wrong": {
+        "A": "/etc/passwd guarda metadados da conta (UID, GID, home, shell), não o hash real.",
+        "B": "Logs de autenticação não são o banco de hashes.",
+        "C": "/etc/hosts faz resolução estática de nomes para IPs.",
+        "D": "/etc/fstab define pontos de montagem de sistemas de arquivos no boot."
+      },
+      "legalRef": "Sistemas Operacionais Linux — Contas e segurança.",
+      "tip": "passwd = dados públicos da conta ('x'). shadow = sombra/secreto (hashes reais!)."
+    }
+  },
+  {
+    "id": "tec-23",
+    "moduleId": "tec-bd-so-redes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Redes — Modelo OSI e portas TCP/IP",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "No modelo de referência OSI e na pilha TCP/IP, os protocolos DNS, SSH, SNMP e DHCP pertencem à camada de:",
+    "options": {
+      "A": "Transporte.",
+      "B": "Aplicação.",
+      "C": "Física.",
+      "D": "Rede.",
+      "E": "Enlace."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "DNS (53), SSH (22), SNMP (161/162) e DHCP (67/68) são todos protocolos da camada de APLICAÇÃO na arquitetura TCP/IP.",
+      "wrong": {
+        "A": "Transporte opera com segmentos/datagramas (TCP e UDP).",
+        "C": "Física trata de sinais elétricos/ópticos e bits.",
+        "D": "Rede opera com pacotes/IP (IPv4, IPv6, ICMP).",
+        "E": "Enlace opera com quadros/MAC (Ethernet, Wi-Fi, ARP)."
+      },
+      "legalRef": "Redes de Computadores — OSI e TCP/IP.",
+      "tip": "Decore as portas clássicas: FTP(20/21), SSH(22), Telnet(23), SMTP(25), DNS(53), DHCP(67/68), HTTP(80), LDAP(389), HTTPS(443), SNMP(161/162)."
+    }
+  },
+  {
+    "id": "tec-24",
+    "moduleId": "tec-bd-so-redes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Redes — IPv4 vs. IPv6",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Em relação ao endereçamento IPv6, é CORRETO afirmar que cada endereço possui:",
+    "options": {
+      "A": "48 bits idênticos ao endereço MAC.",
+      "B": "32 bits representados em 4 octetos decimais.",
+      "C": "64 bits representados em octal.",
+      "D": "128 bytes e exige obrigatoriamente NAT.",
+      "E": "128 bits representados em 8 blocos hexadecimais separados por dois-pontos (:)."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Endereços IPv6 têm 128 bits (contra 32 bits do IPv4), escritos em 8 grupos de 16 bits em hexadecimal separados por ':' (ex.: 2001:db8::1).",
+      "wrong": {
+        "A": "48 bits é o tamanho do endereço físico MAC.",
+        "B": "Descreve o IPv4.",
+        "C": "64 bits é normalmente o tamanho do prefixo de sub-rede (/64) ou sufixo, não do endereço inteiro.",
+        "D": "São 128 BITS (16 bytes), e o IPv6 dispensa NAT na maioria dos cenários."
+      },
+      "legalRef": "Redes — Endereçamento IPv4 e IPv6.",
+      "tip": "No IPv6 NÃO existe endereço de broadcast (usa-se multicast) e '::1' é o loopback (equivalente ao 127.0.0.1)."
+    }
+  },
+  {
+    "id": "tec-25",
+    "moduleId": "tec-bd-so-redes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Redes — VLAN (IEEE 802.1Q)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "O principal benefício técnico de implementar VLANs (Redes Locais Virtuais, padrão IEEE 802.1Q) nos switches de um campus é:",
+    "options": {
+      "A": "Unificar todos os setores em um único domínio de broadcast gigante.",
+      "B": "Eliminar a camada física.",
+      "C": "Substituir totalmente a necessidade de roteadores para comunicação entre sub-redes.",
+      "D": "Segmentar logicamente a rede em múltiplos domínios de broadcast isolados, aumentando segurança e desempenho.",
+      "E": "Aumentar o alcance físico do cabo UTP para 500 metros."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "VLANs (802.1Q) dividem logicamente um ou mais switches físicos em domínios de broadcast independentes, reduzindo tráfego desnecessário e isolando departamentos (ex.: servidores, alunos, administrativo).",
+      "wrong": {
+        "A": "Faz exatamente o oposto: divide o domínio de broadcast.",
+        "B": "Opera na camada 2 (enlace).",
+        "C": "Comunicação ENTRE VLANs distintas continua exigindo roteamento (Layer 3 / switch L3 / router-on-a-stick).",
+        "E": "Não altera o limite físico de 100 m do cabo Ethernet UTP."
+      },
+      "legalRef": "Redes locais — VLAN (IEEE 802.1Q).",
+      "tip": "Porta de acesso (access) = 1 VLAN (untagged). Porta tronco (trunk) = várias VLANs com tag 802.1Q!"
+    }
+  },
+  {
+    "id": "tec-26",
+    "moduleId": "tec-bd-so-redes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Segurança de Redes — iptables",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "No firewall Linux iptables, para permitir o tráfego de entrada SSH (porta TCP 22) destinado ao próprio servidor local, qual chain padrão da tabela 'filter' e qual alvo devem ser usados?",
+    "options": {
+      "A": "POSTROUTING e DENY.",
+      "B": "PREROUTING e MASQUERADE.",
+      "C": "OUTPUT e DROP.",
+      "D": "FORWARD e REJECT.",
+      "E": "INPUT e ACCEPT."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Tráfego destinado ao próprio host entra pela chain INPUT da tabela filter; para permitir usa-se o alvo -j ACCEPT. Ex.: iptables -A INPUT -p tcp --dport 22 -j ACCEPT.",
+      "wrong": {
+        "A": "POSTROUTING é para saída NAT, e DENY não é alvo padrão do iptables.",
+        "B": "PREROUTING/MASQUERADE pertencem à tabela nat.",
+        "C": "OUTPUT é para pacotes gerados pelo próprio host; DROP descarta.",
+        "D": "FORWARD é para pacotes roteados através do host para outro destino."
+      },
+      "legalRef": "Segurança em Redes — Firewall e iptables.",
+      "tip": "3 chains da tabela filter: INPUT (para mim) · OUTPUT (sai de mim) · FORWARD (passa por mim)."
+    }
+  },
+  {
+    "id": "tec-27",
+    "moduleId": "tec-seg-normas",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Marco Civil da Internet (Lei nº 12.965/2014)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "De acordo com o Marco Civil da Internet (Lei nº 12.965/2014), os prazos mínimos de guarda sigilosa pelos provedores dos registros de CONEXÃO e dos registros de ACESSO a aplicações de internet são, respectivamente:",
+    "options": {
+      "A": "5 anos e 5 anos.",
+      "B": "6 meses e 1 ano.",
+      "C": "2 anos e 1 ano.",
+      "D": "1 ano e 6 meses.",
+      "E": "30 dias e 90 dias."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "Art. 13 (registros de CONEXÃO — provedor de conexão): guarda por 1 ANO. Art. 15 (registros de ACESSO a aplicações — provedor de aplicações): guarda por 6 MESES.",
+      "wrong": {
+        "A": "Prazos inexistentes.",
+        "B": "Inverteu os dois prazos (pegadinha mais clássica da Lei 12.965!).",
+        "C": "Prazos inexistentes.",
+        "E": "Prazos inexistentes."
+      },
+      "legalRef": "Lei nº 12.965/2014 (Marco Civil), arts. 13 e 15.",
+      "tip": "Macete: Conexão (mais longo, base da internet) = 1 ANO. Aplicação (mais curto) = 6 MESES. Em ordem alfabética: A (Aplicação = 6m) vem antes de C (Conexão = 1a)!"
+    }
+  },
+  {
+    "id": "tec-28",
+    "moduleId": "tec-seg-normas",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "Marco Civil — Neutralidade da rede",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Segundo o princípio da neutralidade de rede previsto no art. 9º do Marco Civil da Internet, o responsável pela transmissão, comutação ou roteamento tem o dever de:",
+    "options": {
+      "A": "Armazenar o conteúdo completo das mensagens privadas por 5 anos.",
+      "B": "Bloquear tráfego criptografado HTTPS por padrão.",
+      "C": "Priorizar pacotes pagos por grandes plataformas de streaming.",
+      "D": "Tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicação.",
+      "E": "Reduzir a velocidade de concorrentes comerciais."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "Art. 9º: a neutralidade impõe tratamento isonômico de pacotes de dados, vedando discriminação/degradação, salvo requisitos técnicos indispensáveis ou priorização de serviços de emergência.",
+      "wrong": {
+        "A": "Viola a privacidade e o art. 10/14 do Marco Civil.",
+        "B": "Não há proibição de HTTPS.",
+        "C": "É exatamente a prática proibida pela neutralidade.",
+        "E": "Viola frontalmente o art. 9º."
+      },
+      "legalRef": "Lei nº 12.965/2014, art. 9º.",
+      "tip": "Neutralidade de rede = pacote é pacote (tratamento isonômico), salvo emergência ou requisito técnico indispensável."
+    }
+  },
+  {
+    "id": "tec-29",
+    "moduleId": "tec-seg-normas",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "GDPR vs. LGPD",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Sobre o GDPR (General Data Protection Regulation, regulamento europeu que inspirou a LGPD), assinale a alternativa CORRETA:",
+    "options": {
+      "A": "Não prevê sanções financeiras por vazamento de dados.",
+      "B": "Não contempla o direito à portabilidade dos dados.",
+      "C": "Possui efeito extraterritorial, aplicando-se também a organizações fora da UE que ofereçam bens/serviços ou monitorem o comportamento de titulares na UE.",
+      "D": "Aplica-se apenas a empresas sediadas fisicamente na União Europeia.",
+      "E": "Dispensa base legal para tratar dados sensíveis."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "O GDPR (Regulamento UE 2016/679) tem alcance extraterritorial: protege titulares localizados na União Europeia mesmo quando o controlador/operador está em outro país.",
+      "wrong": {
+        "A": "Prevê multas elevadas (até 20 milhões de euros ou 4% do faturamento global anual).",
+        "B": "Portabilidade é um direito expresso no GDPR (art. 20).",
+        "D": "Empresas brasileiras que atendem cidadãos na UE também podem estar sujeitas.",
+        "E": "Dados especiais/sensíveis têm restrições ainda mais rígidas."
+      },
+      "legalRef": "GDPR (UE 2016/679) — Escopo e princípios.",
+      "tip": "Prazo clássico de notificação de violação no GDPR = 72 horas à autoridade supervisora!"
+    }
+  },
+  {
+    "id": "tec-30",
+    "moduleId": "tec-seg-normas",
+    "area": "especificos",
+    "cargos": [
+      "tecnico"
+    ],
+    "topic": "ISO/IEC 27005 e ABNT NBR 15999",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa que associa corretamente as normas técnicas citadas no edital aos seus respectivos objetivos:",
+    "options": {
+      "A": "ISO/IEC 27005 substitui integralmente a ISO/IEC 27001.",
+      "B": "ISO/IEC 27005 → cabeamento estruturado; NBR 15999 → programação orientada a objetos.",
+      "C": "ISO/IEC 27005 → testes de unidade; NBR 15999 → modelagem UML.",
+      "D": "Ambas regulam apenas compras públicas.",
+      "E": "ISO/IEC 27005 → gestão de riscos de segurança da informação; NBR 15999 → gestão de continuidade de negócios (posteriormente sucedida pela ISO 22301)."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "A ISO/IEC 27005 fornece diretrizes para o processo de Gestão de Riscos de Segurança da Informação (identificação, análise, avaliação, tratamento). A ABNT NBR 15999 (baseada na BS 25999) trata da Gestão de Continuidade de Negócios (GCN), sucedida pela família ISO 22301.",
+      "wrong": {
+        "A": "A 27005 complementa a 27001 especificando a gestão de riscos.",
+        "B": "Não tratam de cabeamento nem de POO.",
+        "C": "Não tratam de testes nem de UML.",
+        "D": "Não regulam licitações."
+      },
+      "legalRef": "Normas ABNT NBR ISO/IEC 27005 e 15999.",
+      "tip": "Decore o trio numérico: 27001 (SGSI) · 27002 (Controles) · 27005 (Riscos) · 15999/22301 (Continuidade de Negócios)!"
+    }
+  }
+]

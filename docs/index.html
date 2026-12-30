@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch (_) {}
+  </script>
+  <meta name="theme-color" content="#15803d">
+  <meta name="description" content="App de repetição espaçada (SM-2) e trilha modular focado exclusivamente no Edital nº 10/2026 do IF Sudeste MG (Técnico em TI e Analista de TI – Desenvolvimento de Sistemas).">
+  <title>IF Sudeste MG Quest — TI 2026/2027</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="apple-touch-icon" href="./icons/icon.svg">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="./icons/icon.svg" alt="" width="34" height="34">
+        <div>
+          <h1 class="brand-title">IF Sudeste MG Quest</h1>
+          <p class="brand-sub">Edital nº 10/2026 · Instituto ACCESS</p>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <label class="sr-only" for="cargo-filter">Perfil de cargo</label>
+        <select id="cargo-filter" class="cargo-select" aria-label="Selecionar cargo alvo">
+          <option value="ambos">Ambos (2 em 1)</option>
+          <option value="tecnico">Só Técnico em TI</option>
+          <option value="analista">Só Analista Dev</option>
+        </select>
+
+        <span class="stat-pill" id="streak-pill" title="Dias seguidos estudando">🔥 0</span>
+        <span class="stat-pill" id="xp-pill" title="Pontos de estudo (XP)">⭐ 0</span>
+
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Alternar tema claro ou escuro" title="Alternar tema">
+          <span class="theme-icon-light" aria-hidden="true">🌙</span>
+          <span class="theme-icon-dark" aria-hidden="true">☀️</span>
+          <span class="sr-only theme-icon-light">Mudar para tema escuro</span>
+          <span class="sr-only theme-icon-dark">Mudar para tema claro</span>
+        </button>
+
+        <button type="button" id="backup-open-btn" class="icon-btn" aria-label="Backup e sincronização" title="Exportar / Importar progresso">
+          <span aria-hidden="true">☁️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar" aria-label="Navegação principal">
+    <div class="nav-inner">
+      <button type="button" class="nav-tab" data-view="trilha" aria-current="page">
+        <span class="nav-ico" aria-hidden="true">🗺️</span>
+        <span>Trilha</span>
+      </button>
+      <button type="button" class="nav-tab" data-view="revisar">
+        <span class="nav-ico" aria-hidden="true">🔁</span>
+        <span>Revisar</span>
+        <span class="nav-badge brand" id="badge-due" hidden>0</span>
+      </button>
+      <button type="button" class="nav-tab" data-view="erros">
+        <span class="nav-ico" aria-hidden="true">📕</span>
+        <span>Erros</span>
+        <span class="nav-badge" id="badge-mistakes" hidden>0</span>
+      </button>
+      <button type="button" class="nav-tab" data-view="simulado">
+        <span class="nav-ico" aria-hidden="true">⏱️</span>
+        <span>Simulado</span>
+      </button>
+      <button type="button" class="nav-tab" data-view="progresso">
+        <span class="nav-ico" aria-hidden="true">📊</span>
+        <span>Progresso</span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="app-main" class="app-main" tabindex="-1">
+    <div class="empty-state">
+      <div class="emoji">⏳</div>
+      <h3>Carregando banco de questões...</h3>
+      <p>Preparando a trilha do Edital nº 10/2026.</p>
+    </div>
+  </main>
+
+  <dialog id="backup-dialog" closedby="any" aria-labelledby="backup-title">
+    <div class="dialog-head">
+      <h2 id="backup-title">Backup &amp; Sincronização (PC ↔ Celular)</h2>
+      <form method="dialog">
+        <button type="submit" class="icon-btn" aria-label="Fechar">✕</button>
+      </form>
+    </div>
+    <div class="dialog-stack">
+      <p style="margin:0;font-size:0.88rem;color:var(--muted);">
+        Seu progresso fica salvo offline neste navegador. Para continuar no celular ou no PC, exporte o arquivo JSON e importe no outro dispositivo.
+      </p>
+
+      <div class="field">
+        <label for="session-size-select">Tamanho padrão da sessão (anti-burnout)</label>
+        <select id="session-size-select">
+          <option value="5">5 questões (microsessão ~5 min)</option>
+          <option value="10">10 questões (padrão ~12 min)</option>
+          <option value="15">15 questões (intensiva ~18 min)</option>
+        </select>
+      </div>
+
+      <button type="button" id="btn-export-json" class="btn btn-primary" autofocus>
+        ⬇️ Exportar progresso (.json)
+      </button>
+
+      <div class="field">
+        <label for="import-file-input">Importar backup (.json)</label>
+        <input type="file" id="import-file-input" accept="application/json,.json">
+      </div>
+
+      <hr style="border:0;border-top:1px solid var(--border);margin:4px 0;">
+
+      <button type="button" id="btn-reset-progress" class="btn btn-danger">
+        🗑️ Zerar todo o progresso
+      </button>
+    </div>
+  </dialog>
+
+  <dialog id="simulado-dialog" closedby="any" aria-labelledby="simulado-title">
+    <div class="dialog-head">
+      <h2 id="simulado-title">Configurar Simulado (Quadro 6)</h2>
+      <form method="dialog">
+        <button type="submit" class="icon-btn" aria-label="Fechar">✕</button>
+      </form>
+    </div>
+    <form id="simulado-form" class="dialog-stack">
+      <p style="margin:0;font-size:0.86rem;color:var(--muted);">
+        A prova real tem pesos <strong>Português × 2,0</strong>, <strong>Legislação × 1,0</strong> e <strong>Específicos × 2,0</strong>. A nota final é escalada para 100 pontos e verifica o corte oficial (≥ 60 pts e ≥ 1 acerto em cada área).
+      </p>
+      <div class="field">
+        <label for="sim-cargo">Cargo do simulado</label>
+        <select id="sim-cargo" required>
+          <option value="tecnico">Técnico em Tecnologia da Informação (Manhã)</option>
+          <option value="analista">Analista de TI – Desenvolvimento de Sistemas (Tarde)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sim-size">Quantidade de questões</label>
+        <select id="sim-size" required>
+          <option value="20">Mini-simulado — 20 questões (3 PT · 7 LEG · 10 ESP)</option>
+          <option value="30" selected>Simulado padrão — 30 questões (5 PT · 10 LEG · 15 ESP)</option>
+          <option value="60">Simulado completo — 60 questões (10 PT · 20 LEG · 30 ESP)</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary" autofocus>Iniciar Simulado</button>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

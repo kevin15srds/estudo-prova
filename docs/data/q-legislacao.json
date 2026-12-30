@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "leg-01",
+    "moduleId": "leg-fundamentos",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Organização da Administração Pública",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "O Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais (IF Sudeste MG) integra a Administração Pública Federal Indireta com natureza jurídica de:",
+    "options": {
+      "A": "Autarquia.",
+      "B": "Sociedade de economia mista.",
+      "C": "Órgão público da administração direta.",
+      "D": "Fundação pública de direito privado.",
+      "E": "Empresa pública."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Nos termos da Lei nº 11.892/2008 (art. 2º), os Institutos Federais são instituições de natureza jurídica de AUTARQUIA, detentores de autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar.",
+      "wrong": {
+        "B": "Sociedades de economia mista têm capital misto e forma de S/A (ex.: Banco do Brasil, Petrobras).",
+        "C": "Órgãos não têm personalidade jurídica própria (ex.: ministérios, secretarias).",
+        "D": "Fundações públicas têm patrimônio personalizado para fins específicos (ex.: IBGE, Funai); IFs são autarquias.",
+        "E": "Empresas públicas têm capital 100% público e regime de direito privado (ex.: Correios, Caixa)."
+      },
+      "legalRef": "CF/88, art. 37, XIX · Lei nº 11.892/2008, art. 2º.",
+      "tip": "IFs e Universidades Federais = Autarquias (criadas por lei específica, personalidade jurídica de direito público)."
+    }
+  },
+  {
+    "id": "leg-02",
+    "moduleId": "leg-fundamentos",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Princípios constitucionais (LIMPE)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Determinado gestor público determinou a inserção de seu nome e fotografia pessoal em banners oficiais divulgando a inauguração de um laboratório financiado com recursos públicos. Essa conduta viola diretamente o princípio constitucional da:",
+    "options": {
+      "A": "Continuidade do serviço público.",
+      "B": "Hierarquia.",
+      "C": "Eficiência.",
+      "D": "Impessoalidade.",
+      "E": "Autotutela."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "O art. 37, § 1º, da CF/88 proíbe nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores em publicidade oficial — vedação decorrente direta do princípio da IMPESSOALIDADE.",
+      "wrong": {
+        "A": "Continuidade impede a interrupção injustificada de serviços essenciais.",
+        "B": "Hierarquia organiza graus de subordinação interna.",
+        "C": "Eficiência trata de economicidade, qualidade e rendimento na gestão.",
+        "E": "Autotutela é o poder-dever de anular atos ilegais e revogar atos inconvenientes."
+      },
+      "legalRef": "CF/88, art. 37, caput e § 1º.",
+      "tip": "Publicidade oficial só pode ter caráter educativo, informativo ou de orientação social — nunca promoção pessoal."
+    }
+  },
+  {
+    "id": "leg-03",
+    "moduleId": "leg-fundamentos",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Desconcentração vs. Descentralização",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "A distribuição interna de competências entre órgãos de uma mesma pessoa jurídica (como a criação de uma Diretoria de TI dentro de um campus) denomina-se:",
+    "options": {
+      "A": "Concessão administrativa.",
+      "B": "Privatização.",
+      "C": "Desconcentração administrativa.",
+      "D": "Descentralização por delegação.",
+      "E": "Descentralização por outorga."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Na DESCONCENTRAÇÃO, uma única pessoa jurídica distribui competências internamente criando ÓRGÃOS subordinados hierarquicamente (mesma pessoa jurídica).",
+      "wrong": {
+        "A": "Concessão é modalidade de descentralização por colaboração com o setor privado.",
+        "B": "Privatização aliena controle acionário ou transfere atividade econômica ao setor privado.",
+        "D": "Delegação transfere apenas execução (não titularidade) a particulares por contrato/ato (ex.: concessão).",
+        "E": "Outorga transfere titularidade e execução para outra pessoa jurídica de direito público (ex.: criação de autarquia)."
+      },
+      "legalRef": "Fundamentos da Administração Pública — Organização Administrativa.",
+      "tip": "Macete infalível: desCOncentração = Cria Órgãos (1 pessoa jurídica, tem hierarquia). desCEntralização = Cria Entidades (2 pessoas jurídicas, sem hierarquia)."
+    }
+  },
+  {
+    "id": "leg-04",
+    "moduleId": "leg-fundamentos",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Poderes administrativos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "A aplicação de penalidade administrativa (como advertência ou suspensão) a um servidor público após regular processo administrativo decorre do exercício do poder:",
+    "options": {
+      "A": "Regulamentar.",
+      "B": "Vinculado ao legislativo.",
+      "C": "Constituinte derivado.",
+      "D": "De polícia.",
+      "E": "Disciplinar."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "O poder DISCIPLINAR permite à Administração apurar infrações e aplicar penalidades a servidores públicos e a particulares sujeitos à disciplina interna (como empresas contratadas).",
+      "wrong": {
+        "A": "Poder regulamentar (normativo) expede decretos e regulamentos para fiel execução da lei.",
+        "B": "Não existe essa espécie de poder administrativo.",
+        "C": "Poder constituinte derivado refere-se à reforma da Constituição Federal.",
+        "D": "Poder de polícia restringe direitos e atividades de particulares em geral (sem vínculo especial) em prol do interesse coletivo."
+      },
+      "legalRef": "Fundamentos da Administração Pública — Poderes administrativos.",
+      "tip": "Punição a servidor ou empresa contratada (vínculo especial) = Poder DISCIPLINAR. Multa/interdição a restaurante ou trânsito (vínculo geral) = Poder de POLÍCIA."
+    }
+  },
+  {
+    "id": "leg-05",
+    "moduleId": "leg-fundamentos",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Atos administrativos — Elementos (COFIFOMOB)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Sobre os requisitos (elementos) do ato administrativo — competência, finalidade, forma, motivo e objeto — é correto afirmar que, nos atos DISCRICIONÁRIOS:",
+    "options": {
+      "A": "Todos os cinco elementos são livremente escolhidos pelo gestor.",
+      "B": "Competência, finalidade e forma são sempre vinculados; motivo e objeto admitem margem de discricionariedade.",
+      "C": "A forma pode ser sempre dispensada por conveniência.",
+      "D": "Motivo e finalidade são sempre discricionários.",
+      "E": "Apenas o objeto é vinculado à lei."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "No clássico mnemônico COFIFOMOB, Competência, Finalidade e Forma são, em regra, elementos VINCULADOS tanto em atos vinculados quanto em discricionários. O mérito administrativo (conveniência e oportunidade) reside no MOTIVO e no OBJETO.",
+      "wrong": {
+        "A": "Nenhum ato é totalmente livre; a competência e a finalidade nunca são discricionárias.",
+        "C": "A forma legal é requisito de validade e não pode ser afastada por mera conveniência.",
+        "D": "A finalidade é sempre vinculada ao interesse público.",
+        "E": "O objeto integra o mérito nos atos discricionários."
+      },
+      "legalRef": "Atos administrativos — Requisitos de validade (Lei nº 4.717/1965, art. 2º).",
+      "tip": "CO-FI-FO = vinculados; M-OB = admitem discricionariedade (mérito administrativo)."
+    }
+  },
+  {
+    "id": "leg-06",
+    "moduleId": "leg-fundamentos",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Atos administrativos — Atributos (PATI)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "O atributo pelo qual a Administração Pública pode impor unilateralmente obrigações a terceiros, independentemente da concordância do destinatário, é a:",
+    "options": {
+      "A": "Tipicidade.",
+      "B": "Imperatividade.",
+      "C": "Exigibilidade judicial.",
+      "D": "Autoexecutoriedade.",
+      "E": "Presunção de legitimidade."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "IMPERATIVIDADE (ou poder extroverso) é a capacidade de constituir obrigações a terceiros unilateralmente, sem precisar de consentimento prévio.",
+      "wrong": {
+        "A": "Tipicidade exige que o ato corresponda a figura previamente definida em lei.",
+        "C": "Não é atributo clássico dos atos administrativos.",
+        "D": "Autoexecutoriedade permite executar materialmente o ato sem prévia autorização judicial (nem todo ato possui!).",
+        "E": "Presunção de legitimidade/veracidade assume (relativamente — juris tantum) que o ato nasceu conforme a lei e com fatos verdadeiros."
+      },
+      "legalRef": "Atos administrativos — Atributos (PATI).",
+      "tip": "Atenção: cobrança de multa em dinheiro NÃO goza de autoexecutoriedade (se não pagar, vai à execução fiscal judicial)."
+    }
+  },
+  {
+    "id": "leg-07",
+    "moduleId": "leg-fundamentos",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Anulação vs. Revogação",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "De acordo com a Súmula nº 473 do STF e a Lei nº 9.784/1999, sobre a extinção dos atos administrativos, assinale a alternativa CORRETA:",
+    "options": {
+      "A": "A anulação pode ser realizada apenas pelo Poder Judiciário.",
+      "B": "O Poder Judiciário pode revogar atos discricionários da Administração por discordar do mérito.",
+      "C": "A revogação atinge atos já consumados e direitos adquiridos.",
+      "D": "A anulação incide sobre atos ilegais com efeitos, em regra, ex tunc; a revogação incide sobre atos válidos inconvenientes/inoportunos com efeitos ex nunc.",
+      "E": "A revogação incide sobre atos ilegais e produz efeitos retroativos (ex tunc)."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "ANULAÇÃO (ilegalidade) desfaz o ato desde a origem (ex tunc), podendo ser feita pela própria Administração (autotutela) ou pelo Judiciário. REVOGAÇÃO (mérito: conveniência/oportunidade) é exclusiva da Administração e vale daqui para frente (ex nunc), respeitando direitos adquiridos.",
+      "wrong": {
+        "A": "A Administração também deve anular seus próprios atos ilegais (autotutela).",
+        "B": "O Judiciário não revoga mérito de ato de outro Poder — só controla legalidade.",
+        "C": "Atos consumados e direitos adquiridos são insuscetíveis de revogação.",
+        "E": "Inverte completamente os conceitos e os efeitos."
+      },
+      "legalRef": "Súmula STF nº 473 · Lei nº 9.784/1999, art. 53.",
+      "tip": "Macete: Anulação = tUnC (volta no tempo, 't' = 'total'); Revogação = NuNc (não volta, 'n' = 'nunca retroage')."
+    }
+  },
+  {
+    "id": "leg-08",
+    "moduleId": "leg-fundamentos",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Controle e Tribunais de Contas",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "O controle exercido pelo Congresso Nacional com o auxílio do Tribunal de Contas da União (TCU) sobre a Administração Federal classifica-se como controle:",
+    "options": {
+      "A": "Interno e exclusivamente prévio.",
+      "B": "Hierárquico interno.",
+      "C": "Externo, contábil, financeiro, orçamentário, operacional e patrimonial.",
+      "D": "Apenas de mérito político, vedada análise de legalidade.",
+      "E": "Jurisdicional definitivo, pois o TCU integra o Poder Judiciário."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Conforme os arts. 70 e 71 da CF/88, o controle EXTERNO é exercido pelo Congresso Nacional com auxílio do TCU, abrangendo fiscalização contábil, financeira, orçamentária, operacional e patrimonial (legalidade, legitimidade e economicidade).",
+      "wrong": {
+        "A": "É controle externo e pode ser prévio, concomitante ou posterior.",
+        "B": "Não há hierarquia entre o Legislativo/TCU e os demais Poderes.",
+        "D": "A análise abrange legalidade, legitimidade e economicidade.",
+        "E": "O TCU NÃO integra o Poder Judiciário; é órgão técnico auxiliar do Legislativo."
+      },
+      "legalRef": "CF/88, arts. 70 e 71.",
+      "tip": "Pegadinha clássica: o TCU NÃO é subordinado ao Congresso e NÃO pertence ao Judiciário!"
+    }
+  },
+  {
+    "id": "leg-09",
+    "moduleId": "leg-fundamentos",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Responsabilidade civil do Estado",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Nos termos do art. 37, § 6º, da Constituição Federal, as pessoas jurídicas de direito público respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros com base na teoria:",
+    "options": {
+      "A": "Subjetiva, exigindo prova de dolo ou culpa do Estado.",
+      "B": "Objetiva (risco administrativo), assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.",
+      "C": "Do risco integral, que não admite excludentes como culpa exclusiva da vítima.",
+      "D": "Da irresponsabilidade estatal em serviços de ensino.",
+      "E": "Da culpa anônima para atos comissivos."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O Brasil adota a responsabilidade civil OBJETIVA na modalidade RISCO ADMINISTRATIVO para atos comissivos (basta conduta + dano + nexo causal, admitindo excludentes como culpa exclusiva da vítima ou caso fortuito). A ação de regresso contra o agente exige prova de DOLO ou CULPA (subjetiva).",
+      "wrong": {
+        "A": "A vítima não precisa provar dolo ou culpa para indenização estatal (regra geral comissiva).",
+        "C": "Risco integral é exceção (ex.: dano nuclear, terrorismo em aeronave).",
+        "D": "Irresponsabilidade estatal foi superada há mais de um século.",
+        "E": "Culpa anônima aplica-se à omissão específica/genérica segundo parte da doutrina, não à regra comissiva do art. 37, § 6º."
+      },
+      "legalRef": "CF/88, art. 37, § 6º.",
+      "tip": "Vítima → Estado: responsabilidade OBJETIVA. Estado → Servidor (regresso): responsabilidade SUBJETIVA (dolo ou culpa)."
+    }
+  },
+  {
+    "id": "leg-10",
+    "moduleId": "leg-etica-improbidade",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Decreto nº 1.171/1994 — Comissão de Ética",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "De acordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994), a ÚNICA penalidade aplicável pela Comissão de Ética ao servidor infrator é:",
+    "options": {
+      "A": "Advertência verbal.",
+      "B": "Censura.",
+      "C": "Suspensão de até 30 dias.",
+      "D": "Multa pecuniária.",
+      "E": "Demissão."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O item XXII do Decreto nº 1.171/1994 estabelece expressamente que a pena aplicável ao servidor público pela Comissão de Ética é a CENSURA, e sua fundamentação constará do respectivo parecer, assinado por todos os seus integrantes.",
+      "wrong": {
+        "A": "Advertência é penalidade estatutária (Lei 8.112/90), não da Comissão de Ética.",
+        "C": "Suspensão é penalidade disciplinar da Lei 8.112/90.",
+        "D": "A Comissão de Ética não aplica multa.",
+        "E": "Demissão exige PAD conduzido pela autoridade competente sob a Lei 8.112/90."
+      },
+      "legalRef": "Decreto nº 1.171/1994, Anexo, Seção III, item XXII.",
+      "tip": "Pergunta mais repetida do Decreto 1.171: qual pena a Comissão de Ética aplica? APENAS CENSURA!"
+    }
+  },
+  {
+    "id": "leg-11",
+    "moduleId": "leg-etica-improbidade",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Decreto nº 1.171/1994 — Regra deontológica",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Segundo as Regras Deontológicas do Decreto nº 1.171/1994, a moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum. Além disso, o equilíbrio entre a legalidade e a finalidade consolida:",
+    "options": {
+      "A": "A inexigibilidade de prestação de contas.",
+      "B": "A discricionariedade pessoal do servidor.",
+      "C": "O sigilo irrestrito dos atos oficiais.",
+      "D": "A hierarquia absoluta.",
+      "E": "A moralidade do ato administrativo."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "O item III do Anexo do Decreto nº 1.171/1994 afirma literalmente que o equilíbrio entre a legalidade e a finalidade, na conduta do servidor público, é que poderá consolidar a MORALIDADE do ato administrativo.",
+      "wrong": {
+        "A": "Toda atividade pública exige prestação de contas.",
+        "B": "É vedado agir por interesse pessoal.",
+        "C": "Ao contrário: a publicidade é regra (item VII).",
+        "D": "Não trata de hierarquia administrativa."
+      },
+      "legalRef": "Decreto nº 1.171/1994, Anexo, Seção I, item III.",
+      "tip": "Lembre a fórmula literal do Decreto 1.171: Legalidade + Finalidade = Moralidade do ato administrativo."
+    }
+  },
+  {
+    "id": "leg-12",
+    "moduleId": "leg-etica-improbidade",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Decreto nº 1.171/1994 — Vedações",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "É uma VEDAÇÃO expressa ao servidor público federal prevista no Decreto nº 1.171/1994:",
+    "options": {
+      "A": "Comunicar imediatamente a seus superiores todo ato contrário ao interesse público.",
+      "B": "Retirar da repartição pública, sem estar legalmente autorizado, qualquer documento, livro ou bem pertencente ao patrimônio público.",
+      "C": "Tratar os usuários com cortesia e respeito.",
+      "D": "Participar de estudos para melhoria do serviço público.",
+      "E": "Manter-se atualizado com as instruções e normas de serviço."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O item XV, alínea 'l', do Decreto nº 1.171/1994 veda expressamente ao servidor retirar da repartição pública, sem estar legalmente autorizado, qualquer documento, livro ou bem pertencente ao patrimônio público.",
+      "wrong": {
+        "A": "É dever fundamental previsto no item XIV, 'm'.",
+        "C": "É dever fundamental (cortesia, urbanidade, disponibilidade).",
+        "D": "É dever/boa conduta participar de melhorias no serviço.",
+        "E": "É dever fundamental previsto no item XIV, 'q'."
+      },
+      "legalRef": "Decreto nº 1.171/1994, Anexo, Seção II, item XV.",
+      "tip": "Também é vedado apresentar-se embriagado no serviço ou fora dele habitualmente, e usar cargo para obter favorecimento."
+    }
+  },
+  {
+    "id": "leg-13",
+    "moduleId": "leg-etica-improbidade",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Decreto nº 1.171/1994 — Publicidade",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Quanto à publicidade dos atos administrativos, o Decreto nº 1.171/1994 dispõe que ela constitui requisito de eficácia e moralidade, sendo sua omissão:",
+    "options": {
+      "A": "Obrigatória em qualquer processo administrativo federal.",
+      "B": "Apenas mera irregularidade formal sem repercussão ética.",
+      "C": "Sempre permitida para facilitar o fluxo interno.",
+      "D": "Comprometimento ético contra o bem comum, salvo nos casos de segurança nacional, investigações policiais ou interesse superior do Estado e da Administração, preservado processo sigiloso.",
+      "E": "Crime inafiançável previsto no próprio decreto."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "O item VII do Decreto nº 1.171/1994 ensina que a publicidade é requisito de eficácia e moralidade, e sua omissão enseja comprometimento ético contra o bem comum, imputável a quem a negar — ressalvadas as hipóteses de segurança nacional, investigações policiais ou interesse superior do Estado e da Administração.",
+      "wrong": {
+        "A": "Omitir publicidade nunca é obrigatório como regra geral.",
+        "B": "O decreto qualifica expressamente como comprometimento ético grave.",
+        "C": "Contradiz frontalmente a regra da publicidade.",
+        "E": "Decreto executivo não cria crimes (reserva legal)."
+      },
+      "legalRef": "Decreto nº 1.171/1994, Anexo, Seção I, item VII.",
+      "tip": "As 3 exceções literais do item VII: segurança nacional, investigações policiais e interesse superior do Estado/Administração."
+    }
+  },
+  {
+    "id": "leg-14",
+    "moduleId": "leg-etica-improbidade",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 8.429/1992 (Atualizada — Lei 14.230/2021)",
+    "source": "Inédita (atualizada pós-Lei 14.230/2021)",
+    "difficulty": "medio",
+    "statement": "Com a redação dada pela Lei nº 14.230/2021 à Lei de Improbidade Administrativa (Lei nº 8.429/1992), para que uma conduta configure ato de improbidade administrativa exige-se:",
+    "options": {
+      "A": "Dolo ou culpa em qualquer uma das três modalidades de improbidade.",
+      "B": "Dolo (vontade livre e consciente de alcançar o resultado ilícito), não bastando a mera voluntariedade do agente.",
+      "C": "Apenas culpa grave nos atos que causam lesão ao erário.",
+      "D": "Responsabilidade objetiva do agente público.",
+      "E": "Apenas culpa leve nos atos contra princípios da Administração."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "A reforma da Lei nº 14.230/2021 EXTINGUIU a modalidade culposa da improbidade administrativa! O art. 1º, §§ 2º e 3º, exige expressamente DOLO (vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11), não bastando o mero exercício da função ou voluntariedade.",
+      "wrong": {
+        "A": "Regra antiga pré-2021 — hoje é EXCLUSIVAMENTE doloso.",
+        "C": "A culpa grave (e toda forma de culpa) foi removida do art. 10 pela Lei 14.230/2021.",
+        "D": "Não existe improbidade administrativa objetiva.",
+        "E": "Totalmente desatualizado: o art. 11 exige dolo e rol taxativo."
+      },
+      "legalRef": "Lei nº 8.429/1992, art. 1º, §§ 1º a 3º (redação da Lei nº 14.230/2021).",
+      "tip": "ATUALIZAÇÃO CRUCIAL: provas anteriores a 2021 falavam em 'lesão ao erário admite culpa'. HOJE = só DOLO em todas as modalidades!"
+    }
+  },
+  {
+    "id": "leg-15",
+    "moduleId": "leg-etica-improbidade",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Improbidade — Atos e Rol (Atualizada)",
+    "source": "Inédita (atualizada pós-Lei 14.230/2021)",
+    "difficulty": "dificil",
+    "statement": "Sobre a natureza dos róis de condutas dos artigos 9º, 10 e 11 da Lei nº 8.429/1992 (após a Lei nº 14.230/2021), assinale a alternativa CORRETA:",
+    "options": {
+      "A": "Enriquecimento ilícito (art. 9º) e lesão ao erário (art. 10) são exemplificativos; atentado contra os princípios da Administração (art. 11) é taxativo.",
+      "B": "Todos os três artigos passaram a ter róis taxativos.",
+      "C": "Apenas o art. 10 (lesão ao erário) é taxativo.",
+      "D": "O art. 11 foi totalmente revogado.",
+      "E": "Todos os três artigos possuem róis exemplificativos."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Os arts. 9º (enriquecimento ilícito) e 10 (prejuízo ao erário) mantêm a expressão 'notadamente' (róis exemplificativos). Já o art. 11 (princípios) passou a exigir conduta caracterizada em seus incisos ('caracterizada por uma das seguintes condutas') — rol TAXATIVO.",
+      "wrong": {
+        "B": "Arts. 9º e 10 continuam exemplificativos.",
+        "C": "Inverteu o art. 10 com o art. 11.",
+        "D": "O art. 11 continua vigente, porém com rol taxativo e incisos específicos.",
+        "E": "O art. 11 deixou de ser exemplificativo em 2021."
+      },
+      "legalRef": "Lei nº 8.429/1992, arts. 9º, 10 e 11 (redação da Lei nº 14.230/2021).",
+      "tip": "Decore: 9º e 10 = exemplificativos ('notadamente'); 11 (princípios) = TAXATIVO."
+    }
+  },
+  {
+    "id": "leg-16",
+    "moduleId": "leg-etica-improbidade",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Improbidade — Prescrição (Atualizada)",
+    "source": "Inédita (atualizada pós-Lei 14.230/2021)",
+    "difficulty": "dificil",
+    "statement": "Conforme a redação atual do art. 23 da Lei nº 8.429/1992 (após a Lei nº 14.230/2021), a ação para aplicação das sanções de improbidade administrativa prescreve em:",
+    "options": {
+      "A": "8 anos contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência.",
+      "B": "5 anos contados do término do mandato.",
+      "C": "3 anos contados da publicação da decisão do TCU.",
+      "D": "10 anos contados da posse do servidor.",
+      "E": "Não há prazo prescricional em nenhuma hipótese."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "O art. 23, caput, da LIA atualizada unificou o prazo prescricional em 8 ANOS, contados da ocorrência do fato (ou da cessação da permanência). Há também prescrição intercorrente pela metade do prazo (4 anos) após os marcos interruptivos.",
+      "wrong": {
+        "B": "Era o prazo antigo antes da Lei 14.230/2021 (5 anos do fim do mandato/cargo).",
+        "C": "Prazo inexistente na LIA.",
+        "D": "Prazo inexistente na LIA.",
+        "E": "Apenas o ressarcimento ao erário decorrente de ato DOLOSO de improbidade é imprescritível (STF, Tema 897), não as sanções do art. 12."
+      },
+      "legalRef": "Lei nº 8.429/1992, art. 23 (redação da Lei nº 14.230/2021).",
+      "tip": "Cuidado com questões antigas: antes era 5 anos (término do mandato). Hoje = 8 anos (do fato) + intercorrente de 4 anos!"
+    }
+  },
+  {
+    "id": "leg-17",
+    "moduleId": "leg-etica-improbidade",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Improbidade — Sanções (Atualizada)",
+    "source": "Inédita (atualizada pós-Lei 14.230/2021)",
+    "difficulty": "medio",
+    "statement": "Na redação vigente do art. 12 da Lei nº 8.429/1992, NÃO é mais prevista pena de suspensão dos direitos políticos nem perda da função pública para atos de improbidade que:",
+    "options": {
+      "A": "Atentem contra os princípios da Administração Pública (art. 11).",
+      "B": "Envolvam fraude em licitação com desvio de verba.",
+      "C": "Resultem em recebimento de propina.",
+      "D": "Causem prejuízo ao erário (art. 10).",
+      "E": "Importem enriquecimento ilícito (art. 9º)."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Pela Lei nº 14.230/2021, o art. 12, III (atos contra princípios — art. 11) prevê apenas pagamento de multa civil (até 24× a remuneração) e proibição de contratar/receber benefícios (até 4 anos) — SEM perda da função pública e SEM suspensão dos direitos políticos.",
+      "wrong": {
+        "B": "Fraude com dano ao erário cai no art. 10, com suspensão e perda da função.",
+        "C": "Propina é enriquecimento ilícito (art. 9º).",
+        "D": "No art. 10: suspensão até 12 anos + perda da função + multa + proibição até 12 anos.",
+        "E": "No art. 9º: suspensão dos direitos políticos até 14 anos + perda da função + multa + proibição até 14 anos."
+      },
+      "legalRef": "Lei nº 8.429/1992, art. 12, I, II e III (redação da Lei nº 14.230/2021).",
+      "tip": "Decore a escada de prazos máximos (suspensão/proibição): Art. 9º = 14 anos · Art. 10 = 12 anos · Art. 11 = 4 anos (só proibição + multa até 24×)."
+    }
+  },
+  {
+    "id": "leg-18",
+    "moduleId": "leg-etica-improbidade",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Improbidade — Nepotismo (Art. 11, XI)",
+    "source": "Inédita (atualizada pós-Lei 14.230/2021)",
+    "difficulty": "medio",
+    "statement": "Nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, para cargo em comissão ou função de confiança na Administração Pública (nepotismo) configura, na Lei nº 8.429/1992 atualizada:",
+    "options": {
+      "A": "Ato de improbidade que atenta contra os princípios da Administração Pública (art. 11, XI), desde que doloso.",
+      "B": "Ato de improbidade culposo.",
+      "C": "Ato lícito se o parente tiver ensino superior.",
+      "D": "Apenas falta ética sem previsão na LIA.",
+      "E": "Crime hediondo."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "A Lei nº 14.230/2021 inseriu expressamente o nepotismo (até o 3º grau) e o nepotismo cruzado no art. 11, inciso XI, da LIA como ato de improbidade contra os princípios da Administração Pública, exigindo dolo.",
+      "wrong": {
+        "B": "Não existe improbidade culposa.",
+        "C": "Escolaridade não afasta o nepotismo em cargos administrativos (cargos políticos seguem entendimento específico do STF).",
+        "D": "Está expressamente tipificado na LIA desde 2021.",
+        "E": "Não é crime hediondo."
+      },
+      "legalRef": "Lei nº 8.429/1992, art. 11, XI · Súmula Vinculante nº 13 do STF.",
+      "tip": "Nepotismo na LIA = até o 3º GRAU (cônjuge, companheiro, pais, filhos, avós, netos, irmãos, tios, sobrinhos, sogros, cunhados)."
+    }
+  },
+  {
+    "id": "leg-19",
+    "moduleId": "leg-cf88",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "CF/88 — Fundamentos vs. Objetivos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "São fundamentos da República Federativa do Brasil (art. 1º da CF/88), EXCETO:",
+    "options": {
+      "A": "Erradicação da pobreza e da marginalização.",
+      "B": "Pluralismo político.",
+      "C": "Cidadania.",
+      "D": "Dignidade da pessoa humana.",
+      "E": "Soberania."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Erradicar a pobreza e a marginalização é um OBJETIVO fundamental (art. 3º, III — começa com verbo!), não um fundamento do art. 1º.",
+      "wrong": {
+        "B": "Pluralismo político é fundamento (art. 1º, V).",
+        "C": "Cidadania é fundamento (art. 1º, II).",
+        "D": "Dignidade da pessoa humana é fundamento (art. 1º, III).",
+        "E": "Soberania é fundamento (art. 1º, I)."
+      },
+      "legalRef": "CF/88, arts. 1º e 3º (Título I).",
+      "tip": "SO-CI-DI-VA-PLU = Fundamentos (art. 1º, substantivos). Art. 3º (Objetivos) = começam com VERBO (construir, garantir, erradicar, promover)."
+    }
+  },
+  {
+    "id": "leg-20",
+    "moduleId": "leg-cf88",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "CF/88 — Direitos e garantias (art. 5º)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Para retificar dados pessoais inexatos constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, o cidadão dispõe do remédio constitucional denominado:",
+    "options": {
+      "A": "Mandado de injunção.",
+      "B": "Habeas corpus.",
+      "C": "Ação popular.",
+      "D": "Mandado de segurança coletivo.",
+      "E": "Habeas data."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Nos termos do art. 5º, LXXII, da CF/88, o HABEAS DATA assegura o conhecimento de informações relativas à pessoa do impetrante em bancos públicos e a retificação de dados quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo.",
+      "wrong": {
+        "A": "Mandado de injunção combate falta de norma regulamentadora.",
+        "B": "Habeas corpus tutela a liberdade de locomoção.",
+        "C": "Ação popular visa anular ato lesivo ao patrimônio público, moralidade ou meio ambiente.",
+        "D": "Mandado de segurança protege direito líquido e certo não amparado por HC ou HD."
+      },
+      "legalRef": "CF/88, art. 5º, LXXII (Título II).",
+      "tip": "Dados PESSOAIS (conhecer/retificar) = Habeas Data. Informações de interesse geral/documentos (LAI) = Mandado de Segurança!"
+    }
+  },
+  {
+    "id": "leg-21",
+    "moduleId": "leg-cf88",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "CF/88 — Acumulação de cargos (art. 37, XVI)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Havendo compatibilidade de horários, a Constituição Federal (art. 37, XVI) permite a acumulação remunerada de:",
+    "options": {
+      "A": "Um cargo de professor com outro técnico ou científico.",
+      "B": "Dois cargos administrativos de nível médio.",
+      "C": "Dois cargos de Técnico em TI.",
+      "D": "Qualquer cargo público com outro privado de igual carga horária.",
+      "E": "Três cargos de professor."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "O art. 37, XVI, admite acumulação (com compatibilidade de horários) apenas em 3 hipóteses: (a) dois cargos de professor; (b) um de professor com outro técnico ou científico; (c) dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas.",
+      "wrong": {
+        "B": "Dois cargos meramente administrativos não são acumuláveis.",
+        "C": "Dois cargos técnicos (sem ser saúde nem professor) NÃO podem ser acumulados.",
+        "D": "O art. 37, XVI refere-se à acumulação de cargos/empregos PÚBLICOS.",
+        "E": "O limite são dois cargos de professor, nunca três."
+      },
+      "legalRef": "CF/88, art. 37, XVI (Título III).",
+      "tip": "Um cargo de Analista ou Técnico de TI (nível técnico/científico) PODE acumular com um cargo de professor — desde que haja compatibilidade de horários!"
+    }
+  },
+  {
+    "id": "leg-22",
+    "moduleId": "leg-cf88",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "CF/88 — Estabilidade (art. 41)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Segundo o art. 41 da Constituição Federal, são estáveis após _____ de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público, sendo condição obrigatória para aquisição da estabilidade a:",
+    "options": {
+      "A": "5 anos; publicação de portaria presidencial.",
+      "B": "3 anos; avaliação especial de desempenho por comissão instituída para essa finalidade.",
+      "C": "1 ano; aprovação do estágio pelo TCU.",
+      "D": "3 anos; mero decurso do tempo, dispensada avaliação.",
+      "E": "2 anos; aprovação em curso de mestrado."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "Desde a EC 19/1998, a estabilidade é adquirida após 3 ANOS de efetivo exercício, exigindo avaliação especial de desempenho por comissão instituída para essa finalidade (art. 41, caput e § 4º).",
+      "wrong": {
+        "A": "Prazo errado.",
+        "C": "Prazo errado e não depende de aprovação pelo TCU.",
+        "D": "A avaliação especial de desempenho é condição OBRIGATÓRIA.",
+        "E": "O prazo de 2 anos foi alterado para 3 anos pela EC 19/1998."
+      },
+      "legalRef": "CF/88, art. 41, caput e § 4º (Título III).",
+      "tip": "O item 3.3 do próprio Edital nº 10/2026 do IF Sudeste MG reforça o estágio probatório de 3 anos!"
+    }
+  },
+  {
+    "id": "leg-23",
+    "moduleId": "leg-cf88",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "CF/88 — Organização dos Poderes (Título IV)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No âmbito do Título IV da Constituição Federal, compete ao Presidente da República exercer a direção superior da Administração Federal, com o auxílio dos Ministros de Estado, podendo editar medidas provisórias em caso de:",
+    "options": {
+      "A": "Situação normal sem necessidade de conversão em lei.",
+      "B": "Qualquer tema, inclusive direito penal e processo civil.",
+      "C": "Relevância e urgência, devendo submetê-las de imediato ao Congresso Nacional.",
+      "D": "Exclusivamente matéria orçamentária anual.",
+      "E": "Aprovação prévia do Supremo Tribunal Federal."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Nos termos do art. 62 da CF/88, em caso de RELEVÂNCIA e URGÊNCIA, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional.",
+      "wrong": {
+        "A": "A MP perde eficácia desde a edição se não for convertida em lei em 60 dias (prorrogáveis por mais 60).",
+        "B": "É vedada MP sobre direito penal, processual penal, processual civil, nacionalidade, cidadania etc. (art. 62, § 1º).",
+        "D": "Ao contrário: é vedada MP sobre PPA, LDO e LOA (salvo créditos extraordinários).",
+        "E": "Não exige autorização prévia do STF."
+      },
+      "legalRef": "CF/88, arts. 62 e 84, II (Título IV).",
+      "tip": "Vigência da MP: 60 + 60 dias! Não tem MP de Direito Penal, Eleitoral ou Processual."
+    }
+  },
+  {
+    "id": "leg-24",
+    "moduleId": "leg-licitacoes",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 14.133/2021 — Modalidades",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "A Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021) estabelece exatamente CINCO modalidades de licitação. Assinale a alternativa que lista corretamente essas modalidades:",
+    "options": {
+      "A": "Pregão, concorrência, credenciamento, leilão e diálogo competitivo.",
+      "B": "Convite, tomada de preços, concorrência, pregão e concurso.",
+      "C": "Pregão, concorrência, concurso, leilão e tomada de preços.",
+      "D": "Concorrência, convite, leilão, diálogo competitivo e registro de preços.",
+      "E": "Pregão, concorrência, concurso, leilão e diálogo competitivo."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "O art. 28 da Lei nº 14.133/2021 define as 5 modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite foram EXTINTAS!",
+      "wrong": {
+        "A": "Credenciamento é procedimento auxiliar (art. 78), não modalidade.",
+        "B": "Convite e tomada de preços não existem mais.",
+        "C": "Tomada de preços foi extinta pela Lei 14.133/2021.",
+        "D": "Convite foi extinto e Sistema de Registro de Preços é procedimento auxiliar."
+      },
+      "legalRef": "Lei nº 14.133/2021, art. 28 e art. 78.",
+      "tip": "Atenção: não existe mais 'convite', 'tomada de preços' nem 'RDC' na Lei 14.133. Entrou o DIÁLOGO COMPETITIVO!"
+    }
+  },
+  {
+    "id": "leg-25",
+    "moduleId": "leg-licitacoes",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 14.133/2021 — Diálogo competitivo",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "A modalidade 'diálogo competitivo', inovação da Lei nº 14.133/2021, é especialmente indicada para contratações que envolvam:",
+    "options": {
+      "A": "Inovação tecnológica ou técnica, ou impossibilidade de satisfazer a necessidade sem adaptação de soluções disponíveis no mercado.",
+      "B": "Escolha de trabalho técnico, científico ou artístico com pagamento de prêmio.",
+      "C": "Qualquer compra de baixo valor dispensada de licitação.",
+      "D": "Bens e serviços comuns com padrões de desempenho objetivamente definidos.",
+      "E": "Alienação de bens imóveis ou móveis inservíveis."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Conforme o art. 32 da Lei nº 14.133/2021, o diálogo competitivo aplica-se a obras, serviços e compras em que a Administração realiza diálogos com licitantes previamente selecionados para desenvolver alternativas (especialmente inovação tecnológica/técnica ou soluções complexas sob medida).",
+      "wrong": {
+        "B": "Trabalho técnico, científico ou artístico com prêmio/remuneração utiliza CONCURSO.",
+        "C": "Compras abaixo do limite usam DISPENSA em razão do valor.",
+        "D": "Bens e serviços comuns utilizam PREGÃO.",
+        "E": "Alienação de bens inservíveis/apreendidos utiliza LEILÃO."
+      },
+      "legalRef": "Lei nº 14.133/2021, art. 32.",
+      "tip": "Muito cobrada para cargos de TI! Inovação tecnológica complexa = Diálogo Competitivo; bem/serviço comum de TI = Pregão."
+    }
+  },
+  {
+    "id": "leg-26",
+    "moduleId": "leg-licitacoes",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 14.133/2021 — Fases do processo",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "De acordo com o art. 17 da Lei nº 14.133/2021, a ordem PADRÃO (regra geral) das fases do processo de licitação é:",
+    "options": {
+      "A": "Divulgação do edital → preparatória → julgamento → habilitação → adjudicação.",
+      "B": "Preparatória → divulgação do edital → apresentação de propostas e lances → julgamento → habilitação → recursal → homologação.",
+      "C": "Preparatória → julgamento → recursal → apresentação de propostas → habilitação → homologação.",
+      "D": "Habilitação → divulgação → propostas → homologação → julgamento.",
+      "E": "Preparatória → habilitação → divulgação do edital → julgamento → apresentação de propostas → homologação."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "A grande inversão da Lei nº 14.133/2021: primeiro vêm as propostas e lances e o julgamento, e só depois a HABILITAÇÃO (do vencedor). A ordem do art. 17 é: I - preparatória; II - divulgação do edital; III - apresentação de propostas e lances; IV - julgamento; V - habilitação; VI - recursal; VII - homologação.",
+      "wrong": {
+        "A": "Divulgação nunca antecede a fase preparatória.",
+        "C": "Não se julga proposta antes de apresentá-la.",
+        "D": "Ordem totalmente invertida.",
+        "E": "Coloca a habilitação antes do edital e das propostas (impossível)."
+      },
+      "legalRef": "Lei nº 14.133/2021, art. 17.",
+      "tip": "Decore: P-D-P-J-H-R-H (Preparatória, Divulgação, Propostas, Julgamento, Habilitação, Recursal, Homologação). A habilitação pode ser antecipada só mediante ato motivado previsto no edital."
+    }
+  },
+  {
+    "id": "leg-27",
+    "moduleId": "leg-licitacoes",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 14.133/2021 — Inexigibilidade vs. Dispensa",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "A contratação direta realizada quando é INVIÁVEL a competição (por exemplo, aquisição de software fornecido por representante comercial exclusivo, sem possibilidade de competição) denomina-se:",
+    "options": {
+      "A": "Licitação dispensada.",
+      "B": "Credenciamento obrigatório.",
+      "C": "Inexigibilidade de licitação.",
+      "D": "Pregão simplificado.",
+      "E": "Dispensa de licitação."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Nos termos do art. 74 da Lei nº 14.133/2021, é INEXIGÍVEL a licitação quando inviável a competição (rol exemplificativo: fornecedor exclusivo, artista consagrado, serviços técnicos especializados de natureza predominantemente intelectual com notória especialização, etc.).",
+      "wrong": {
+        "A": "Licitação dispensada refere-se à alienação de bens (art. 76).",
+        "B": "Credenciamento é procedimento auxiliar para contratação paralela e não excludente.",
+        "D": "Não existe 'pregão simplificado'.",
+        "E": "Na dispensa (art. 75), a competição é VIÁVEL, mas a lei faculta não licitar (rol taxativo)."
+      },
+      "legalRef": "Lei nº 14.133/2021, arts. 74 e 75.",
+      "tip": "Inviável competir = INEXIGÍVEL (art. 74, rol exemplificativo). Viável competir, mas a lei dispensa = DISPENSA (art. 75, rol taxativo)."
+    }
+  },
+  {
+    "id": "leg-28",
+    "moduleId": "leg-licitacoes",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 14.133/2021 — Critérios de julgamento",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Na Lei nº 14.133/2021, o critério de julgamento que permite considerar a durabilidade, os custos de manutenção e o uso de energia ao longo de toda a existência do bem ou solução é o de:",
+    "options": {
+      "A": "Maior lance.",
+      "B": "Menor preço considerando o ciclo de vida do objeto (art. 34, § 1º).",
+      "C": "Maior desconto.",
+      "D": "Menor preço.",
+      "E": "Maior retorno econômico."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O art. 34, § 1º, permite que os custos indiretos — incluindo despesas de manutenção, utilização, reposição, depreciação e impacto ambiental relacionados ao ciclo de vida do objeto — sejam considerados para definição do menor dispêndio no critério menor preço.",
+      "wrong": {
+        "A": "Maior lance é exclusivo do leilão.",
+        "C": "Maior desconto aplica-se sobre preço global fixado em edital.",
+        "D": "Menor preço puro olha só o valor de aquisição imediato, mas o enunciado foca especificamente no ciclo de vida.",
+        "E": "Maior retorno econômico é exclusivo para contratos de eficiência (economia gerada)."
+      },
+      "legalRef": "Lei nº 14.133/2021, arts. 33 e 34, § 1º.",
+      "tip": "Os 6 critérios do art. 33: menor preço, maior desconto, melhor técnica/conteúdo artístico, técnica e preço, maior lance e maior retorno econômico."
+    }
+  },
+  {
+    "id": "leg-29",
+    "moduleId": "leg-licitacoes",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 14.133/2021 — Instrumentos auxiliares",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "São procedimentos auxiliares das licitações e das contratações previstos no art. 78 da Lei nº 14.133/2021, EXCETO:",
+    "options": {
+      "A": "Concorrência.",
+      "B": "Credenciamento.",
+      "C": "Pré-qualificação.",
+      "D": "Sistema de registro de preços.",
+      "E": "Registro cadastral."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "CONCORRÊNCIA é uma modalidade de licitação (art. 28), não um procedimento auxiliar. Os 5 procedimentos auxiliares (art. 78) são: credenciamento, pré-qualificação, procedimento de manifestação de interesse (PMI), sistema de registro de preços (SRP) e registro cadastral.",
+      "wrong": {
+        "B": "Credenciamento está no art. 78, I.",
+        "C": "Pré-qualificação está no art. 78, II.",
+        "D": "Sistema de Registro de Preços (SRP) está no art. 78, IV.",
+        "E": "Registro cadastral está no art. 78, V."
+      },
+      "legalRef": "Lei nº 14.133/2021, art. 78.",
+      "tip": "Não confunda os 5 do art. 28 (Modalidades) com os 5 do art. 78 (Procedimentos Auxiliares)!"
+    }
+  },
+  {
+    "id": "leg-30",
+    "moduleId": "leg-licitacoes",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 14.133/2021 — Sanções administrativas",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Conforme o art. 156 da Lei nº 14.133/2021, a sanção mais severa — declaração de inidoneidade para licitar ou contratar — impede o responsável de licitar ou contratar no âmbito de todos os entes federativos pelo prazo de:",
+    "options": {
+      "A": "Mínimo de 3 anos e máximo de 6 anos.",
+      "B": "Mínimo de 1 ano e máximo de 2 anos.",
+      "C": "Prazo indeterminado.",
+      "D": "Até 2 anos.",
+      "E": "Até 1 ano."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "O art. 156, § 5º, fixa a declaração de inidoneidade com prazo mínimo de 3 ANOS e máximo de 6 ANOS, abrangendo a Administração Pública direta e indireta de TODOS os entes federativos (União, Estados, DF e Municípios).",
+      "wrong": {
+        "B": "Prazo incorreto.",
+        "C": "Não há pena perpétua/indeterminada.",
+        "D": "Prazo incorreto (lembrava da antiga Lei 8.666).",
+        "E": "Prazo incorreto."
+      },
+      "legalRef": "Lei nº 14.133/2021, art. 156, §§ 4º e 5º.",
+      "tip": "Compare as duas sanções: Impedimento (até 3 anos, só no ente federativo sancionador) vs. Inidoneidade (3 a 6 anos, TODOS os entes)."
+    }
+  },
+  {
+    "id": "leg-31",
+    "moduleId": "leg-processo-lrf",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 9.784/1999 — Decadência",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Nos termos do art. 54 da Lei nº 9.784/1999, o direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em ______, contados da data em que foram praticados, salvo comprovada má-fé:",
+    "options": {
+      "A": "10 anos.",
+      "B": "5 anos.",
+      "C": "2 anos.",
+      "D": "3 anos.",
+      "E": "8 anos."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O art. 54 da Lei nº 9.784/1999 protege a segurança jurídica e a boa-fé ao fixar o prazo DECADENCIAL de 5 ANOS para a Administração anular atos favoráveis ao administrado, salvo comprovada má-fé.",
+      "wrong": {
+        "A": "Prazo incorreto.",
+        "C": "Prazo incorreto.",
+        "D": "Prazo incorreto.",
+        "E": "8 anos é o prazo prescricional da improbidade (Lei 8.429/92 atualizada)."
+      },
+      "legalRef": "Lei nº 9.784/1999, art. 54.",
+      "tip": "Atenção à exceção: se comprovada MÁ-FÉ, não há decadência de 5 anos!"
+    }
+  },
+  {
+    "id": "leg-32",
+    "moduleId": "leg-processo-lrf",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 9.784/1999 — Delegação (proibições)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "De acordo com o art. 13 da Lei nº 9.784/1999, NÃO podem ser objeto de delegação:",
+    "options": {
+      "A": "Apenas atos de gestão patrimonial.",
+      "B": "Quaisquer atos administrativos de natureza discricionária.",
+      "C": "Edição de atos de caráter normativo, decisão de recursos administrativos e matérias de competência exclusiva.",
+      "D": "Atos de rotina administrativa e conferência documental.",
+      "E": "Atos praticados por servidores de carreira."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "O art. 13 proíbe expressamente a delegação em três hipóteses clássicas (mnemônico CE-NO-RA): Competência exclusiva, edição de atos NOrmativos e decisão de Recursos Administrativos.",
+      "wrong": {
+        "A": "Gestão patrimonial comum admite delegação salvo competência exclusiva.",
+        "B": "Não há vedação geral a atos discricionários.",
+        "D": "Atos ordinários de rotina podem ser delegados.",
+        "E": "Delegação ocorre inclusive para servidores não subordinados hierarquicamente (art. 12)."
+      },
+      "legalRef": "Lei nº 9.784/1999, art. 13.",
+      "tip": "Mnemônico campeão de provas: CE-NO-RA não se delega (Competência exclusiva · NOrmativos · Recursos Administrativos)."
+    }
+  },
+  {
+    "id": "leg-33",
+    "moduleId": "leg-processo-lrf",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 9.784/1999 — Recursos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Salvo disposição legal específica, o prazo para interposição de recurso administrativo na Lei nº 9.784/1999 é de ______ e, em regra, o recurso:",
+    "options": {
+      "A": "10 dias; não tem efeito suspensivo.",
+      "B": "5 dias; tem efeito suspensivo automático.",
+      "C": "15 dias; tem efeito suspensivo obrigatório.",
+      "D": "30 dias; impede o reexame pela autoridade prolatora.",
+      "E": "2 dias úteis; é ilimitado em número de instâncias."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Art. 59: prazo geral de 10 DIAS para interpor recurso administrativo. Art. 61: salvo disposição legal em contrário, o recurso NÃO tem efeito suspensivo (mas pode ser concedido em caso de receio de prejuízo de difícil reparação). Além disso, tramita no máximo por 3 instâncias administrativas (art. 57).",
+      "wrong": {
+        "B": "5 dias é o prazo de reconsideração/decisão ou manifestação geral do art. 24.",
+        "C": "Prazo errado e efeito suspensivo não é a regra.",
+        "D": "O recurso é dirigido à própria autoridade que decidiu, que pode reconsiderar em 5 dias.",
+        "E": "O recurso tramita no máximo por três instâncias."
+      },
+      "legalRef": "Lei nº 9.784/1999, arts. 56, 57, 59 e 61.",
+      "tip": "Decore: recurso = 10 dias · reconsideração = 5 dias · sem efeito suspensivo (regra) · máximo 3 instâncias."
+    }
+  },
+  {
+    "id": "leg-34",
+    "moduleId": "leg-processo-lrf",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "LC nº 101/2000 (LRF) — Limites de pessoal",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Conforme o art. 19 da Lei de Responsabilidade Fiscal (LC nº 101/2000), a despesa total com pessoal da UNIÃO não poderá exceder o percentual da receita corrente líquida (RCL) de:",
+    "options": {
+      "A": "60%.",
+      "B": "40%.",
+      "C": "50%.",
+      "D": "45%.",
+      "E": "70%."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "O art. 19 fixa o limite global de despesa total com pessoal sobre a RCL em: União = 50% · Estados = 60% · Municípios = 60%.",
+      "wrong": {
+        "A": "60% é o limite de Estados e Municípios (não da União).",
+        "B": "40% não corresponde a nenhum ente na LRF.",
+        "D": "Percentual inexistente no art. 19.",
+        "E": "Percentual inexistente no art. 19."
+      },
+      "legalRef": "LC nº 101/2000 (LRF), art. 19 e art. 20.",
+      "tip": "Guarde: União = 50% (Executivo 40,9% · Legislativo 2,5% · Judiciário 6% · MPU 0,6%). Estados e Municípios = 60%."
+    }
+  },
+  {
+    "id": "leg-35",
+    "moduleId": "leg-processo-lrf",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "LC nº 101/2000 (LRF) — Limite prudencial e transparência",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Segundo a Lei Complementar nº 101/2000 (LRF), quando a despesa total com pessoal exceder 95% (noventa e cinco por cento) do limite legal — atingindo o chamado limite prudencial — ficam vedados ao Poder ou órgão, entre outros atos:",
+    "options": {
+      "A": "A realização de licitação para compra de computadores.",
+      "B": "A reposição de servidores exclusivamente nas áreas de educação, saúde e segurança.",
+      "C": "A publicação do Relatório de Gestão Fiscal.",
+      "D": "O pagamento da folha salarial dos servidores efetivos.",
+      "E": "A concessão de vantagem, aumento, reajuste ou adequação de remuneração (salvo derivados de sentença judicial ou determinação legal/contratual) e a criação de cargo, emprego ou função."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "O art. 22, parágrafo único, define as vedações do limite prudencial (95% do limite): vedada concessão de vantagem/aumento/reajuste (salvo sentença judicial ou lei anterior), criação de cargo/emprego/função, alteração de estrutura que aumente despesa, provimento de cargo (salvo reposição por aposentadoria/falecimento em educação, saúde e segurança) e hora extra.",
+      "wrong": {
+        "A": "Licitação de custeio/equipamento não é proibida pelo art. 22.",
+        "B": "Justamente a reposição nessas 3 áreas (educação, saúde e segurança) é EXCEÇÃO permitida!",
+        "C": "A publicação do RGF é obrigatória ao final de cada quadrimestre (art. 54).",
+        "D": "A folha já devida jamais é suspensa."
+      },
+      "legalRef": "LC nº 101/2000 (LRF), art. 22, parágrafo único.",
+      "tip": "90% do limite = alerta do Tribunal de Contas. 95% = limite PRUDENCIAL (trava aumentos, cargos e horas extras, salva reposição em educação, saúde e segurança)."
+    }
+  },
+  {
+    "id": "leg-36",
+    "moduleId": "leg-processo-lrf",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "LC nº 101/2000 (LRF) — Transparência",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "De acordo com a LRF, são instrumentos de transparência da gestão fiscal que devem receber ampla divulgação, inclusive em meios eletrônicos de acesso público, EXCETO:",
+    "options": {
+      "A": "Prestações de contas e o respectivo parecer prévio.",
+      "B": "Prontuários médicos sigilosos dos servidores públicos.",
+      "C": "Relatório Resumido da Execução Orçamentária (RREO).",
+      "D": "Planos, orçamentos e leis de diretrizes orçamentárias.",
+      "E": "Relatório de Gestão Fiscal (RGF)."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "Dados pessoais sensíveis (como prontuários médicos) são protegidos por sigilo (LAI/LGPD) e não são instrumentos de transparência fiscal. Os demais constam literalmente no art. 48 da LRF.",
+      "wrong": {
+        "A": "Previsto no art. 48, caput.",
+        "C": "RREO (bimestral) está no art. 48 e art. 52.",
+        "D": "Previsto no art. 48, caput.",
+        "E": "RGF (quadrimestral) está no art. 48 e art. 54."
+      },
+      "legalRef": "LC nº 101/2000 (LRF), art. 48.",
+      "tip": "Periodicidade: RREO = Bimestral (30 dias após fim do bimestre); RGF = Quadrimestral."
+    }
+  },
+  {
+    "id": "leg-37",
+    "moduleId": "leg-processo-lrf",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 9.784/1999 — Impedimento vs. Suspeição",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Na Lei nº 9.784/1999, é motivo de SUSPEIÇÃO (e não de impedimento) para atuação de servidor ou autoridade em processo administrativo:",
+    "options": {
+      "A": "Ter participado como perito, testemunha ou representante no processo.",
+      "B": "Ter interesse direto ou indireto na matéria.",
+      "C": "Ter amizade íntima ou inimizade notória com algum dos interessados ou respectivos cônjuges.",
+      "D": "Estar litigando judicialmente com o interessado.",
+      "E": "Ser cônjuge do interessado no processo."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Conforme o art. 20 da Lei nº 9.784/1999, pode ser arguida a SUSPEIÇÃO de autoridade/servidor que tenha amizade íntima ou inimizade notória com algum dos interessados ou seus cônjuges/companheiros/parentes até 3º grau. Os demais itens são hipóteses objetivas de IMPEDIMENTO (art. 18).",
+      "wrong": {
+        "A": "Impedimento (art. 18, II).",
+        "B": "Impedimento (art. 18, I).",
+        "D": "Impedimento (art. 18, III).",
+        "E": "Impedimento (art. 18, I/II — interesse direto/representação/cônjuge)."
+      },
+      "legalRef": "Lei nº 9.784/1999, arts. 18 e 20.",
+      "tip": "Decore: Suspeição = sentimento (amizade íntima ou inimizade notória). Impedimento = vínculo objetivo/fato!"
+    }
+  },
+  {
+    "id": "leg-38",
+    "moduleId": "leg-processo-lrf",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 9.784/1999 — Motivação",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "De acordo com o art. 50 da Lei nº 9.784/1999, os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando:",
+    "options": {
+      "A": "A motivação nunca pode consistir em declaração de concordância com parecer anterior (aliunde).",
+      "B": "Decidam recursos administrativos, neguem/limitem/afetem direitos ou imponham deveres, encargos ou sanções.",
+      "C": "Somente em atos de nomeação em comissão.",
+      "D": "Apenas quando envolverem verba superior a R$ 1 milhão.",
+      "E": "Exclusivamente quando solicitados pelo Ministério Público."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O art. 50 exige motivação obrigatória quando o ato negar, limitar ou afetar direitos/interesses, impuser deveres/encargos/sanções, decidir processos seletivos/concursos, dispensar licitação, decidir recursos, reexaminar de ofício ou deixar de aplicar jurisprudência firmada.",
+      "wrong": {
+        "A": "O art. 50, § 1º, PERMITE expressamente a motivação 'aliunde' (concordância com pareceres/informações anteriores).",
+        "C": "Cargos em comissão são de livre nomeação/exoneração (em regra sem motivação).",
+        "D": "Não existe limite de valor no art. 50.",
+        "E": "Independe de solicitação do MP."
+      },
+      "legalRef": "Lei nº 9.784/1999, art. 50, caput e § 1º.",
+      "tip": "Motivação 'aliunde' (ou 'per relationem') é expressamente válida na Lei 9.784/99!"
+    }
+  },
+  {
+    "id": "leg-39",
+    "moduleId": "leg-lai-lgpd-especiais",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 12.527/2011 (LAI) — Prazos de sigilo",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Conforme o art. 24 da Lei de Acesso à Informação (Lei nº 12.527/2011), os prazos MÁXIMOS de restrição de acesso às informações classificadas como reservada, secreta e ultrassecreta são, respectivamente:",
+    "options": {
+      "A": "3, 10 e 15 anos.",
+      "B": "5, 15 e 50 anos.",
+      "C": "10, 20 e 30 anos.",
+      "D": "5, 10 e 20 anos.",
+      "E": "5, 15 e 25 anos."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Os prazos máximos do art. 24, § 1º, da LAI são: Reservada = até 5 anos; Secreta = até 15 anos; Ultrassecreta = até 25 anos (prorrogável uma única vez por igual período em casos de soberania/integridade nacional).",
+      "wrong": {
+        "A": "Todos incorretos.",
+        "B": "50 anos não é prazo de classificação (100 anos é o prazo máximo para informação pessoal relativa à intimidade, art. 31!).",
+        "C": "Todos os três prazos estão incorretos.",
+        "D": "10 e 20 estão incorretos."
+      },
+      "legalRef": "Lei nº 12.527/2011 (LAI), art. 24, § 1º e art. 31.",
+      "tip": "Escada fácil: 5 → 15 → 25 (sobe de 10 em 10!). E informação pessoal (intimidade/honra) = até 100 anos."
+    }
+  },
+  {
+    "id": "leg-40",
+    "moduleId": "leg-lai-lgpd-especiais",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 12.527/2011 (LAI) — Prazo de resposta",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Quando não for possível conceder acesso imediato à informação solicitada com base na LAI (Lei nº 12.527/2011), o órgão público deverá responder ao pedido no prazo máximo de ______, prorrogável por mais ______ mediante justificativa expressa:",
+    "options": {
+      "A": "5 dias úteis; 5 dias úteis.",
+      "B": "15 dias; 15 dias.",
+      "C": "20 dias; 10 dias.",
+      "D": "10 dias; 5 dias.",
+      "E": "30 dias; 15 dias."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Nos termos do art. 11, §§ 1º e 2º, da LAI, não sendo possível o acesso imediato, o órgão tem até 20 DIAS para responder, prorrogáveis por mais 10 DIAS mediante justificativa expressa com ciência do requerente.",
+      "wrong": {
+        "A": "Prazo incorreto.",
+        "B": "15 dias é o prazo da LGPD (art. 19) para declaração completa de confirmação/acesso em formato simplificado vs completo — não da LAI.",
+        "D": "Prazo incorreto.",
+        "E": "Prazo incorreto."
+      },
+      "legalRef": "Lei nº 12.527/2011, art. 11, §§ 1º e 2º · Decreto nº 7.724/2012, art. 15.",
+      "tip": "LAI = 20 + 10 dias (com justificativa). Recurso em caso de negativa = 10 dias!"
+    }
+  },
+  {
+    "id": "leg-41",
+    "moduleId": "leg-lai-lgpd-especiais",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Decreto nº 7.724/2012 — Transparência ativa",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "O Decreto nº 7.724/2012 regulamenta a LAI no Poder Executivo Federal e determina que os órgãos mantenham em seus sítios oficiais na internet informações independentemente de requerimento (transparência ativa), incluindo:",
+    "options": {
+      "A": "Senhas administrativas de acesso aos bancos de dados institucionais.",
+      "B": "Apenas notícias institucionais de eventos culturais.",
+      "C": "Acesso ao Serviço de Informações ao Cidadão (SIC), despesas, licitações/contratos e perguntas mais frequentes.",
+      "D": "Somente informações pedidas por parlamentares.",
+      "E": "Dados pessoais sensíveis de todos os alunos."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "O art. 7º do Decreto nº 7.724/2012 obriga a divulgação em transparência ativa de estrutura organizacional, endereços/horários, repasses, despesas, licitações e contratos, programas/ações, perguntas frequentes (FAQ) e contato do SIC/e-SIC.",
+      "wrong": {
+        "A": "Credenciais comprometem segurança da informação e são vedadas.",
+        "B": "Muito aquém das exigências legais de transparência.",
+        "D": "Transparência ativa é para todos os cidadãos, sem requerimento.",
+        "E": "Dados sensíveis são protegidos contra divulgação indevida."
+      },
+      "legalRef": "Decreto nº 7.724/2012, arts. 7º e 8º.",
+      "tip": "Transparência ATIVA = órgão publica por iniciativa própria no portal. Transparência PASSIVA = cidadão pede via SIC."
+    }
+  },
+  {
+    "id": "leg-42",
+    "moduleId": "leg-lai-lgpd-especiais",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "LGPD (Lei nº 13.709/2018) — Dados sensíveis",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Conforme o art. 5º, II, da LGPD (Lei nº 13.709/2018), NÃO é classificado como 'dado pessoal sensível':",
+    "options": {
+      "A": "Número do CPF e endereço residencial.",
+      "B": "Dado referente à saúde ou à vida sexual.",
+      "C": "Origem racial ou étnica e convicção religiosa.",
+      "D": "Opinião política ou filiação a sindicato.",
+      "E": "Dado genético ou biométrico vinculado a uma pessoa natural."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "CPF e endereço residencial são DADOS PESSOAIS comuns (identificam a pessoa natural), mas não integram o rol taxativo de dados pessoais SENSÍVEIS do art. 5º, II, da LGPD.",
+      "wrong": {
+        "B": "Saúde e vida sexual são dados sensíveis (art. 5º, II).",
+        "C": "Origem racial/étnica e convicção religiosa são dados sensíveis (art. 5º, II).",
+        "D": "Opinião política e filiação sindical são dados sensíveis (art. 5º, II).",
+        "E": "Genético e biométrico são dados sensíveis (art. 5º, II)."
+      },
+      "legalRef": "Lei nº 13.709/2018 (LGPD), art. 5º, I e II.",
+      "tip": "Pegadinha clássica: CPF, RG e salário NÃO são dados sensíveis na LGPD — são dados pessoais comuns! Sensível é o que pode gerar discriminação (saúde, biometria, raça, religião, política, sindicato, vida sexual)."
+    }
+  },
+  {
+    "id": "leg-43",
+    "moduleId": "leg-lai-lgpd-especiais",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "LGPD — Agentes de tratamento",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Na terminologia da LGPD (Lei nº 13.709/2018), a pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD) é o:",
+    "options": {
+      "A": "Controlador adjunto.",
+      "B": "Auditor externo.",
+      "C": "Operador substituto.",
+      "D": "Ouvidor tributário.",
+      "E": "Encarregado (DPO)."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Conforme o art. 5º, VIII, e o art. 41 da LGPD, o ENCARREGADO (equivalente ao DPO do GDPR) é o canal de comunicação entre o controlador, os titulares e a ANPD.",
+      "wrong": {
+        "A": "Termo inexistente na LGPD.",
+        "B": "Auditor externo não é agente de tratamento legalmente designado como canal com a ANPD.",
+        "C": "Operador é quem realiza o tratamento em nome do controlador.",
+        "D": "Não existe essa figura na LGPD."
+      },
+      "legalRef": "Lei nº 13.709/2018 (LGPD), art. 5º, VI–VIII, e art. 41.",
+      "tip": "Controlador = toma as decisões. Operador = executa em nome do controlador. Encarregado (DPO) = ponte com titular e ANPD."
+    }
+  },
+  {
+    "id": "leg-44",
+    "moduleId": "leg-lai-lgpd-especiais",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 14.540/2023 — Prevenção ao assédio",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "A Lei nº 14.540/2023 institui o Programa de Prevenção e Enfrentamento ao Assédio Sexual e demais Crimes contra a Dignidade Sexual e à Violência Sexual no âmbito da Administração Pública. Segundo essa lei, a sua abrangência alcança:",
+    "options": {
+      "A": "A Administração Pública direta e indireta, federal, estadual, distrital e municipal.",
+      "B": "Apenas contratos terceirizados de limpeza.",
+      "C": "Exclusivamente o Poder Judiciário.",
+      "D": "Apenas instituições privadas sem fins lucrativos.",
+      "E": "Apenas servidores públicos federais do Poder Executivo."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "O art. 1º, parágrafo único, da Lei nº 14.540/2023 abrange a Administração Pública direta e indireta de todos os entes (federal, estadual, distrital e municipal), bem como instituições privadas que prestem serviços públicos por delegação.",
+      "wrong": {
+        "B": "Aplica-se a todo o ambiente da Administração Pública.",
+        "C": "Abrange todos os Poderes e entes federativos.",
+        "D": "Não é focada em privadas comuns sem serviço público.",
+        "E": "Não se restringe ao Executivo federal."
+      },
+      "legalRef": "Lei nº 14.540/2023, arts. 1º a 5º.",
+      "tip": "A lei é recente (2023) e está expressamente no edital do IF Sudeste MG — lembre: foco em prevenção, capacitação, acolhimento e sigilo da vítima."
+    }
+  },
+  {
+    "id": "leg-45",
+    "moduleId": "leg-lai-lgpd-especiais",
+    "area": "legislacao",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Lei nº 12.288/2010 — Estatuto da Igualdade Racial",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Nos termos do Estatuto da Igualdade Racial (Lei nº 12.288/2010, art. 1º, parágrafo único, IV), considera-se 'população negra' o conjunto de pessoas que se autodeclaram:",
+    "options": {
+      "A": "Exclusivamente descendentes diretos por laudo genético.",
+      "B": "Apenas pessoas cadastradas no CadÚnico.",
+      "C": "Pretas, pardas e indígenas conjuntamente.",
+      "D": "Pretas e pardas, conforme o quesito cor ou raça usado pelo IBGE (ou que adotam autodefinição análoga).",
+      "E": "Apenas pretas, conforme critério de cada órgão."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "Literalidade do art. 1º, parágrafo único, IV, da Lei nº 12.288/2010: população negra é o conjunto de pessoas que se autodeclaram PRETAS e PARDAS, conforme o quesito cor ou raça usado pela Fundação IBGE.",
+      "wrong": {
+        "A": "Proibido exigir laudo genético/ancestralidade.",
+        "B": "Não depende de cadastro socioeconômico.",
+        "C": "Indígenas têm categoria própria (inclusive na Lei de Cotas em Concursos nº 15.142/2025).",
+        "E": "Inclui pretas E pardas."
+      },
+      "legalRef": "Lei nº 12.288/2010, art. 1º, parágrafo único, IV.",
+      "tip": "Essa exata definição aparece no item 6.3.1 do Edital nº 10/2026 do IF Sudeste MG!"
+    }
+  }
+]

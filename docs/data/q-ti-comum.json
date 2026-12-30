@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "tic-01",
+    "moduleId": "tic-java-spring",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Java — Exceções checked vs. unchecked",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Em Java, sobre a hierarquia de exceções da linguagem (Throwable), assinale a alternativa CORRETA:",
+    "options": {
+      "A": "IOException e SQLException são exceções verificadas (checked), devendo ser tratadas com try-catch ou declaradas com throws.",
+      "B": "Error e Exception não herdam de Throwable.",
+      "C": "NullPointerException deve ser obrigatoriamente declarada na assinatura do método.",
+      "D": "O bloco finally é executado apenas quando nenhuma exceção ocorre.",
+      "E": "Toda subclasse de RuntimeException é verificada (checked) em tempo de compilação."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "IOException e SQLException herdam de Exception (mas não de RuntimeException), logo são checked exceptions: o compilador obriga o uso de try-catch ou declaração throws.",
+      "wrong": {
+        "B": "Tanto Error quanto Exception são subclasses diretas de Throwable.",
+        "C": "NullPointerException é RuntimeException (unchecked).",
+        "D": "O bloco finally executa havendo ou não exceção (salvo encerramento abrupto da JVM, como System.exit).",
+        "E": "RuntimeException e suas subclasses são UNCHECKED (não verificadas pelo compilador)."
+      },
+      "legalRef": "Java SE / 8+ — Tratamento de exceções.",
+      "tip": "Checked = herdam de Exception (exceto RuntimeException). Unchecked = RuntimeException + Error."
+    }
+  },
+  {
+    "id": "tic-02",
+    "moduleId": "tic-java-spring",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Java — Interfaces e classes abstratas",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "A partir do Java 8, é CORRETO afirmar sobre interfaces e classes abstratas que:",
+    "options": {
+      "A": "Métodos abstratos em uma interface devem obrigatoriamente usar a palavra-chave private.",
+      "B": "Atributos declarados em interfaces podem ser mutáveis (não final) por padrão.",
+      "C": "Uma classe pode estender múltiplas classes abstratas e implementar apenas uma interface.",
+      "D": "Interfaces passaram a permitir métodos default (com corpo) e métodos static, mas ainda não podem ser instanciadas diretamente.",
+      "E": "Classes abstratas não podem ter construtores nem atributos de instância."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "O Java 8 introduziu default methods e static methods em interfaces (evolução de APIs sem quebrar implementações antigas), mantendo que interfaces não podem ser instanciadas com new.",
+      "wrong": {
+        "A": "Métodos abstratos em interfaces são implicitamente public abstract.",
+        "B": "Atributos de interface são implicitamente public static final (constantes).",
+        "C": "É o oposto: Java não tem herança múltipla de classes (estende 1), mas pode implementar várias interfaces.",
+        "E": "Classes abstratas podem ter construtores (chamados via super() pelas subclasses) e atributos de instância."
+      },
+      "legalRef": "Java 8+ — POO, interfaces e classes abstratas.",
+      "tip": "Pegadinha clássica: classe abstrata PODE ter construtor (embora não possa dar 'new' nela diretamente)!"
+    }
+  },
+  {
+    "id": "tic-03",
+    "moduleId": "tic-java-spring",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Java — Coleções (List, Set, Map)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Na Java Collections Framework, qual implementação garante elementos ÚNICOS (sem duplicatas) e mantém a ORDEM DE INSERÇÃO?",
+    "options": {
+      "A": "HashSet.",
+      "B": "HashMap.",
+      "C": "TreeSet.",
+      "D": "LinkedHashSet.",
+      "E": "ArrayList."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "LinkedHashSet implementa Set (não aceita duplicatas) e usa lista duplamente ligada para preservar exatamente a ordem de inserção dos elementos.",
+      "wrong": {
+        "A": "HashSet não garante ordem de inserção.",
+        "B": "HashMap armazena pares chave-valor e não garante ordem.",
+        "C": "TreeSet ordena pela ordem natural/Comparator, não pela ordem de inserção.",
+        "E": "ArrayList permite elementos duplicados."
+      },
+      "legalRef": "Java SE — Collections Framework.",
+      "tip": "Hash = sem ordem · LinkedHash = ordem de inserção · Tree = ordem ordenada (Comparable/Comparator)."
+    }
+  },
+  {
+    "id": "tic-04",
+    "moduleId": "tic-java-spring",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Java 8 — Streams e Lambda",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Em Java 8+, na API de Streams, qual das alternativas contém apenas operações INTERMEDIÁRIAS (lazy, que retornam outro Stream)?",
+    "options": {
+      "A": "findFirst e map.",
+      "B": "anyMatch e filter.",
+      "C": "reduce e count.",
+      "D": "filter e map.",
+      "E": "forEach e collect."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "filter, map, sorted, distinct e limit são operações intermediárias (lazy): só são executadas quando uma operação terminal é invocada.",
+      "wrong": {
+        "A": "findFirst é operação terminal.",
+        "B": "anyMatch é operação terminal.",
+        "C": "reduce e count são operações terminais.",
+        "E": "forEach e collect são operações terminais."
+      },
+      "legalRef": "Java 8+ — Streams API.",
+      "tip": "Retornou Stream = intermediária (lazy). Retornou valor/void/Optional/List = terminal (dispara o pipeline)."
+    }
+  },
+  {
+    "id": "tic-05",
+    "moduleId": "tic-java-spring",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Spring Boot — Anotações REST",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "No Spring Boot, a anotação @RestController equivale à combinação de:",
+    "options": {
+      "A": "@Configuration + @Bean.",
+      "B": "@Controller + @ResponseBody.",
+      "C": "@Repository + @Component.",
+      "D": "@Service + @Transactional.",
+      "E": "@Entity + @Table."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "@RestController une @Controller (registra o controlador web MVC) e @ResponseBody (serializa o retorno diretamente no corpo da resposta HTTP, normalmente JSON).",
+      "wrong": {
+        "A": "Usadas para configuração explícita de beans no contexto Spring.",
+        "C": "Voltadas à camada de persistência/DAO.",
+        "D": "Voltadas à camada de negócio e controle transacional.",
+        "E": "Anotações JPA para mapeamento objeto-relacional."
+      },
+      "legalRef": "Spring Boot / Spring MVC — Anotações estereótipo.",
+      "tip": "Em provas de TI, diferenciar @Controller (retorna view HTML/template) vs. @RestController (retorna JSON/dados no body) cai direto!"
+    }
+  },
+  {
+    "id": "tic-06",
+    "moduleId": "tic-java-spring",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Spring Boot — Injeção de Dependência e IoC",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Sobre Inversão de Controle (IoC) e Injeção de Dependência (DI) no Spring Framework, é CORRETO afirmar que:",
+    "options": {
+      "A": "O contêiner Spring só aceita beans anotados com @Entity.",
+      "B": "A injeção por construtor é recomendada por permitir atributos final (imutáveis) e facilitar testes unitários.",
+      "C": "Injeção de dependência aumenta o acoplamento concreto entre classes.",
+      "D": "@Autowired só funciona em atributos privados (field injection).",
+      "E": "Um bean com escopo singleton no Spring cria uma nova instância a cada requisição HTTP."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "A injeção por construtor garante que o objeto nasça em estado válido com dependências obrigatórias imutáveis (final) e dispensa o contêiner Spring nos testes unitários.",
+      "wrong": {
+        "A": "Usa estereótipos como @Component, @Service, @Repository, @Controller, ou @Bean.",
+        "C": "DI REDUZ o acoplamento ao depender de abstrações/interfaces.",
+        "D": "@Autowired também funciona em construtores e setters (e no construtor único tornou-se opcional desde o Spring 4.3).",
+        "E": "Escopo singleton cria UMA instância por ApplicationContext (quem cria por requisição é o escopo request)."
+      },
+      "legalRef": "Spring Boot — Core Container / IoC & DI.",
+      "tip": "Escopo padrão de todo bean Spring = SINGLETON!"
+    }
+  },
+  {
+    "id": "tic-07",
+    "moduleId": "tic-java-spring",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Java EE / Jakarta EE — Transição",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Na migração do Java EE para o Jakarta EE (a partir da versão 9), uma das mudanças técnicas mais conhecidas que impacta diretamente importações em código Java foi:",
+    "options": {
+      "A": "A remoção definitiva do suporte a APIs REST.",
+      "B": "A proibição de usar servidores de aplicação ou containers.",
+      "C": "A mudança do namespace de pacotes de javax.* para jakarta.*.",
+      "D": "A extinção da especificação JPA.",
+      "E": "A troca obrigatória de Java por Kotlin."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Ao transferir o Java EE para a Eclipse Foundation, o pacote raiz das especificações (Servlet, JPA, Validation, CDI etc.) mudou de javax.* para jakarta.* a partir do Jakarta EE 9 (adotado também no Spring Boot 3+).",
+      "wrong": {
+        "A": "APIs REST seguem fortes via Jakarta RESTful Web Services (JAX-RS).",
+        "B": "Continua compatível com servidores e containers.",
+        "D": "JPA passou a se chamar Jakarta Persistence.",
+        "E": "Jakarta EE continua sendo Java."
+      },
+      "legalRef": "Java EE / Jakarta EE — Especificações e namespaces.",
+      "tip": "Spring Boot 2 = javax.persistence.* · Spring Boot 3+ = jakarta.persistence.*!"
+    }
+  },
+  {
+    "id": "tic-08",
+    "moduleId": "tic-web-php-js",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "PHP 7+ — Comparação e tipagem",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Em PHP 7.x/8.x, qual operador verifica se dois valores são iguais E do mesmo tipo (comparação idêntica)?",
+    "options": {
+      "A": "<=>",
+      "B": "==",
+      "C": "===",
+      "D": "??",
+      "E": "!="
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "O operador '===' (idêntico) compara valor E tipo sem coerção implícita (ex.: 0 === '0' resulta em false).",
+      "wrong": {
+        "A": "'<=>' é o operador spaceship (retorna -1, 0 ou 1).",
+        "B": "'==' faz coerção de tipo (0 == '0' era true em PHP 7).",
+        "D": "'??' é o operador null coalescing (retorna o primeiro operando não nulo).",
+        "E": "'!=' compara desigualdade apenas de valor."
+      },
+      "legalRef": "PHP 7.x+ — Operadores de comparação.",
+      "tip": "Concurso adora perguntar '??' (null coalescing), '<=>' (spaceship) e '===' (estrito) no PHP 7+!"
+    }
+  },
+  {
+    "id": "tic-09",
+    "moduleId": "tic-web-php-js",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Laravel — Arquitetura e Eloquent ORM",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No framework PHP Laravel, qual componente implementa o padrão Active Record para mapear tabelas de banco de dados em classes PHP e qual mecanismo protege formulários contra requisições forjadas entre sites?",
+    "options": {
+      "A": "PHPUnit; Routing.",
+      "B": "Blade; Artisan CLI.",
+      "C": "Composer; Migrations.",
+      "D": "Seeders; Middleware de cache.",
+      "E": "Eloquent ORM; token CSRF (@csrf)."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "O Eloquent ORM implementa o padrão Active Record (cada Model representa uma tabela e cada instância uma linha). Já a diretiva @csrf no Blade injeta o token anti-CSRF validado por middleware.",
+      "wrong": {
+        "A": "PHPUnit é o framework de testes; Routing define rotas HTTP.",
+        "B": "Blade é o template engine; Artisan é a CLI.",
+        "C": "Composer é o gerenciador de pacotes PHP; Migrations versionam o esquema do BD.",
+        "D": "Seeders populam dados iniciais no banco."
+      },
+      "legalRef": "Framework Laravel — Eloquent, Blade e Segurança.",
+      "tip": "Decore o trio do Laravel: Eloquent (ORM Active Record) · Blade (views) · Artisan (CLI)."
+    }
+  },
+  {
+    "id": "tic-10",
+    "moduleId": "tic-web-php-js",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Laravel — Migrations e Mass Assignment",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Em um Model Eloquent do Laravel, qual propriedade define explicitamente a lista de atributos permitidos para atribuição em massa (Mass Assignment), evitando que campos sensíveis sejam sobrescritos via Model::create($request->all())?",
+    "options": {
+      "A": "$casts",
+      "B": "$table",
+      "C": "$hidden",
+      "D": "$fillable",
+      "E": "$timestamps"
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "$fillable funciona como uma allowlist dos campos que podem ser preenchidos em massa (create/update), prevenindo a vulnerabilidade de Mass Assignment.",
+      "wrong": {
+        "A": "$casts converte automaticamente tipos de colunas (ex.: string para datetime/boolean).",
+        "B": "$table especifica manualmente o nome da tabela no banco.",
+        "C": "$hidden oculta campos (ex.: password) na serialização para JSON/array.",
+        "E": "$timestamps ativa/desativa created_at e updated_at."
+      },
+      "legalRef": "Laravel — Eloquent Security (Mass Assignment).",
+      "tip": "$fillable = pode gravar em massa (allowlist). $guarded = bloqueado para gravar em massa (denylist). $hidden = oculta no JSON."
+    }
+  },
+  {
+    "id": "tic-11",
+    "moduleId": "tic-web-php-js",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "JavaScript ES6+ — let, const e var",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "No JavaScript (ECMAScript 6+), em relação ao escopo de declaração de variáveis, assinale a alternativa CORRETA:",
+    "options": {
+      "A": "Variáveis declaradas com let ficam acessíveis antes da linha de declaração com valor undefined.",
+      "B": "const torna arrays e objetos profundamente imutáveis sem necessidade de Object.freeze.",
+      "C": "var possui escopo de bloco, enquanto let e const possuem escopo de função.",
+      "D": "let e const possuem escopo de bloco; const impede a reatribuição da variável, mas não torna propriedades de um objeto imutáveis por padrão.",
+      "E": "let permite redeclarar a mesma variável no mesmo bloco sem erro."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "let e const têm escopo de bloco ({ ... }). const impede reatribuição da referência (binding), porém propriedades internas de um objeto/array podem ser alteradas (ex.: arr.push(1) funciona).",
+      "wrong": {
+        "A": "Acesso antes da declaração em let/const gera ReferenceError (Temporal Dead Zone).",
+        "B": "Para impedir mutação rasa das propriedades exige-se Object.freeze().",
+        "C": "Inverteu: var tem escopo de função (ou global); let/const têm escopo de bloco.",
+        "E": "Redeclaração de let/const no mesmo bloco gera SyntaxError."
+      },
+      "legalRef": "ECMAScript 6+ — Escopo, hoisting e Temporal Dead Zone.",
+      "tip": "Pegadinha clássica: 'const obj = {a:1}; obj.a = 2;' FUNCIONA! const trava a referência, não o conteúdo do objeto."
+    }
+  },
+  {
+    "id": "tic-12",
+    "moduleId": "tic-web-php-js",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "JavaScript ES6+ — Promises e async/await",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Uma Promise em JavaScript pode assumir exatamente três estados possíveis ao longo do seu ciclo de vida. Quais são eles?",
+    "options": {
+      "A": "init, running, done.",
+      "B": "pending, fulfilled, rejected.",
+      "C": "waiting, resolved, stopped.",
+      "D": "open, closed, failed.",
+      "E": "idle, loading, cached."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "Na especificação ECMAScript, toda Promise inicia em pending (pendente) e transita de forma imutável para fulfilled (realizada/sucesso) ou rejected (rejeitada/erro).",
+      "wrong": {
+        "A": "Termos genéricos, não estados da especificação de Promises.",
+        "C": "'waiting' e 'stopped' não são estados de Promise.",
+        "D": "Lembra estados de conexão/socket.",
+        "E": "São estados típicos de UI/frontend, não de Promises."
+      },
+      "legalRef": "JavaScript ES6+ — Programação assíncrona (Promises).",
+      "tip": "Depois de sair de pending (settled), uma Promise NUNCA muda de estado novamente."
+    }
+  },
+  {
+    "id": "tic-13",
+    "moduleId": "tic-web-php-js",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "HTML5 semântico e CSS3 Flexbox/Grid",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "No HTML5 e CSS3, assinale a alternativa que associa corretamente tags semânticas e modelos de layout:",
+    "options": {
+      "A": "display: none e visibility: hidden têm o mesmo efeito na ocupação de espaço do layout.",
+      "B": "<article> não pode conter elementos <header> ou <footer> internos.",
+      "C": "No CSS Grid, a propriedade flex-direction controla as colunas.",
+      "D": "<div> é a principal tag semântica para menus de navegação no lugar de <nav>.",
+      "E": "CSS Flexbox é voltado principalmente a layout unidimensional (linha OU coluna), enquanto CSS Grid atua de forma bidimensional (linhas E colunas)."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Flexbox organiza itens em um eixo principal (1D: linha ou coluna). CSS Grid permite definir simultaneamente linhas e colunas (2D).",
+      "wrong": {
+        "A": "display: none remove o elemento do fluxo (não ocupa espaço); visibility: hidden o esconde mantendo o espaço reservado.",
+        "B": "Um <article> pode perfeitamente ter seu próprio <header> e <footer>.",
+        "C": "flex-direction pertence ao Flexbox; no Grid usam-se grid-template-columns/rows.",
+        "D": "<nav> é a tag semântica correta para navegação; <div> não carrega semântica."
+      },
+      "legalRef": "HTML5 / CSS3 — Semântica, Flexbox e Grid.",
+      "tip": "Flexbox = 1D (um eixo). Grid = 2D (linhas + colunas). display:none = some do espaço; visibility:hidden = invisível mas ocupa espaço."
+    }
+  },
+  {
+    "id": "tic-14",
+    "moduleId": "tic-poo-uml-padroes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "POO — Pilares fundamentais",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "O princípio da Orientação a Objetos que permite tratar objetos de subclasses diferentes através de uma mesma referência de superclasse ou interface, executando comportamentos específicos em tempo de execução, é o:",
+    "options": {
+      "A": "Encapsulamento.",
+      "B": "Acoplamento forte.",
+      "C": "Composição estática.",
+      "D": "Polimorfismo.",
+      "E": "Abstração procedural."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "Polimorfismo (do grego 'muitas formas') permite que uma mesma mensagem/método invocada em uma referência genérica dispare implementações distintas conforme o tipo real do objeto (despacho dinâmico).",
+      "wrong": {
+        "A": "Encapsulamento oculta detalhes internos e controla acesso a atributos/métodos.",
+        "B": "Acoplamento forte é uma característica indesejada de projeto.",
+        "C": "Composição modela relação 'tem-um' / todo-parte.",
+        "E": "Não é pilar da POO."
+      },
+      "legalRef": "POO — Pilares: Abstração, Encapsulamento, Herança e Polimorfismo.",
+      "tip": "Sobrescrita (override) = polimorfismo de tempo de execução (dinâmico). Sobrecarga (overload) = polimorfismo estático."
+    }
+  },
+  {
+    "id": "tic-15",
+    "moduleId": "tic-poo-uml-padroes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "POO — Agregação vs. Composição",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No relacionamento 'todo-parte' da POO e da UML, a principal diferença entre COMPOSIÇÃO (losango preenchido) e AGREGAÇÃO (losango vazado) é que na composição:",
+    "options": {
+      "A": "Não existe multiplicidade entre as classes.",
+      "B": "É usada exclusivamente em diagramas de caso de uso.",
+      "C": "A parte pertence exclusivamente ao todo e tem ciclo de vida dependente (destruído o todo, a parte é destruída).",
+      "D": "A relação é sempre de herança ('é-um').",
+      "E": "As partes podem existir independentemente após a destruição do todo."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Composição (losango preto/cheio) indica vínculo forte todo-parte com dependência de ciclo de vida (ex.: Pedido e ItemPedido). Agregação (losango branco/vazio) indica vínculo fraco (ex.: Turma e Aluno).",
+      "wrong": {
+        "A": "Ambas aceitam multiplicidades.",
+        "B": "Pertencem ao diagrama de classes.",
+        "D": "Herança é generalização (triângulo vazado), não composição.",
+        "E": "Isso define a agregação (ciclo de vida independente)."
+      },
+      "legalRef": "UML 2.x — Diagrama de Classes.",
+      "tip": "Losango CHEIO = Composição (forte, morrem juntos). Losango VAZIO = Agregação (fraca, vivem separados)."
+    }
+  },
+  {
+    "id": "tic-16",
+    "moduleId": "tic-poo-uml-padroes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "UML — Diagramas estruturais vs. comportamentais",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Na UML 2.x, são classificados corretamente como diagramas COMPORTAMENTAIS:",
+    "options": {
+      "A": "Diagrama de Classes e Diagrama de Componentes.",
+      "B": "Diagrama de Objetos e Diagrama de Estrutura Composta.",
+      "C": "Diagrama de Casos de Uso, Diagrama de Atividades e Diagrama de Sequência.",
+      "D": "Diagrama de Perfis e Diagrama de Classes.",
+      "E": "Diagrama de Implantação e Diagrama de Pacotes."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Casos de Uso, Atividades, Máquina de Estados e os de Interação (Sequência, Comunicação, Visão Geral de Interação e Tempo) são diagramas comportamentais.",
+      "wrong": {
+        "A": "Classes e Componentes são diagramas estruturais.",
+        "B": "Objetos e Estrutura Composta são estruturais.",
+        "D": "Perfis e Classes são estruturais.",
+        "E": "Implantação e Pacotes são estruturais."
+      },
+      "legalRef": "UML 2.x — Classificação oficial dos diagramas.",
+      "tip": "Estático/estrutura (o que o sistema TEM): Classes, Objetos, Componentes, Implantação, Pacotes. Dinâmico/comportamento (o que FAZ): Casos de Uso, Atividades, Estados, Sequência."
+    }
+  },
+  {
+    "id": "tic-17",
+    "moduleId": "tic-poo-uml-padroes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "UML — Casos de uso (<<include>> vs <<extend>>)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Em um diagrama de Casos de Uso UML, ao modelar que o caso de uso 'Efetuar Matrícula' SEMPRE executa obrigatoriamente 'Validar Documentos', e que 'Solicitar Auxílio' ocorre apenas opcionalmente sob certa condição, usam-se, respectivamente:",
+    "options": {
+      "A": "<<extend>> apontando de Matrícula para Validar; <<include>> apontando de Matrícula para Auxílio.",
+      "B": "<<include>> apontando de Validar Documentos para Efetuar Matrícula; <<extend>> no mesmo sentido.",
+      "C": "Generalização entre ator e sistema.",
+      "D": "Composição entre os dois casos de uso.",
+      "E": "<<include>> apontando de Efetuar Matrícula para Validar Documentos; <<extend>> apontando de Solicitar Auxílio para Efetuar Matrícula."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "<<include>> é obrigatório e a seta tracejada sai do caso base para o incluído (Matrícula ---> Validar). <<extend>> é opcional/condicional e a seta sai da extensão apontando DE VOLTA para o base (Auxílio ---> Matrícula).",
+      "wrong": {
+        "A": "Inverteu <<include>> e <<extend>>.",
+        "B": "O sentido da seta do <<include>> está invertido.",
+        "C": "Generalização representa especialização ('é um tipo de').",
+        "D": "Composição não se aplica a casos de uso."
+      },
+      "legalRef": "UML — Diagrama de Casos de Uso.",
+      "tip": "Questão campeã de prova! <<include>> = obrigatório (base → incluído). <<extend>> = opcional (extensão → base)."
+    }
+  },
+  {
+    "id": "tic-18",
+    "moduleId": "tic-poo-uml-padroes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Design Patterns GoF — Classificação",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Os padrões de projeto GoF (Gang of Four) são divididos em Criacionais, Estruturais e Comportamentais. Assinale a alternativa que apresenta UM padrão de cada categoria, nesta exata ordem:",
+    "options": {
+      "A": "Observer, Facade, Factory Method.",
+      "B": "Facade, Composite, Command.",
+      "C": "Strategy, Singleton, Decorator.",
+      "D": "Proxy, Builder, Template Method.",
+      "E": "Singleton, Adapter, Observer."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Singleton é Criacional (instância única), Adapter é Estrutural (adapta interfaces incompatíveis) e Observer é Comportamental (notifica dependentes quando o estado muda).",
+      "wrong": {
+        "A": "Está na ordem Comportamental, Estrutural, Criacional.",
+        "B": "Facade e Composite são ambos Estruturais.",
+        "C": "Strategy é Comportamental, Singleton é Criacional, Decorator é Estrutural.",
+        "D": "Proxy é Estrutural, Builder é Criacional, Template Method é Comportamental."
+      },
+      "legalRef": "Design Patterns (Gamma et al. — GoF).",
+      "tip": "Criacionais mais cobrados: Singleton, Factory Method, Abstract Factory, Builder, Prototype."
+    }
+  },
+  {
+    "id": "tic-19",
+    "moduleId": "tic-poo-uml-padroes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Design Patterns — Strategy e Facade",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Qual padrão de projeto GoF fornece uma interface unificada e simplificada para um conjunto complexo de subsistemas, reduzindo o acoplamento dos clientes com classes internas?",
+    "options": {
+      "A": "Singleton.",
+      "B": "Facade.",
+      "C": "Observer.",
+      "D": "Prototype.",
+      "E": "Iterator."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O padrão estrutural FACADE (Fachada) expõe uma interface simples e de alto nível para ocultar a complexidade de vários subsistemas subjacentes.",
+      "wrong": {
+        "A": "Singleton garante instância única global.",
+        "C": "Observer define dependência um-para-muitos para notificação de eventos.",
+        "D": "Prototype cria novos objetos clonando instâncias existentes.",
+        "E": "Iterator percorre coleções sem expor sua representação interna."
+      },
+      "legalRef": "Design Patterns GoF — Padrão Estrutural Facade.",
+      "tip": "Palavra-chave de Facade: 'interface simplificada para um subsistema complexo'. De Adapter: 'compatibilizar interfaces incompatíveis'."
+    }
+  },
+  {
+    "id": "tic-20",
+    "moduleId": "tic-poo-uml-padroes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Design Patterns — Singleton e Observer",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Em um sistema acadêmico, sempre que a nota de um aluno é alterada, tanto o painel do estudante quanto o serviço de e-mail e o histórico devem ser notificados automaticamente, sem acoplamento rígido. O padrão mais adequado é:",
+    "options": {
+      "A": "Bridge.",
+      "B": "Builder.",
+      "C": "Observer.",
+      "D": "Flyweight.",
+      "E": "Memento."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "O padrão comportamental OBSERVER (Publish-Subscribe) define uma dependência um-para-muitos: quando o sujeito muda de estado, todos os observadores registrados são notificados automaticamente.",
+      "wrong": {
+        "A": "Bridge desacopla abstração de implementação.",
+        "B": "Builder separa a construção passo a passo de um objeto complexo.",
+        "D": "Flyweight economiza memória compartilhando estado intrínseco.",
+        "E": "Memento captura/restaura estado anterior (ex.: desfazer/undo)."
+      },
+      "legalRef": "Design Patterns GoF — Padrão Comportamental Observer.",
+      "tip": "Notificar vários objetos quando algo muda = OBSERVER. Undo/desfazer = MEMENTO."
+    }
+  },
+  {
+    "id": "tic-21",
+    "moduleId": "tic-poo-uml-padroes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Arquitetura MVC",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "No padrão arquitetural MVC (Model-View-Controller), a responsabilidade de receber as requisições do usuário, acionar as regras de negócio/dados e selecionar a resposta adequada cabe ao:",
+    "options": {
+      "A": "Controller.",
+      "B": "Model.",
+      "C": "View.",
+      "D": "CSS.",
+      "E": "Schema SQL."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "O CONTROLLER atua como mediador: recebe a entrada/requisição do usuário, invoca o Model para processar dados/regras e decide qual View ou payload retornar.",
+      "wrong": {
+        "B": "Model representa os dados, entidades e regras de negócio.",
+        "C": "View é responsável exclusivamente pela apresentação/interface ao usuário.",
+        "D": "CSS é estilização da View.",
+        "E": "Esquema do banco não é camada MVC."
+      },
+      "legalRef": "Arquitetura de Software — Padrão MVC.",
+      "tip": "Model = dados/regras · View = tela/apresentação · Controller = recebe entrada e orquestra."
+    }
+  },
+  {
+    "id": "tic-22",
+    "moduleId": "tic-poo-uml-padroes",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Princípios OO — Coesão e acoplamento",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Um projeto de software bem estruturado orientado a objetos deve buscar prioritariamente:",
+    "options": {
+      "A": "Nenhuma modularização entre classes.",
+      "B": "Alta coesão e baixo acoplamento.",
+      "C": "Baixa coesão e baixo acoplamento.",
+      "D": "Baixa coesão e alto acoplamento.",
+      "E": "Alta coesão e alto acoplamento."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "ALTA coesão (cada classe/módulo tem uma responsabilidade única e bem definida) + BAIXO acoplamento (mínima dependência entre módulos) maximizam manutenibilidade, reuso e testabilidade.",
+      "wrong": {
+        "A": "Destrói os benefícios da POO.",
+        "C": "Baixa coesão gera 'god classes' que fazem tudo.",
+        "D": "É exatamente o antipadrão (código difícil de manter).",
+        "E": "Alto acoplamento prejudica manutenção e testes."
+      },
+      "legalRef": "Engenharia de Software / Projeto OO.",
+      "tip": "Coesão = QUEREMOS ALTA. Acoplamento = QUEREMOS BAIXO."
+    }
+  },
+  {
+    "id": "tic-23",
+    "moduleId": "tic-testes-git",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Níveis de teste de software",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "A sequência clássica dos quatro níveis de teste de software, partindo da menor unidade isolada até a validação junto ao cliente/usuário final, é:",
+    "options": {
+      "A": "Aceitação → Sistema → Integração → Unidade.",
+      "B": "Unidade → Integração → Sistema → Aceitação.",
+      "C": "Unidade → Aceitação → Sistema → Integração.",
+      "D": "Integração → Unidade → Aceitação → Sistema.",
+      "E": "Sistema → Unidade → Integração → Aceitação."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "Começa-se pelos testes de UNIDADE (funções/classes isoladas), depois INTEGRAÇÃO (interação entre módulos/serviços/BD), depois SISTEMA (aplicação completa ponta a ponta) e por fim ACEITAÇÃO (validação dos requisitos com usuário/cliente).",
+      "wrong": {
+        "A": "Ordem invertida.",
+        "C": "Aceitação é a última etapa.",
+        "D": "Unidade precede integração.",
+        "E": "Sistema não precede unidade."
+      },
+      "legalRef": "Engenharia de Software — Níveis de Teste (ISTQB / Sommerville).",
+      "tip": "U → I → S → A (Unidade, Integração, Sistema, Aceitação)."
+    }
+  },
+  {
+    "id": "tic-24",
+    "moduleId": "tic-testes-git",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Caixa-branca vs. Caixa-preta",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "São técnicas típicas de teste de CAIXA-PRETA (funcional), baseadas apenas nas especificações de entrada e saída sem olhar o código interno:",
+    "options": {
+      "A": "Caminho básico e grafo de fluxo de controle.",
+      "B": "Cobertura de ramos e cobertura de instruções.",
+      "C": "Complexidade ciclomática de McCabe.",
+      "D": "Particionamento de equivalência e análise de valor limite.",
+      "E": "Cobertura de condições múltiplas no código."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "Particionamento de equivalência e análise de valor limite avaliam entradas/saídas conforme requisitos, sem conhecer a implementação interna — técnicas clássicas de caixa-preta.",
+      "wrong": {
+        "A": "Grafo de fluxo de controle exige ler o código (caixa-branca).",
+        "B": "Cobertura de código é caixa-branca (estrutural).",
+        "C": "Complexidade ciclomática mede caminhos independentes no código (caixa-branca).",
+        "E": "Cobertura de condições é caixa-branca."
+      },
+      "legalRef": "Qualidade e Testes de Software.",
+      "tip": "Caixa-PRETA = não vê código (equivalência, valor limite, tabela de decisão). Caixa-BRANCA = vê código (instruções, ramos, McCabe)."
+    }
+  },
+  {
+    "id": "tic-25",
+    "moduleId": "tic-testes-git",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Teste de regressão",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Após corrigir um bug ou adicionar uma nova funcionalidade em um sistema em produção, qual tipo de teste verifica se as alterações NÃO quebraram funcionalidades que antes funcionavam corretamente?",
+    "options": {
+      "A": "Teste de carga.",
+      "B": "Teste de portabilidade.",
+      "C": "Teste de usabilidade.",
+      "D": "Teste de penetração.",
+      "E": "Teste de regressão."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Teste de REGRESSÃO reexecuta cenários já validados para garantir que modificações recentes não introduziram defeitos em funcionalidades preexistentes.",
+      "wrong": {
+        "A": "Teste de carga avalia desempenho sob grande volume de acessos simultâneos.",
+        "B": "Portabilidade verifica execução em diferentes ambientes/SOs.",
+        "C": "Usabilidade avalia facilidade de uso e experiência do usuário.",
+        "D": "Pentest avalia segurança explorando vulnerabilidades."
+      },
+      "legalRef": "Engenharia de Software — Tipos de Teste.",
+      "tip": "Alterou código → retestar o antigo para ver se não quebrou = Teste de REGRESSÃO."
+    }
+  },
+  {
+    "id": "tic-26",
+    "moduleId": "tic-testes-git",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Git — Áreas e comandos básicos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "No Git, para baixar as alterações mais recentes de um repositório remoto SEM aplicá-las/mesclá-las automaticamente ao branch local atual, utiliza-se o comando:",
+    "options": {
+      "A": "git fetch",
+      "B": "git merge",
+      "C": "git push",
+      "D": "git pull",
+      "E": "git commit"
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "git fetch atualiza as referências remotas locais sem alterar sua working tree nem o branch atual. Já git pull executa fetch + merge (ou rebase).",
+      "wrong": {
+        "B": "git merge mescla branches já presentes localmente.",
+        "C": "git push envia commits locais para o remoto.",
+        "D": "git pull baixa E mescla automaticamente.",
+        "E": "git commit registra alterações da staging area no repositório local."
+      },
+      "legalRef": "Controle de versão — Git.",
+      "tip": "Formula clássica de prova: git pull ≈ git fetch + git merge."
+    }
+  },
+  {
+    "id": "tic-27",
+    "moduleId": "tic-testes-git",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Git — git revert vs. git reset",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Em um branch compartilhado com outros desenvolvedores, para desfazer um commit já publicado preservando o histórico (criando um NOVO commit inverso), o comando seguro e recomendado é:",
+    "options": {
+      "A": "git reset --hard HEAD~1",
+      "B": "git rm -rf .",
+      "C": "git push --force",
+      "D": "git revert <hash>",
+      "E": "git clean -fd"
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "git revert cria um novo commit que desfaz as mudanças do commit informado, sem reescrever o histórico compartilhado — seguro para colaboração.",
+      "wrong": {
+        "A": "git reset --hard move o ponteiro HEAD apagando alterações e reescreve o histórico.",
+        "B": "Remove arquivos do working tree/index.",
+        "C": "git push --force pode sobrescrever trabalho de colegas.",
+        "E": "Remove arquivos não rastreados (untracked)."
+      },
+      "legalRef": "Controle de versão — Git.",
+      "tip": "Branch público/compartilhado = git revert (adiciona novo commit). Branch local só seu = git reset/rebase."
+    }
+  },
+  {
+    "id": "tic-28",
+    "moduleId": "tic-testes-git",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Git — git stash",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Você está alterando arquivos no meio de uma tarefa (sem querer commitar ainda) e precisa trocar urgentemente de branch para corrigir um bug em produção. Qual comando salva temporariamente suas alterações locais não commitadas e limpa o diretório de trabalho?",
+    "options": {
+      "A": "git log",
+      "B": "git clone",
+      "C": "git stash",
+      "D": "git branch -d",
+      "E": "git tag"
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "git stash guarda as alterações rastreadas (modificadas/staged) em uma pilha temporária e limpa o working tree para permitir trocar de branch com segurança (depois recupera-se com git stash pop).",
+      "wrong": {
+        "A": "Lista o histórico de commits.",
+        "B": "Clona um repositório inteiro.",
+        "D": "Apaga um branch local.",
+        "E": "Cria um marcador/rótulo de versão (release)."
+      },
+      "legalRef": "Controle de versão — Git.",
+      "tip": "Guarde: git stash = 'guardar na gaveta' temporariamente; git stash pop = 'tirar da gaveta'."
+    }
+  },
+  {
+    "id": "tic-29",
+    "moduleId": "tic-bd-sql-pg",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "SQL — Subconjuntos (DDL, DML, DQL, DCL, TCL)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Assinale a alternativa que associa corretamente os comandos SQL aos seus subconjuntos:",
+    "options": {
+      "A": "CREATE, ALTER, DROP → DCL.",
+      "B": "GRANT, REVOKE → DML.",
+      "C": "SELECT → TCL.",
+      "D": "COMMIT, ROLLBACK, SAVEPOINT → TCL.",
+      "E": "INSERT, UPDATE, DELETE → DDL."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "TCL (Transaction Control Language) agrupa os comandos de controle de transações: COMMIT, ROLLBACK e SAVEPOINT.",
+      "wrong": {
+        "A": "CREATE, ALTER, DROP (e TRUNCATE) são DDL (definição de estrutura).",
+        "B": "GRANT e REVOKE são DCL (controle de acesso/permissões).",
+        "C": "SELECT é DQL (consulta de dados).",
+        "E": "INSERT, UPDATE e DELETE são DML (manipulação de dados)."
+      },
+      "legalRef": "Bancos de Dados Relacionais — Linguagem SQL.",
+      "tip": "DDL = estrutura · DML = dados · DQL = SELECT · DCL = permissões (GRANT/REVOKE) · TCL = transação (COMMIT/ROLLBACK)."
+    }
+  },
+  {
+    "id": "tic-30",
+    "moduleId": "tic-bd-sql-pg",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "SQL — WHERE vs. HAVING",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Ao escrever uma consulta SQL com agrupamento (GROUP BY), para filtrar apenas os grupos cujo total de registros seja maior que 5 (ex.: COUNT(*) > 5), deve-se utilizar a cláusula:",
+    "options": {
+      "A": "DISTINCT COUNT(*) > 5",
+      "B": "WHERE COUNT(*) > 5",
+      "C": "JOIN COUNT(*) > 5",
+      "D": "HAVING COUNT(*) > 5",
+      "E": "ORDER BY COUNT(*) > 5"
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "WHERE filtra LINHAS individuais antes do agrupamento; HAVING filtra GRUPOS já agregados após o GROUP BY, aceitando funções de agregação como COUNT, SUM, AVG, MAX e MIN.",
+      "wrong": {
+        "A": "DISTINCT remove linhas duplicadas.",
+        "B": "Não é permitido usar função de agregação diretamente na cláusula WHERE.",
+        "C": "JOIN combina colunas de tabelas.",
+        "E": "ORDER BY apenas ordena o resultado final."
+      },
+      "legalRef": "SQL padrão ANSI / PostgreSQL.",
+      "tip": "WHERE → antes do GROUP BY (filtra linha). HAVING → depois do GROUP BY (filtra grupo agregado)."
+    }
+  },
+  {
+    "id": "tic-31",
+    "moduleId": "tic-bd-sql-pg",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "SQL — LEFT JOIN vs. INNER JOIN",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Dadas as tabelas ALUNO (A) e MATRICULA (M), qual junção retorna TODOS os alunos cadastrados, inclusive aqueles que ainda não possuem nenhuma matrícula (preenchendo as colunas de M com NULL)?",
+    "options": {
+      "A": "LEFT JOIN (LEFT OUTER JOIN)",
+      "B": "INNER JOIN",
+      "C": "RIGHT JOIN",
+      "D": "CROSS JOIN",
+      "E": "NATURAL INNER JOIN"
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Com ALUNO A LEFT JOIN MATRICULA M, todas as linhas da tabela da esquerda (ALUNO) são preservadas; quando não há correspondência em MATRICULA, as colunas de M retornam NULL.",
+      "wrong": {
+        "B": "INNER JOIN retorna apenas alunos que têm correspondência em MATRICULA.",
+        "C": "RIGHT JOIN preserva todas as linhas da tabela da direita (MATRICULA).",
+        "D": "CROSS JOIN faz o produto cartesiano (todas as combinações).",
+        "E": "Mantém apenas correspondências (sem preservar alunos sem matrícula)."
+      },
+      "legalRef": "SQL — Operações de junção (JOINs).",
+      "tip": "Quer listar quem NÃO tem vínculo? Use LEFT JOIN ... WHERE m.id IS NULL!"
+    }
+  },
+  {
+    "id": "tic-32",
+    "moduleId": "tic-bd-sql-pg",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "SQL — DELETE vs. TRUNCATE vs. DROP",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Sobre os comandos DELETE, TRUNCATE e DROP no PostgreSQL, assinale a alternativa CORRETA:",
+    "options": {
+      "A": "DELETE remove a estrutura física da tabela do catálogo.",
+      "B": "No PostgreSQL, TRUNCATE nunca pode ser revertido dentro de uma transação.",
+      "C": "DROP TABLE remove tanto os dados quanto a definição da tabela; DELETE permite filtrar linhas com WHERE.",
+      "D": "DROP é um comando DML.",
+      "E": "TRUNCATE aceita cláusula WHERE para apagar linhas específicas."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "DROP TABLE (DDL) apaga tabela, dados, índices e metadados. DELETE (DML) remove linhas (podendo usar WHERE). TRUNCATE (DDL) remove rapidamente todas as linhas preservando a estrutura.",
+      "wrong": {
+        "A": "DELETE remove apenas tuplas/linhas, mantendo a estrutura.",
+        "B": "Diferentemente de alguns SGBDs, no PostgreSQL até DDL/TRUNCATE é transacional (suporta ROLLBACK).",
+        "D": "DROP é DDL, não DML.",
+        "E": "TRUNCATE não aceita WHERE."
+      },
+      "legalRef": "PostgreSQL 12+ — DDL e DML.",
+      "tip": "No PostgreSQL, CREATE/ALTER/DROP/TRUNCATE dentro de BEGIN ... ROLLBACK são revertidos! Detalhe clássico de prova!"
+    }
+  },
+  {
+    "id": "tic-33",
+    "moduleId": "tic-bd-sql-pg",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Transações — Propriedades ACID",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Em uma transferência bancária entre duas contas, o sistema debita R$ 500 de A e, antes de creditar em B, ocorre falta de energia. Ao reiniciar, o banco desfaz o débito garantindo que ou tudo ocorre ou nada ocorre. Qual propriedade ACID foi assegurada?",
+    "options": {
+      "A": "Durabilidade.",
+      "B": "Isolamento.",
+      "C": "Atomicidade.",
+      "D": "Disponibilidade.",
+      "E": "Concorrência."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "ATOMICIDADE ('tudo ou nada') assegura que todas as operações de uma transação sejam efetivadas em conjunto ou integralmente revertidas em caso de falha.",
+      "wrong": {
+        "A": "Durabilidade garante que, após o COMMIT, as alterações sobrevivem a quedas de energia/falhas.",
+        "B": "Isolamento impede que transações concorrentes enxerguem estados intermediários inconsistentes uma da outra.",
+        "D": "Disponibilidade pertence à tríade CID da Segurança, não ao ACID.",
+        "E": "Não é uma das letras de ACID."
+      },
+      "legalRef": "Bancos de Dados — Propriedades ACID.",
+      "tip": "A=Atomicidade (tudo ou nada) · C=Consistência (regras/constraints válidas) · I=Isolamento (concorrência) · D=Durabilidade (sobrevive após COMMIT)."
+    }
+  },
+  {
+    "id": "tic-34",
+    "moduleId": "tic-bd-sql-pg",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Modelagem ER — Cardinalidade e chaves",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Ao transformar um relacionamento muitos-para-muitos (N:N) entre as entidades ESTUDANTE e DISCIPLINA do modelo conceitual (DER) para o modelo relacional lógico, deve-se:",
+    "options": {
+      "A": "Criar uma tabela associativa (intermediária) contendo as chaves estrangeiras das duas tabelas (formando normalmente a chave primária composta).",
+      "B": "Eliminar as chaves primárias de ambas as tabelas.",
+      "C": "Proibir atributos próprios do relacionamento (como 'nota').",
+      "D": "Adicionar apenas uma chave estrangeira de DISCIPLINA dentro de ESTUDANTE.",
+      "E": "Fundir ESTUDANTE e DISCIPLINA em uma única tabela obrigatória."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Relacionamentos N:N não podem ser representados diretamente por uma única FK; cria-se uma tabela associativa (ex.: MATRICULA) com FK para ESTUDANTE e FK para DISCIPLINA, podendo abrigar atributos do relacionamento (como nota e semestre).",
+      "wrong": {
+        "B": "PKs são indispensáveis para integridade de entidade.",
+        "C": "Atributos do relacionamento N:N ficam justamente na tabela associativa.",
+        "D": "Isso representaria apenas 1:N e violaria a 1ª Forma Normal ao tentar guardar vários valores.",
+        "E": "A fusão gera enorme redundância de dados (típica de 1:1 opcional em alguns casos)."
+      },
+      "legalRef": "Modelagem de Bancos de Dados — Mapeamento ER → Relacional.",
+      "tip": "1:N → FK vai pro lado N. N:N → nasce tabela nova (associativa)!"
+    }
+  },
+  {
+    "id": "tic-35",
+    "moduleId": "tic-bd-sql-pg",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "PostgreSQL — Controle de concorrência (MVCC)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "O PostgreSQL gerencia concorrência mantendo múltiplas versões das linhas para que leituras não bloqueiem escritas e escritas não bloqueiem leituras. Esse mecanismo denomina-se:",
+    "options": {
+      "A": "Hash Partitioning.",
+      "B": "Sharding horizontal automático.",
+      "C": "MVCC (Multi-Version Concurrency Control).",
+      "D": "Two-Phase Commit estrito.",
+      "E": "RAID 5."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "MVCC (Controle de Concorrência Multiversão) fornece a cada transação um snapshot consistente dos dados, garantindo alto desempenho concorrente sem bloqueios de leitura por escrita.",
+      "wrong": {
+        "A": "Particionamento divide tabelas grandes internamente.",
+        "B": "Sharding divide dados entre múltiplos servidores.",
+        "D": "2PC é protocolo para transações distribuídas.",
+        "E": "RAID 5 é redundância de discos."
+      },
+      "legalRef": "PostgreSQL — Arquitetura e Concorrência (MVCC).",
+      "tip": "No PostgreSQL, MVCC também explica por que existe o comando VACUUM (para limpar tuplas mortas geradas por UPDATE/DELETE)!"
+    }
+  },
+  {
+    "id": "tic-36",
+    "moduleId": "tic-seg-iso",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Segurança Web — SQL Injection",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Qual é a técnica MAIS eficaz e recomendada para prevenir ataques de SQL Injection em aplicações web?",
+    "options": {
+      "A": "Desabilitar o JavaScript no navegador do usuário.",
+      "B": "Utilizar consultas parametrizadas (Prepared Statements) ou ORM com bindings seguros.",
+      "C": "Esconder o formulário HTML usando CSS display: none.",
+      "D": "Concatenar strings manualmente após converter o texto para maiúsculas.",
+      "E": "Trocar o método HTTP de GET para POST."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "Consultas parametrizadas (Prepared Statements) separam estruturalmente o comando SQL dos dados enviados pelo usuário, impedindo que a entrada seja interpretada como instrução executável.",
+      "wrong": {
+        "A": "Validação apenas no cliente nunca protege o servidor.",
+        "C": "Segurança por obscuridade no cliente é facilmente contornada.",
+        "D": "Conversão de caixa não impede injeção SQL.",
+        "E": "POST continua vulnerável se o back-end concatenar strings SQL."
+      },
+      "legalRef": "Segurança em Aplicações Web — Prevenção de Injection.",
+      "tip": "Contra SQLi = Prepared Statements. Contra XSS = Escape/encoding de saída + CSP."
+    }
+  },
+  {
+    "id": "tic-37",
+    "moduleId": "tic-seg-iso",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Segurança Web — XSS e CSRF",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Um atacante injeta código JavaScript malicioso em um campo de comentário público; quando outros usuários visitam a página, o script é executado nos navegadores das vítimas para roubar cookies de sessão. Esse ataque chama-se:",
+    "options": {
+      "A": "CSRF (Cross-Site Request Forgery).",
+      "B": "XSS armazenado (Stored Cross-Site Scripting).",
+      "C": "SQL Injection cego.",
+      "D": "ARP Spoofing.",
+      "E": "DDoS volumétrico."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "No XSS armazenado (persistente), o script malicioso fica salvo no banco de dados/servidor e é executado no navegador de cada vítima que carrega a página afetada.",
+      "wrong": {
+        "A": "CSRF engana o navegador da vítima autenticada para enviar uma requisição forjada a outro site.",
+        "C": "SQLi ataca o interpretador de banco de dados, não o navegador.",
+        "D": "ARP Spoofing atua na camada 2 (enlace) da rede local.",
+        "E": "DDoS visa esgotar disponibilidade de rede/servidor."
+      },
+      "legalRef": "Segurança em Aplicações Web.",
+      "tip": "XSS executa script malicioso NO navegador da vítima. Cookie com flag HttpOnly ajuda a mitigar roubo via document.cookie!"
+    }
+  },
+  {
+    "id": "tic-38",
+    "moduleId": "tic-seg-iso",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Criptografia — Simétrica vs. Assimétrica vs. Hash",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Para garantir integridade e autenticidade (não repúdio) de um documento digital por meio de ASSINATURA DIGITAL, o emissor cifra o resumo criptográfico (hash) do documento usando:",
+    "options": {
+      "A": "A chave pública do emissor.",
+      "B": "A chave privada do destinatário.",
+      "C": "Uma chave simétrica pública.",
+      "D": "A chave privada do emissor.",
+      "E": "Apenas codificação Base64."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "Na assinatura digital, calcula-se o hash do documento e cifra-se esse hash com a CHAVE PRIVADA do emissor. Qualquer destinatário valida usando a CHAVE PÚBLICA do emissor — garantindo integridade, autenticidade e não repúdio.",
+      "wrong": {
+        "A": "Se fosse com a pública do emissor, não provaria autoria (não repúdio) e a verificação não faria sentido.",
+        "B": "A chave privada do destinatário nunca sai da posse dele (e é usada para decifrar confidencialidade).",
+        "C": "Chave simétrica compartilhada não garante não repúdio perante terceiros.",
+        "E": "Base64 é apenas codificação reversível, sem segurança criptográfica."
+      },
+      "legalRef": "Criptografia e Assinatura Digital.",
+      "tip": "CONFIDENCIALIDADE = cifra com PÚBLICA do destinatário (só ele abre com a privada dele). ASSINATURA = cifra hash com PRIVADA do emissor (todos validam com a pública dele)."
+    }
+  },
+  {
+    "id": "tic-39",
+    "moduleId": "tic-seg-iso",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "ISO/IEC 27001 e 27002",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Sobre a relação entre as normas ABNT NBR ISO/IEC 27001 e ISO/IEC 27002, assinale a alternativa CORRETA:",
+    "options": {
+      "A": "A ISO/IEC 27002 é a norma certificável que define os requisitos do SGSI.",
+      "B": "A ISO/IEC 27002 substitui a LGPD no Brasil.",
+      "C": "A ISO/IEC 27001 define os requisitos para estabelecer, implementar, manter e melhorar continuamente um SGSI (sendo certificável); a ISO/IEC 27002 traz o código de práticas/orientações detalhadas para controles.",
+      "D": "A ISO/IEC 27001 proíbe o uso de computação em nuvem.",
+      "E": "Ambas tratam exclusivamente de cabeamento estruturado."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "ISO/IEC 27001 = requisitos do Sistema de Gestão de Segurança da Informação (SGSI), passível de certificação. ISO/IEC 27002 = diretrizes/melhores práticas para implementação dos controles de segurança da informação.",
+      "wrong": {
+        "A": "Inverteu: 27002 não é certificável.",
+        "B": "Normas técnicas complementam, mas nunca substituem a lei.",
+        "D": "Pelo contrário, a edição 2022 inclui controle específico para serviços em nuvem.",
+        "E": "Cabeamento é tratado por normas como ANSI/TIA e NBR 14565."
+      },
+      "legalRef": "ABNT NBR ISO/IEC 27001 e 27002.",
+      "tip": "Decore: 27001 = REQUISITOS (certificável, termina em 1 = 'primeira/certificação'). 27002 = CONTROLES/DIRETRIZES."
+    }
+  },
+  {
+    "id": "tic-40",
+    "moduleId": "tic-seg-iso",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Segurança — Tríade CID",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Um ataque de Ransomware que criptografa todos os arquivos de um servidor impedindo que a equipe acesse o sistema acadêmico viola diretamente qual pilar da tríade clássica da segurança da informação?",
+    "options": {
+      "A": "Nenhuma propriedade de segurança.",
+      "B": "Somente conformidade tributária.",
+      "C": "Exclusivamente autenticidade.",
+      "D": "Apenas não repúdio.",
+      "E": "Disponibilidade (além de afetar a integridade e potencialmente confidencialidade caso haja exfiltração)."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Tornar dados e sistemas inacessíveis aos usuários legítimos viola diretamente a DISPONIBILIDADE (e, se o atacante também vazar os dados — dupla extorsão — viola a confidencialidade).",
+      "wrong": {
+        "A": "Ransomware é um dos incidentes mais graves de segurança.",
+        "B": "Fora do escopo técnico.",
+        "C": "Autenticidade refere-se à verificação da identidade.",
+        "D": "Não repúdio impede negar autoria de uma ação."
+      },
+      "legalRef": "Segurança da Informação — Princípios CID.",
+      "tip": "Confidencialidade (sigilo), Integridade (não alterado), Disponibilidade (acessível quando necessário)."
+    }
+  },
+  {
+    "id": "tic-41",
+    "moduleId": "tic-seg-iso",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "LGPD — Segurança e incidentes",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Segundo o art. 48 da LGPD (Lei nº 13.709/2018), o controlador deverá comunicar à autoridade nacional (ANPD) e ao titular a ocorrência de incidente de segurança com dados pessoais quando:",
+    "options": {
+      "A": "Possa acarretar risco ou dano relevante aos titulares.",
+      "B": "Nunca deve comunicar ao titular para evitar pânico.",
+      "C": "Ocorrer qualquer tentativa de acesso falhada em firewall.",
+      "D": "Apenas se o incidente envolver mais de 10 milhões de registros.",
+      "E": "Somente mediante ordem judicial prévia."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "O art. 48 exige comunicação em prazo razoável sempre que o incidente de segurança possa acarretar RISCO ou DANO RELEVANTE aos titulares (regulamentado pela Resolução CD/ANPD nº 15/2024: prazo de 3 dias úteis como regra geral).",
+      "wrong": {
+        "B": "O titular tem direito legal de ser comunicado.",
+        "C": "Tentativas bloqueadas sem comprometimento não precisam de notificação à ANPD.",
+        "D": "Não existe piso mínimo de 10 milhões na lei.",
+        "E": "É dever legal direto do controlador, sem exigir ordem judicial."
+      },
+      "legalRef": "LGPD (Lei nº 13.709/2018), art. 48.",
+      "tip": "Critério da LGPD para notificar incidente = RISCO ou DANO RELEVANTE aos titulares."
+    }
+  },
+  {
+    "id": "tic-42",
+    "moduleId": "tic-java-spring",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Java — Escopo e passagem de parâmetros",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Em Java, a passagem de parâmetros para métodos ocorre:",
+    "options": {
+      "A": "Sempre por valor (copia-se o valor do tipo primitivo ou o valor da referência do objeto).",
+      "B": "Por cópia profunda automática de todos os objetos.",
+      "C": "Por referência para tipos primitivos e por valor para objetos.",
+      "D": "Sempre por referência para qualquer tipo.",
+      "E": "Apenas via ponteiros explícitos como em C."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Java é estritamente pass-by-value: para primitivos copia o valor; para objetos copia o valor da referência (endereço). Por isso alterar atributos via referência afeta o objeto original, mas reatribuir o parâmetro ('obj = new ...') não altera a variável do chamador.",
+      "wrong": {
+        "B": "Java não faz deep copy automático ao passar argumentos.",
+        "C": "Inverteu o conceito.",
+        "D": "Reatribuir o parâmetro dentro do método não altera a variável externa.",
+        "E": "Java não expõe aritmética explícita de ponteiros."
+      },
+      "legalRef": "Java Language Specification — Passagem de parâmetros.",
+      "tip": "Pegadinha clássica de Java: 'é sempre por valor!' (inclusive a referência do objeto é copiada por valor)."
+    }
+  },
+  {
+    "id": "tic-43",
+    "moduleId": "tic-web-php-js",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "JavaScript — Arrow functions e Array.map/filter",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Qual é a saída no console do código JavaScript ES6 abaixo?\nconst nums = [1, 2, 3, 4];\nconst out = nums.filter(n => n % 2 === 0).map(n => n * 10);\nconsole.log(out);",
+    "options": {
+      "A": "[20, 40]",
+      "B": "[10, 20, 30, 40]",
+      "C": "[2, 4]",
+      "D": "60",
+      "E": "[10, 30]"
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "filter mantém apenas os pares ([2, 4]); em seguida map multiplica cada um por 10, gerando [20, 40] sem alterar o array original nums.",
+      "wrong": {
+        "B": "Ignora o filter.",
+        "C": "Ignora o map.",
+        "D": "60 seria o resultado se houvesse um .reduce((a,b) => a+b, 0) no final.",
+        "E": "Selecionaria ímpares (n % 2 !== 0)."
+      },
+      "legalRef": "JavaScript ES6+ — Métodos funcionais de Array.",
+      "tip": "filter = seleciona subconjunto; map = transforma cada item mantendo o tamanho; reduce = reduz tudo a um valor."
+    }
+  },
+  {
+    "id": "tic-44",
+    "moduleId": "tic-bd-sql-pg",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "SQL — Chaves e integridade referencial",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "A restrição de integridade que garante que o valor de uma chave estrangeira (FOREIGN KEY) em uma tabela filha exista previamente na chave primária/única da tabela pai (ou seja NULL, quando permitido) denomina-se:",
+    "options": {
+      "A": "Integridade de domínio.",
+      "B": "Integridade de índice.",
+      "C": "Integridade referencial.",
+      "D": "Normalização 3FN.",
+      "E": "Restrição CHECK."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Integridade REFERENCIAL impede registros órfãos garantindo que toda FK aponte para uma PK/UNIQUE existente na tabela referenciada (ou NULL).",
+      "wrong": {
+        "A": "Integridade de domínio restringe valores válidos/tipos de uma coluna.",
+        "B": "Índice melhora desempenho de consulta.",
+        "D": "Normalização elimina dependências transitivas e redundância.",
+        "E": "CHECK valida expressões booleanas por linha (ex.: idade >= 0)."
+      },
+      "legalRef": "Bancos de Dados Relacionais — Integridade referencial.",
+      "tip": "PK não nula/única = integridade de ENTIDADE. FK apontando pro pai = integridade REFERENCIAL. Tipo/faixa válida = DOMÍNIO."
+    }
+  },
+  {
+    "id": "tic-45",
+    "moduleId": "tic-testes-git",
+    "area": "especificos",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Testes — Doubles (Mock vs. Stub)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Em testes unitários automatizados, quando se utiliza um objeto substituto que fornece respostas pré-programadas fixas às chamadas feitas durante o teste (sem focar na verificação de como ele foi invocado), esse test double é chamado de:",
+    "options": {
+      "A": "Stub.",
+      "B": "Mutante.",
+      "C": "Profiler.",
+      "D": "Linter.",
+      "E": "Branch."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "STUB retorna respostas prontas pré-configuradas para isolar a unidade testada (verificação de estado). Já MOCK verifica também expectativas de comportamento/interação (se o método X foi chamado N vezes com os parâmetros Y).",
+      "wrong": {
+        "B": "Mutante pertence a teste de mutação (alteração intencional do código).",
+        "C": "Profiler mede consumo de CPU/memória.",
+        "D": "Linter realiza análise estática de estilo/erros.",
+        "E": "Branch pertence ao controle de versão (Git)."
+      },
+      "legalRef": "Testes de Unidade — Test Doubles (Gerard Meszaros / Martin Fowler).",
+      "tip": "Stub = só devolve resposta pronta. Mock = devolve resposta E verifica se/quantas vezes foi chamado!"
+    }
+  }
+]

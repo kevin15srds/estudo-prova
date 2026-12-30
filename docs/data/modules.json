@@ -1,0 +1,224 @@
+{
+  "tracks": [
+    {
+      "id": "portugues",
+      "title": "Língua Portuguesa",
+      "icon": "📘",
+      "badge": "Comum · Peso 2,0 (20 pts)"
+    },
+    {
+      "id": "legislacao",
+      "title": "Legislação e Fund. da Adm. Pública",
+      "icon": "⚖️",
+      "badge": "Comum · Peso 1,0 (20 pts)"
+    },
+    {
+      "id": "ti-comum",
+      "title": "TI — Interseção 2 em 1",
+      "icon": "🔁",
+      "badge": "Técnico + Analista · Peso 2,0"
+    },
+    {
+      "id": "ti-tecnico",
+      "title": "TI — Exclusivo Técnico em TI",
+      "icon": "🖥️",
+      "badge": "Manhã (D-1) · Peso 2,0"
+    },
+    {
+      "id": "ti-analista",
+      "title": "TI — Exclusivo Analista Dev.",
+      "icon": "🚀",
+      "badge": "Tarde (E-1) · Peso 2,0"
+    }
+  ],
+  "modules": [
+    {
+      "id": "pt-morfologia",
+      "trackId": "portugues",
+      "cargos": ["tecnico", "analista"],
+      "icon": "🧩",
+      "title": "Morfologia e Classes de Palavras",
+      "description": "Verbos, pronomes, conjunções, formação e estrutura das palavras."
+    },
+    {
+      "id": "pt-sintaxe",
+      "trackId": "portugues",
+      "cargos": ["tecnico", "analista"],
+      "icon": "🔗",
+      "title": "Sintaxe, Concordância e Regência",
+      "description": "Termos da oração, período composto, crase, pontuação e concordância."
+    },
+    {
+      "id": "pt-interpretacao-ortografia",
+      "trackId": "portugues",
+      "cargos": ["tecnico", "analista"],
+      "icon": "📖",
+      "title": "Interpretação, Semântica e Ortografia",
+      "description": "Compreensão textual, significação, acentuação e fonologia."
+    },
+
+    {
+      "id": "leg-fundamentos",
+      "trackId": "legislacao",
+      "cargos": ["tecnico", "analista"],
+      "icon": "🏛️",
+      "title": "Fundamentos, Atos e Poderes",
+      "description": "Princípios, org. administrativa, poderes, atos, controle e resp. civil."
+    },
+    {
+      "id": "leg-etica-improbidade",
+      "trackId": "legislacao",
+      "cargos": ["tecnico", "analista"],
+      "icon": "🛡️",
+      "title": "Ética e Improbidade (Atualizada)",
+      "description": "Decreto nº 1.171/1994 e Lei nº 8.429/1992 pós-Lei nº 14.230/2021."
+    },
+    {
+      "id": "leg-cf88",
+      "trackId": "legislacao",
+      "cargos": ["tecnico", "analista"],
+      "icon": "📜",
+      "title": "CF/88 — Títulos I a IV",
+      "description": "Princípios, direitos fundamentais, Estado e Poderes."
+    },
+    {
+      "id": "leg-licitacoes",
+      "trackId": "legislacao",
+      "cargos": ["tecnico", "analista"],
+      "icon": "📝",
+      "title": "Nova Lei de Licitações (14.133/2021)",
+      "description": "Modalidades, fases, contratação direta, contratos e sanções."
+    },
+    {
+      "id": "leg-processo-lrf",
+      "trackId": "legislacao",
+      "cargos": ["tecnico", "analista"],
+      "icon": "📂",
+      "title": "Processo Adm. (9.784) e LRF (LC 101)",
+      "description": "Prazos, recursos, autotutela, limites de pessoal e transparência."
+    },
+    {
+      "id": "leg-lai-lgpd-especiais",
+      "trackId": "legislacao",
+      "cargos": ["tecnico", "analista"],
+      "icon": "🔒",
+      "title": "LAI, LGPD, Assédio e Igualdade Racial",
+      "description": "Leis 12.527, Dec. 7.724, 13.709, 14.540/2023 e 12.288/2010."
+    },
+
+    {
+      "id": "tic-java-spring",
+      "trackId": "ti-comum",
+      "cargos": ["tecnico", "analista"],
+      "icon": "☕",
+      "title": "Java, Jakarta/JEE e Spring Boot",
+      "description": "Recursos da linguagem, exceções, coleções, injeção e REST."
+    },
+    {
+      "id": "tic-web-php-js",
+      "trackId": "ti-comum",
+      "cargos": ["tecnico", "analista"],
+      "icon": "🌐",
+      "title": "PHP/Laravel, JavaScript, HTML5 e CSS3",
+      "description": "Desenvolvimento web moderno, DOM, ES6+ e ecossistema PHP."
+    },
+    {
+      "id": "tic-poo-uml-padroes",
+      "trackId": "ti-comum",
+      "cargos": ["tecnico", "analista"],
+      "icon": "🏗️",
+      "title": "POO, UML, Design Patterns e MVC",
+      "description": "Pilares OO, diagramas UML, padrões GoF e arquitetura em camadas."
+    },
+    {
+      "id": "tic-testes-git",
+      "trackId": "ti-comum",
+      "cargos": ["tecnico", "analista"],
+      "icon": "🧪",
+      "title": "Testes de Software e Git",
+      "description": "Níveis de teste, pirâmide e versionamento distribuído."
+    },
+    {
+      "id": "tic-bd-sql-pg",
+      "trackId": "ti-comum",
+      "cargos": ["tecnico", "analista"],
+      "icon": "🗄️",
+      "title": "Modelagem ER, SQL e PostgreSQL",
+      "description": "Chaves, JOINs, transações, ACID e comandos essenciais."
+    },
+    {
+      "id": "tic-seg-iso",
+      "trackId": "ti-comum",
+      "cargos": ["tecnico", "analista"],
+      "icon": "🔐",
+      "title": "Segurança Web e ISO 27001/27002",
+      "description": "Criptografia, ataques web, SGSI e conformidade LGPD."
+    },
+
+    {
+      "id": "tec-hw-algoritmos",
+      "trackId": "ti-tecnico",
+      "cargos": ["tecnico"],
+      "icon": "⚙️",
+      "title": "Hardware, Algoritmos e Estruturas",
+      "description": "Memórias, periféricos, álgebra booleana, pilhas, filas, árvores e grafos."
+    },
+    {
+      "id": "tec-ts-shell-web",
+      "trackId": "ti-tecnico",
+      "cargos": ["tecnico"],
+      "icon": "🌍",
+      "title": "TypeScript, Shell, Nginx, HTTP e JSF/JPA",
+      "description": "HTTP 1.1/2/3, WebSocket, Ajax, proxy reverso e frameworks Java EE."
+    },
+    {
+      "id": "tec-bd-so-redes",
+      "trackId": "ti-tecnico",
+      "cargos": ["tecnico"],
+      "icon": "🖧",
+      "title": "SQL Server/MySQL, Linux e Redes",
+      "description": "Triggers, permissões Linux, OSI/TCP-IP, IPv6, VLAN e iptables."
+    },
+    {
+      "id": "tec-seg-normas",
+      "trackId": "ti-tecnico",
+      "cargos": ["tecnico"],
+      "icon": "⚖️",
+      "title": "Marco Civil, GDPR e ISO 27005/15999",
+      "description": "Lei 12.965/2014, proteção europeia, riscos e continuidade."
+    },
+
+    {
+      "id": "ana-requisitos-agil-qualidade",
+      "trackId": "ti-analista",
+      "cargos": ["analista"],
+      "icon": "🔄",
+      "title": "Requisitos, Ágil e Qualidade",
+      "description": "Scrum, Kanban, XP, cobertura de código e análise estática."
+    },
+    {
+      "id": "ana-seg-interop-emag",
+      "trackId": "ti-analista",
+      "cargos": ["analista"],
+      "icon": "🧱",
+      "title": "OWASP, OAuth2, REST, e-PING e eMAG",
+      "description": "Secure SDLC, SSO, interoperabilidade e acessibilidade digital."
+    },
+    {
+      "id": "ana-python-devops-dados",
+      "trackId": "ti-analista",
+      "cargos": ["analista"],
+      "icon": "🐳",
+      "title": "Python/Django, DevOps, DW/BI e PG Av.",
+      "description": "Plone, XML/JSON, CI/CD, Docker, normalização, OLAP e PostgreSQL avançado."
+    },
+    {
+      "id": "ana-ia-governanca-in94",
+      "trackId": "ti-analista",
+      "cargos": ["analista"],
+      "icon": "🤖",
+      "title": "IA/LLMs, Governança TI e IN 94/2022",
+      "description": "ML/GenAI, COBIT, ITIL, PMBOK, PPSI 2.0, Lei 14.129 e contratações de TIC."
+    }
+  ]
+}

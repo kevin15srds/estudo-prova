@@ -1,0 +1,932 @@
+[
+  {
+    "id": "ana-01",
+    "moduleId": "ana-requisitos-agil-qualidade",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Engenharia de Requisitos — Funcionais vs. Não funcionais",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Em um projeto de sistema acadêmico para o IF Sudeste MG, a especificação 'O sistema deve responder a 95% das consultas de notas em até 2 segundos sob carga de 1.000 usuários simultâneos e atender às diretrizes de acessibilidade eMAG' descreve requisitos:",
+    "options": {
+      "A": "Exclusivamente funcionais.",
+      "B": "Histórias de usuário inválidas.",
+      "C": "Não funcionais (desempenho/usabilidade/conformidade).",
+      "D": "Apenas de banco de dados físico.",
+      "E": "Restrições exclusivas de Scrum."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Requisitos NÃO FUNCIONAIS especificam atributos de qualidade, restrições de desempenho (latência, concorrência), segurança, portabilidade e conformidade (como eMAG/LGPD) — isto é, 'como' o sistema deve se comportar.",
+      "wrong": {
+        "A": "Requisitos funcionais descrevem 'o que' o sistema faz (ex.: 'emitir histórico escolar em PDF').",
+        "B": "É um exemplo claro e mensurável de requisito não funcional.",
+        "D": "Não se limitam à camada física de BD.",
+        "E": "Requisitos não funcionais existem em qualquer metodologia."
+      },
+      "legalRef": "Engenharia de Requisitos — Sommerville / Pressman.",
+      "tip": "Funcional = O QUE faz. Não funcional = COMO/QUÃO BEM faz (tempo, segurança, disponibilidade, acessibilidade) — e deve ser mensurável!"
+    }
+  },
+  {
+    "id": "ana-02",
+    "moduleId": "ana-requisitos-agil-qualidade",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Scrum — Responsabilidades e eventos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "De acordo com o Guia Scrum (2020), qual responsabilidade pertence EXCLUSIVAMENTE ao Product Owner (PO)?",
+    "options": {
+      "A": "Estimular a arquitetura técnica e escrever o código de produção.",
+      "B": "Remover impedimentos técnicos diários e facilitar o processo ágil.",
+      "C": "Definir individualmente as horas extras dos Developers.",
+      "D": "Maximizar o valor do produto resultante do trabalho do Scrum Team e gerenciar/ordenar efetivamente o Product Backlog.",
+      "E": "Gerenciar o Sprint Backlog durante a execução da Sprint."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "O Product Owner é responsável único por maximizar o valor do produto e gerenciar efetivamente o Product Backlog (objetivo do produto, itens claros e ordenação).",
+      "wrong": {
+        "A": "Desenvolvimento/qualidade técnica cabe aos Developers.",
+        "B": "Facilitar o Scrum e remover impedimentos é função do Scrum Master.",
+        "C": "Times Scrum são autogerenciáveis.",
+        "E": "O Sprint Backlog pertence aos Developers (plano feito por e para eles)."
+      },
+      "legalRef": "Scrum Guide (2020) — Accountabilities.",
+      "tip": "No Guia Scrum 2020: não existem 'papéis' (roles) e sim 3 'responsabilidades' (accountabilities): PO, Scrum Master e Developers!"
+    }
+  },
+  {
+    "id": "ana-03",
+    "moduleId": "ana-requisitos-agil-qualidade",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Kanban — Princípios e WIP",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No método Kanban aplicado ao desenvolvimento e manutenção de software, limitar explicitamente o WIP (Work in Progress) tem como objetivo principal:",
+    "options": {
+      "A": "Aumentar o número de tarefas iniciadas simultaneamente sem concluí-las.",
+      "B": "Impedir qualquer melhoria contínua.",
+      "C": "Obrigar o uso de Sprints fixas de 4 semanas.",
+      "D": "Eliminar a visualização do quadro de trabalho.",
+      "E": "Reduzir gargalos e tempo de ciclo (lead/cycle time), promovendo fluxo contínuo ('pare de começar e comece a terminar')."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Limitar o WIP impede sobrecarga e troca constante de contexto, evidencia gargalos imediatamente e reduz o tempo médio de entrega (cycle time / lead time).",
+      "wrong": {
+        "A": "É exatamente o oposto do Kanban.",
+        "B": "Evolução incremental/melhoria contínua é pilar do Kanban.",
+        "C": "Kanban é orientado a fluxo contínuo, não exige Sprints de tempo fixo.",
+        "D": "Visualizar o trabalho é prática central do Kanban."
+      },
+      "legalRef": "Métodos Ágeis — Kanban.",
+      "tip": "Scrum = iterações fixas (Sprints). Kanban = fluxo contínuo + limite de WIP + visualização."
+    }
+  },
+  {
+    "id": "ana-04",
+    "moduleId": "ana-requisitos-agil-qualidade",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Extreme Programming (XP)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa que apresenta apenas práticas técnicas típicas da metodologia ágil Extreme Programming (XP):",
+    "options": {
+      "A": "Revisão de código apenas após 12 meses de desenvolvimento.",
+      "B": "Proibição de testes automatizados e código proprietário individual.",
+      "C": "Termo de Abertura do Projeto, EAP e análise de valor agregado (EVM).",
+      "D": "Programação em par (pair programming), TDD, refatoração contínua e integração contínua.",
+      "E": "Diagrama de Gantt rígido sem feedback do cliente."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "XP destaca-se por práticas de engenharia de software disciplinadas: programação em par, TDD (Test-Driven Development), refatoração, integração contínua, propriedade coletiva do código, código padrão e releases curtos.",
+      "wrong": {
+        "A": "XP promove feedback rápido e contínuo.",
+        "B": "XP incentiva testes automatizados e propriedade coletiva do código.",
+        "C": "São artefatos tradicionais do PMBOK.",
+        "E": "Contradiz o valor ágil de adaptação e cliente presente."
+      },
+      "legalRef": "Metodologias Ágeis — Extreme Programming (XP).",
+      "tip": "Scrum foca em gestão do processo/produto; XP foca em práticas técnicas de engenharia (TDD, par, refatoração, CI)!"
+    }
+  },
+  {
+    "id": "ana-05",
+    "moduleId": "ana-requisitos-agil-qualidade",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Qualidade — Análise estática de código-fonte",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Qual ferramenta/técnica analisa o código-fonte em busca de bugs potenciais, code smells e vulnerabilidades de segurança SEM executar o programa (análise estática / SAST)?",
+    "options": {
+      "A": "Monitoramento de logs em produção.",
+      "B": "Teste dinâmico de penetração (DAST).",
+      "C": "Teste de usabilidade com usuários finais.",
+      "D": "Teste de carga com JMeter.",
+      "E": "Análise estática com ferramentas como SonarQube."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Análise estática (SAST — Static Application Security Testing, ex.: SonarQube, SpotBugs, ESLint) inspeciona o código-fonte/bytecode sem executá-lo, detectando code smells, complexidade excessiva e falhas de segurança cedo no ciclo de vida.",
+      "wrong": {
+        "A": "Logs ocorrem em runtime.",
+        "B": "DAST testa a aplicação em execução (caixa-preta).",
+        "C": "Usabilidade exige interação real com o sistema.",
+        "D": "JMeter executa requisições contra a aplicação rodando (dinâmico)."
+      },
+      "legalRef": "Qualidade e Segurança de Software — Análise estática (SAST).",
+      "tip": "SAST (estático) = lê o código SEM executar (SonarQube). DAST (dinâmico) = ataca o app rodando!"
+    }
+  },
+  {
+    "id": "ana-06",
+    "moduleId": "ana-requisitos-agil-qualidade",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Cobertura de código",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Sobre a métrica de cobertura de código (code coverage) em testes automatizados, assinale a afirmação CORRETA:",
+    "options": {
+      "A": "100% de cobertura de linhas garante matematicamente que o software está livre de bugs.",
+      "B": "Cobertura de código dispensa a necessidade de asserções (asserts) nos testes.",
+      "C": "Cobertura de código é uma técnica exclusiva de caixa-preta.",
+      "D": "Quanto menor a cobertura de ramos, mais confiável é o teste estrutural.",
+      "E": "A cobertura de ramos (branch coverage) é mais forte que a cobertura de instruções/linhas, pois exige testar ambos os resultados (verdadeiro e falso) de cada decisão."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Cobertura de ramos/decisões (branch coverage) obriga que cada desvio condicional (if/else, switch) seja exercitado tanto no caminho verdadeiro quanto no falso, sendo mais rigorosa que statement/line coverage.",
+      "wrong": {
+        "A": "Cobertura de 100% não prova ausência de bugs lógicos nem de requisitos ausentes.",
+        "B": "Testes sem asserções apenas executam linhas sem validar resultados.",
+        "C": "É uma técnica estrutural de caixa-branca.",
+        "D": "O oposto: maior cobertura de ramos reduz lacunas não testadas."
+      },
+      "legalRef": "Testes de Software — Cobertura estrutural.",
+      "tip": "Hierarquia: cobertura de instruções/linhas < cobertura de ramos/decisões < cobertura de condições múltiplas."
+    }
+  },
+  {
+    "id": "ana-07",
+    "moduleId": "ana-seg-interop-emag",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Secure SDLC — Security & Privacy by Design",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "De acordo com o Guia de Privacidade e Segurança desde a Concepção e por Padrão (PPSI 2.0) e as práticas de Secure SDLC, incorporar controles de segurança e privacidade desde o levantamento de requisitos ('shift-left') caracteriza:",
+    "options": {
+      "A": "Revisão de código apenas após um incidente em produção.",
+      "B": "Abertura irrestrita de permissões como configuração padrão.",
+      "C": "Security by Design e Privacy by Design.",
+      "D": "Segurança por obscuridade.",
+      "E": "Substituição da criptografia por backups manuais."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Security by Design e Privacy by Design determinam que segurança e proteção de dados nasçam integradas à arquitetura e aos requisitos desde a concepção, enquanto 'by Default' garante o nível mais restritivo de privacidade por padrão.",
+      "wrong": {
+        "A": "É exatamente a abordagem reativa que o Secure SDLC combate.",
+        "B": "Viola o princípio do menor privilégio e Privacy by Default.",
+        "D": "Esconder o funcionamento do sistema não constitui segurança real.",
+        "E": "Backup não substitui confidencialidade/criptografia."
+      },
+      "legalRef": "PPSI 2.0 (Guias Privacy/Security by Design) · LGPD, art. 46, § 2º.",
+      "tip": "Cai demais em Analista de TI! Lembre do 'shift-left': quanto antes encontrar falhas de segurança no SDLC, menor o custo de correção."
+    }
+  },
+  {
+    "id": "ana-08",
+    "moduleId": "ana-seg-interop-emag",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "OWASP Top 10 — Broken Access Control",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Um usuário comum autenticado altera o parâmetro na URL de '/api/alunos/123/boletim' para '/api/alunos/456/boletim' e consegue visualizar as notas de outro estudante porque o servidor não validou se o registro pertence ao usuário logado. No OWASP Top 10 (2021), essa falha pertence à categoria:",
+    "options": {
+      "A": "A06 — Vulnerable and Outdated Components.",
+      "B": "A04 — Insecure Design.",
+      "C": "A09 — Security Logging and Monitoring Failures.",
+      "D": "A01 — Broken Access Control (Quebra de Controle de Acesso).",
+      "E": "SQL Injection."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "Permitir que um usuário acesse recursos de terceiros trocando o ID (IDOR — Insecure Direct Object Reference) é exemplo clássico de A01:2021 — Broken Access Control (o #1 do OWASP Top 10).",
+      "wrong": {
+        "A": "Trata de bibliotecas/frameworks desatualizados com CVEs conhecidas.",
+        "B": "Categoria mais ampla sobre falhas de design arquitetural.",
+        "C": "Trata de ausência de registro/alertas de eventos de segurança.",
+        "E": "Não há injeção de comandos SQL no exemplo."
+      },
+      "legalRef": "OWASP Top 10 (2021) — A01: Broken Access Control.",
+      "tip": "O #1 do OWASP Top 10 (2021) deixou de ser Injection e virou Broken Access Control (inclui IDOR)!"
+    }
+  },
+  {
+    "id": "ana-09",
+    "moduleId": "ana-seg-interop-emag",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "OAuth2 e SSO (Single Sign-On)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Sobre os protocolos OAuth 2.0, OpenID Connect (OIDC) e o conceito de SSO (Single Sign-On), assinale a alternativa CORRETA:",
+    "options": {
+      "A": "Refresh Token tem sempre duração mais curta que Access Token.",
+      "B": "OAuth 2.0 é um framework focado em AUTORIZAÇÃO delegada; OpenID Connect (OIDC) adiciona a camada de AUTENTICAÇÃO sobre o OAuth 2.0 (ex.: ID Token JWT).",
+      "C": "SSO obriga o usuário a digitar senha separada em cada módulo interno.",
+      "D": "Access Tokens no OAuth 2.0 não podem ter escopo limitado.",
+      "E": "OAuth 2.0 exige que o cliente de terceiros armazene a senha em texto puro do usuário."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "OAuth 2.0 foi projetado para AUTORIZAÇÃO (conceder acesso limitado via Access Token sem expor a senha). O OpenID Connect (OIDC) estende o OAuth 2.0 para fornecer AUTENTICAÇÃO padronizada (ID Token em formato JWT).",
+      "wrong": {
+        "A": "Refresh Token dura mais (permite renovar Access Tokens curtos).",
+        "C": "SSO (Single Sign-On) permite autenticar UMA vez e acessar vários sistemas integrados.",
+        "D": "Escopos (scopes) são recurso central do OAuth 2.0 (menor privilégio).",
+        "E": "O grande objetivo do OAuth 2.0 é evitar compartilhar senhas com aplicações terceiras."
+      },
+      "legalRef": "Autenticação e Autorização — OAuth 2.0 (RFC 6749), OIDC e SSO.",
+      "tip": "Decore: OAuth 2.0 = Autorização (Access Token). OpenID Connect = Autenticação (ID Token). Gov.br usa OAuth2/OIDC!"
+    }
+  },
+  {
+    "id": "ana-10",
+    "moduleId": "ana-seg-interop-emag",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Modelagem de ameaças — STRIDE",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Na metodologia STRIDE de modelagem de ameaças da Microsoft, a letra 'R' representa 'Repudiation' (Repúdio), que corresponde diretamente à violação de qual propriedade de segurança?",
+    "options": {
+      "A": "Performance de rede.",
+      "B": "Confidencialidade.",
+      "C": "Integridade de layout CSS.",
+      "D": "Disponibilidade.",
+      "E": "Não repúdio / irretratabilidade (impedir que alguém negue uma ação realizada)."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "No STRIDE: Spoofing (autenticidade), Tampering (integridade), Repudiation (não repúdio), Information Disclosure (confidencialidade), Denial of Service (disponibilidade) e Elevation of Privilege (autorização).",
+      "wrong": {
+        "A": "Fora do escopo do STRIDE.",
+        "B": "Confidencialidade corresponde a Information Disclosure ('I').",
+        "C": "Fora do escopo de segurança.",
+        "D": "Disponibilidade corresponde a Denial of Service ('D')."
+      },
+      "legalRef": "Desenvolvimento Seguro — Modelagem de Ameaças (STRIDE).",
+      "tip": "STRIDE = S(falsificação) T(adulteração) R(repúdio) I(vazamento) D(negação serviço) E(elevação privilégio)."
+    }
+  },
+  {
+    "id": "ana-11",
+    "moduleId": "ana-seg-interop-emag",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Arquitetura RESTful — Idempotência",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Em APIs RESTful sobre HTTP, quais métodos são classificados como IDEMPOTENTES (executar a mesma requisição várias vezes produz o mesmo estado final no servidor que executá-la uma única vez)?",
+    "options": {
+      "A": "POST e CONNECT.",
+      "B": "Nenhum método HTTP é idempotente.",
+      "C": "Apenas PATCH e POST.",
+      "D": "POST apenas.",
+      "E": "GET, PUT e DELETE (além de HEAD/OPTIONS)."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "GET, HEAD, OPTIONS, PUT e DELETE são idempotentes conforme a RFC 9110. POST NÃO é idempotente (chamar 2× normalmente cria 2 recursos). PATCH geralmente não é garantido como idempotente.",
+      "wrong": {
+        "A": "POST não é idempotente.",
+        "B": "Incorreto — a especificação HTTP define expressamente a idempotência.",
+        "C": "POST não é idempotente.",
+        "D": "POST é justamente o exemplo clássico de método NÃO idempotente."
+      },
+      "legalRef": "Padrão RESTful / HTTP (RFC 9110).",
+      "tip": "Seguro (read-only): GET/HEAD/OPTIONS. Idempotentes: GET/HEAD/OPTIONS/PUT/DELETE. NÃO idempotente: POST!"
+    }
+  },
+  {
+    "id": "ana-12",
+    "moduleId": "ana-seg-interop-emag",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "e-PING — Interoperabilidade",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Segundo a arquitetura e-PING (Padrões de Interoperabilidade de Governo Eletrônico), sobre sua obrigatoriedade e políticas norteadoras, é CORRETO afirmar que ela:",
+    "options": {
+      "A": "Trata exclusivamente de compra de mobiliário de escritório.",
+      "B": "É de observância obrigatória pelos órgãos e entidades integrantes do SISP do Poder Executivo Federal, priorizando padrões abertos e software público/livre.",
+      "C": "Substitui integralmente o protocolo TCP/IP.",
+      "D": "Prioriza padrões proprietários fechados sobre padrões abertos.",
+      "E": "É obrigatória para empresas privadas brasileiras sem relação com o governo."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "Conforme o documento oficial da e-PING, ela define especificações mínimas de interoperabilidade obrigatórias para os órgãos/entidades do SISP (Poder Executivo Federal), adotando preferencialmente padrões abertos e priorizando software livre/público.",
+      "wrong": {
+        "A": "Regula interoperabilidade de TIC (interconexão, segurança, meios de acesso, organização/intercâmbio e áreas de integração).",
+        "C": "A e-PING adota TCP/IP e padrões abertos de mercado.",
+        "D": "É o oposto: padrões proprietários são restritos a situações transitórias de legado.",
+        "E": "Não obriga o setor privado comum (e é facultativa para outros Poderes/entes)."
+      },
+      "legalRef": "e-PING — Padrões de Interoperabilidade de Governo Eletrônico (Gov.br).",
+      "tip": "As 5 áreas da e-PING: Interconexão · Segurança · Meios de Acesso · Organização/Intercâmbio de Informações · Áreas de Integração!"
+    }
+  },
+  {
+    "id": "ana-13",
+    "moduleId": "ana-seg-interop-emag",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "eMAG — Acessibilidade digital",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No Modelo de Acessibilidade em Governo Eletrônico (eMAG v3.1), as recomendações técnicas de desenvolvimento web estão organizadas em seis seções: Marcação, Comportamento, Conteúdo/Informação, Apresentação/Design, Multimídia e:",
+    "options": {
+      "A": "Formulário.",
+      "B": "Criptografia.",
+      "C": "Licitações.",
+      "D": "Cabeamento.",
+      "E": "DevOps."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "As 6 seções do eMAG v3.1 são: (1) Marcação, (2) Comportamento, (3) Conteúdo/Informação, (4) Apresentação/Design, (5) Multimídia e (6) Formulário — todas baseadas na WCAG e adaptadas ao contexto do governo brasileiro.",
+      "wrong": {
+        "B": "Segurança/criptografia não é seção do eMAG.",
+        "C": "Licitações pertencem à Lei 14.133 / IN 94.",
+        "D": "Infraestrutura física não pertence ao eMAG.",
+        "E": "DevOps não é seção do eMAG."
+      },
+      "legalRef": "eMAG v3.1 (Governo Digital / Gov.br).",
+      "tip": "Lembre das 6 seções + o conceito de acessibilidade em HTML: usar alt em imagens, labels em formulários, navegação por teclado e contraste adequado!"
+    }
+  },
+  {
+    "id": "ana-14",
+    "moduleId": "ana-python-devops-dados",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Python / Django — MTV",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "O framework web Python Django costuma ser descrito pelo padrão arquitetural MTV (Model-Template-View). Em comparação ao MVC tradicional, qual elemento do Django desempenha o papel equivalente ao CONTROLLER do MVC?",
+    "options": {
+      "A": "View (junto ao roteador de URLs / framework).",
+      "B": "Template.",
+      "C": "migrations.py.",
+      "D": "requirements.txt.",
+      "E": "Model."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "No Django (MTV): Model = dados/ORM; Template = camada de apresentação HTML (equivalente à View do MVC); View = lógica de requisição/resposta (equivalente ao Controller do MVC).",
+      "wrong": {
+        "B": "Template equivale à View do MVC (apresentação).",
+        "C": "Migrations versionam alterações no banco de dados.",
+        "D": "Lista dependências Python.",
+        "E": "Model continua sendo a camada de dados/ORM."
+      },
+      "legalRef": "Desenvolvimento Web — Python e Framework Django.",
+      "tip": "Pegadinha clássica do Django: View do Django = Controller do MVC · Template do Django = View do MVC!"
+    }
+  },
+  {
+    "id": "ana-15",
+    "moduleId": "ana-python-devops-dados",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "CMS Plone (usado nos portais dos IFs!)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "O CMS Plone — amplamente utilizado em portais institucionais do Governo Federal e de Institutos Federais (como o próprio portal gov.br legado / IDG e portais de IFs) — é desenvolvido principalmente em qual linguagem e utiliza nativamente qual banco de objetos?",
+    "options": {
+      "A": "C# + SQL Server.",
+      "B": "Python + ZODB (Zope Object Database).",
+      "C": "Ruby + SQLite.",
+      "D": "Java + Oracle.",
+      "E": "PHP + MySQL."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O Plone é um CMS de código aberto escrito em PYTHON sobre o servidor de aplicações Zope, usando nativamente o banco orientado a objetos ZODB (Zope Object Database).",
+      "wrong": {
+        "A": "Não é .NET/C#.",
+        "C": "Não é Ruby.",
+        "D": "Não é escrito em Java.",
+        "E": "PHP + MySQL é a pilha típica do WordPress/Drupal, não do Plone."
+      },
+      "legalRef": "Tecnologias Web — CMS Plone.",
+      "tip": "Por que caiu no edital do IF Sudeste MG? Porque muitos sites de IFs rodam em Plone! Lembre: Plone = Python + Zope + ZODB."
+    }
+  },
+  {
+    "id": "ana-16",
+    "moduleId": "ana-python-devops-dados",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "XML Schema (XSD) vs. DTD e JSON",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Uma vantagem técnica do XML Schema (XSD) em relação ao DTD na validação de documentos XML é que o XSD:",
+    "options": {
+      "A": "Só funciona para documentos JSON.",
+      "B": "Substitui completamente o HTTP.",
+      "C": "Elimina qualquer necessidade de validação de entrada.",
+      "D": "É escrito na própria sintaxe XML, suporta namespaces e oferece tipagem rica (string, integer, date, restrições/facets).",
+      "E": "Não suporta tipos de dados como inteiros, datas ou expressões regulares."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "Diferente do DTD (sintaxe própria, sem tipagem forte e sem suporte nativo a namespaces), o XML Schema (XSD) usa sintaxe XML válida, suporta namespaces e define tipos ricos e restrições (minOccurs, maxOccurs, pattern etc.).",
+      "wrong": {
+        "A": "Para JSON usa-se JSON Schema.",
+        "B": "XSD valida dados, não é protocolo de transporte.",
+        "C": "XSD é justamente um mecanismo de validação.",
+        "E": "Tipagem forte é exatamente a principal força do XSD."
+      },
+      "legalRef": "Tecnologias Web — XML Schema e JSON.",
+      "tip": "DTD = legado, sem tipos ricos, sem namespace. XSD = sintaxe XML, tipado, namespaces!"
+    }
+  },
+  {
+    "id": "ana-17",
+    "moduleId": "ana-python-devops-dados",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "GitLab CI/CD e Docker",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "No GitLab, qual é o nome do arquivo YAML na raiz do repositório que define os estágios (stages), jobs de build/test/deploy e regras do pipeline de CI/CD?",
+    "options": {
+      "A": "package.json",
+      "B": "pom.xml",
+      "C": ".gitignore",
+      "D": "Dockerfile",
+      "E": ".gitlab-ci.yml"
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "O GitLab CI/CD lê automaticamente o arquivo '.gitlab-ci.yml' na raiz do repositório para orquestrar estágios (stages), jobs, runners, variáveis e pipelines de integração e entrega contínua.",
+      "wrong": {
+        "A": "package.json é o manifesto do ecossistema Node.js/npm.",
+        "B": "pom.xml é o descritor de projeto do Apache Maven (Java).",
+        "C": ".gitignore lista arquivos ignorados pelo Git.",
+        "D": "Dockerfile descreve a construção de uma imagem Docker."
+      },
+      "legalRef": "Gestão de Configuração e DevOps — GitLab CI/CD.",
+      "tip": "No Docker, lembre: Dockerfile → 'docker build' → Imagem (imutável) → 'docker run' → Contêiner (em execução)."
+    }
+  },
+  {
+    "id": "ana-18",
+    "moduleId": "ana-python-devops-dados",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Docker — Contêineres vs. Máquinas Virtuais",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Em comparação a uma Máquina Virtual (VM) tradicional com hypervisor, um contêiner Docker é significativamente mais leve e rápido para iniciar porque:",
+    "options": {
+      "A": "Exige hardware físico exclusivo para cada aplicação.",
+      "B": "Armazena todos os dados permanentemente mesmo após exclusão sem uso de volumes.",
+      "C": "Compartilha o kernel do sistema operacional hospedeiro (host), isolando processos via recursos do kernel como namespaces e cgroups.",
+      "D": "Não permite execução em servidores Linux.",
+      "E": "Carrega um sistema operacional convidado completo com kernel próprio para cada contêiner."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Contêineres usam virtualização em nível de SO: compartilham o kernel do host e obtêm isolamento de rede/PID/filesystem via namespaces e controle de CPU/RAM via cgroups.",
+      "wrong": {
+        "A": "Múltiplos contêineres compartilham o mesmo host físico/virtual.",
+        "B": "A camada de escrita do contêiner é efêmera; persistência exige volumes ou bind mounts.",
+        "D": "Linux é o ambiente nativo de contêineres.",
+        "E": "Carregar um SO + kernel completo por instância é característica de VMs, não de contêineres."
+      },
+      "legalRef": "DevOps — Conteinerização com Docker.",
+      "tip": "Namespaces = ISOLAMENTO (o que o processo enxerga). cgroups = LIMITES DE RECURSOS (quanto de CPU/RAM pode usar)."
+    }
+  },
+  {
+    "id": "ana-19",
+    "moduleId": "ana-python-devops-dados",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Normalização de Bancos de Dados (1FN, 2FN, 3FN)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Uma tabela relacional está na 2ª Forma Normal (2FN) quando, além de estar na 1FN, não apresenta dependências funcionais parciais. Para avançar da 2FN para a 3ª Forma Normal (3FN), deve-se eliminar:",
+    "options": {
+      "A": "Dependências funcionais transitivas (atributos não chave dependendo de outros atributos não chave).",
+      "B": "Todas as chaves estrangeiras.",
+      "C": "Índices B-Tree.",
+      "D": "Atributos atômicos.",
+      "E": "Restrições NOT NULL."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "3FN = está na 2FN + nenhum atributo não chave depende transitivamente da chave primária (ex.: depender de outro atributo não chave → CEP determinando Cidade/UF).",
+      "wrong": {
+        "B": "Chaves estrangeiras são essenciais à normalização (conectam tabelas separadas).",
+        "C": "Índices pertencem ao projeto físico.",
+        "D": "Eliminar atributos multivalorados/não atômicos é regra da 1FN.",
+        "E": "NOT NULL não impede a 3FN."
+      },
+      "legalRef": "Bancos de Dados — Normalização e Formas Normais.",
+      "tip": "1FN = valores atômicos. 2FN = sem dependência PARCIAL da PK composta. 3FN = sem dependência TRANSITIVA entre não-chaves!"
+    }
+  },
+  {
+    "id": "ana-20",
+    "moduleId": "ana-python-devops-dados",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Data Warehouse e Business Intelligence (OLAP)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No modelo dimensional de um Data Warehouse (esquema Estrela / Star Schema), é CORRETO afirmar que:",
+    "options": {
+      "A": "No esquema Estrela, não existe tabela central.",
+      "B": "Os dados em um DW são apagados diariamente (voláteis).",
+      "C": "A tabela Fato armazena métricas numéricas aditivas (ex.: valor, quantidade) e chaves estrangeiras para as tabelas Dimensão.",
+      "D": "As tabelas Dimensão são sempre normalizadas na 5FN no esquema Estrela.",
+      "E": "Data Warehouses são projetados prioritariamente para transações curtas de atualização diária (OLTP)."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "No Star Schema, a tabela central FATO guarda as medidas/métricas (fatos numéricos) e FKs que apontam diretamente para tabelas DIMENSÃO desnormalizadas (tempo, campus, curso, etc.).",
+      "wrong": {
+        "A": "A tabela Fato é justamente o centro da estrela.",
+        "B": "Por definição de Inmon, um DW é orientado a assunto, integrado, variante no tempo e NÃO VOLÁTIL.",
+        "D": "No Star Schema as dimensões são DESNORMALIZADAS; normalizar dimensões caracteriza o esquema Floco de Neve (Snowflake).",
+        "E": "DW é voltado a OLAP (análise histórica e tomada de decisão), não OLTP."
+      },
+      "legalRef": "Data Warehouse, BI e Modelagem Dimensional.",
+      "tip": "DW (Inmon): O-I-V-N (Orientado a assunto, Integrado, Variante no tempo, Não volátil). Star = dimensões desnormalizadas. Snowflake = dimensões normalizadas!"
+    }
+  },
+  {
+    "id": "ana-21",
+    "moduleId": "ana-python-devops-dados",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "PostgreSQL avançado — EXPLAIN, tablespaces e dblink",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "No SGBD PostgreSQL, qual recurso/extensão permite executar consultas SQL conectando-se a OUTRO banco de dados PostgreSQL remoto diretamente de dentro de uma query local, e qual comando exibe o plano de execução REAL (executando a consulta)?",
+    "options": {
+      "A": "dblink; EXPLAIN ANALYZE.",
+      "B": "savepoint; ALTER ROLE.",
+      "C": "vacuum; DROP INDEX.",
+      "D": "tablespace; GRANT ALL.",
+      "E": "regex; CREATE SCHEMA."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "A extensão dblink permite abrir conexões e consultar outros bancos PostgreSQL (também existe postgres_fdw). O comando EXPLAIN ANALYZE executa efetivamente a query e mostra os tempos e contagens reais junto ao plano escolhido pelo otimizador.",
+      "wrong": {
+        "B": "SAVEPOINT marca ponto de retorno parcial dentro de uma transação (ROLLBACK TO SAVEPOINT).",
+        "C": "VACUUM recupera espaço de tuplas mortas e atualiza visibilidade.",
+        "D": "TABLESPACE define o diretório físico no sistema de arquivos onde objetos são gravados.",
+        "E": "Regex serve para casamento de padrões em strings."
+      },
+      "legalRef": "SGBD PostgreSQL — Recursos avançados (item 9 do edital).",
+      "tip": "Cuidado: EXPLAIN (sem ANALYZE) só estima o plano sem rodar a query; EXPLAIN ANALYZE EXECUTA de verdade (cuidado com DELETE/UPDATE sem ROLLBACK!)."
+    }
+  },
+  {
+    "id": "ana-22",
+    "moduleId": "ana-python-devops-dados",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "PostgreSQL — Índices e otimização",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No PostgreSQL, o tipo de índice padrão criado com 'CREATE INDEX idx ON tabela (coluna);' é o:",
+    "options": {
+      "A": "GiST.",
+      "B": "Hash.",
+      "C": "GIN.",
+      "D": "B-Tree.",
+      "E": "BRIN."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "O índice padrão no PostgreSQL é B-Tree, adequado para igualdade (=) e comparações de intervalo (<, <=, >, >=, BETWEEN, ORDER BY).",
+      "wrong": {
+        "A": "GiST é usado para dados geométricos/espaciais (PostGIS) e intervalos.",
+        "B": "Hash só acelera comparações exatas de igualdade (=).",
+        "C": "GIN (Generalized Inverted Index) é ideal para JSONB, arrays e busca textual (full-text).",
+        "E": "BRIN é compacto para tabelas gigantes fisicamente ordenadas (ex.: logs por timestamp)."
+      },
+      "legalRef": "PostgreSQL — Índices e otimização de consultas.",
+      "tip": "Padrão = B-Tree · JSONB/Arrays/Full-Text = GIN · Espacial = GiST · Gigante ordenado = BRIN."
+    }
+  },
+  {
+    "id": "ana-23",
+    "moduleId": "ana-ia-governanca-in94",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Machine Learning — Supervisionado vs. Não supervisionado",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "No aprendizado de máquina (Machine Learning), um modelo treinado com dados históricos previamente rotulados para prever se uma transação é 'fraude' ou 'legítima' caracteriza aprendizado:",
+    "options": {
+      "A": "Supervisionado (classificação).",
+      "B": "Não supervisionado (clusterização).",
+      "C": "Totalmente aleatório sem função de custo.",
+      "D": "Apenas compilação estática.",
+      "E": "Supervisionado (regressão linear contínua)."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Como os dados possuem rótulos conhecidos ('fraude' vs 'legítima' — classes discretas), trata-se de aprendizado SUPERVISIONADO na tarefa de CLASSIFICAÇÃO.",
+      "wrong": {
+        "B": "Não supervisionado usa dados SEM rótulos (ex.: K-Means para agrupamento).",
+        "C": "Modelos de ML otimizam funções de perda/custo.",
+        "D": "Não tem relação com compilação.",
+        "E": "Regressão prevê valores numéricos contínuos (ex.: preço de imóvel)."
+      },
+      "legalRef": "Inteligência Artificial e Machine Learning (item 10 do edital).",
+      "tip": "Com rótulo + categoria = Classificação. Com rótulo + número contínuo = Regressão. Sem rótulo = Não supervisionado (clustering)."
+    }
+  },
+  {
+    "id": "ana-24",
+    "moduleId": "ana-ia-governanca-in94",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "IA Generativa e LLMs — Alucinação e RAG",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Ao integrar modelos de linguagem de grande escala (LLMs) em um sistema institucional para responder dúvidas com base em normativos internos do IF, qual técnica reduz significativamente o risco de 'alucinações' (respostas plausíveis, porém falsas ou desatualizadas) sem retreinar o modelo inteiro?",
+    "options": {
+      "A": "Enviar dados sigilosos sem anonimização para APIs públicas não homologadas.",
+      "B": "RAG (Retrieval-Augmented Generation), recuperando trechos de fontes oficiais confiáveis para injetar no contexto da resposta.",
+      "C": "Remover a etapa de avaliação de qualidade.",
+      "D": "Aumentar a temperatura do modelo para 2.0.",
+      "E": "Desativar toda validação humana e controle de acesso."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "RAG (Geração Aumentada por Recuperação) busca documentos relevantes em uma base de conhecimento confiável e os fornece ao LLM como contexto fundamentado, reduzindo alucinações e permitindo citar fontes oficiais.",
+      "wrong": {
+        "A": "Viola segurança da informação e a LGPD.",
+        "C": "Avaliação contínua é exigida para confiabilidade.",
+        "D": "Temperatura alta aumenta aleatoriedade/criatividade e tende a PIORAR alucinações.",
+        "E": "Contraria práticas de uso responsável de IA."
+      },
+      "legalRef": "IA Generativa, LLMs e Uso Responsável (item 10 do edital).",
+      "tip": "RAG = conecta o LLM a fontes externas verificáveis (exatamente o que o NotebookLM faz!)."
+    }
+  },
+  {
+    "id": "ana-25",
+    "moduleId": "ana-ia-governanca-in94",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "IA — Vieses, privacidade e overfitting",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Quando um modelo de Machine Learning memoriza excessivamente os ruídos e detalhes específicos do conjunto de treinamento, obtendo excelente acurácia no treino mas desempenho ruim em dados novos (baixa generalização), ocorre o fenômeno de:",
+    "options": {
+      "A": "Load balancing.",
+      "B": "Normalização 3FN.",
+      "C": "Underfitting.",
+      "D": "Overfitting (sobreajuste).",
+      "E": "Prompt injection."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "OVERFITTING (sobreajuste) ocorre quando o modelo é complexo demais para o volume/qualidade de dados e 'decora' o treino, perdendo capacidade de generalizar para exemplos inéditos.",
+      "wrong": {
+        "A": "Distribuição de tráfego de rede.",
+        "B": "Conceito de bancos de dados relacionais.",
+        "C": "Underfitting (subajuste) é o oposto: modelo simples demais, ruim tanto no treino quanto no teste.",
+        "E": "Prompt injection é ataque de segurança contra LLMs."
+      },
+      "legalRef": "Machine Learning — Avaliação de modelos.",
+      "tip": "Bom no treino + ruim no teste = OVERFITTING. Ruim no treino + ruim no teste = UNDERFITTING."
+    }
+  },
+  {
+    "id": "ana-26",
+    "moduleId": "ana-ia-governanca-in94",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Governança de TI — COBIT vs. ITIL vs. ISO 38500",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa que diferencia corretamente Governança de TI e Gestão de Serviços de TI segundo o COBIT e a ITIL:",
+    "options": {
+      "A": "COBIT 2019 possui apenas 1 domínio de processos.",
+      "B": "ISO/IEC 38500 é um framework de desenvolvimento ágil.",
+      "C": "No COBIT 2019, o domínio EDM (Evaluate, Direct and Monitor) pertence à Gestão operacional.",
+      "D": "Governança avalia, direciona e monitora para alinhar TI aos objetivos estratégicos (ISO/IEC 38500 e domínio EDM do COBIT); a ITIL 4 foca no gerenciamento de serviços e na Cadeia de Valor de Serviço.",
+      "E": "ITIL 4 substitui o PMBOK no gerenciamento de cronogramas de projetos."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "Governança (EDM — Avaliar, Direcionar e Monitorar no COBIT / ISO 38500) define direção e garante alinhamento ao negócio. Gestão (PBRM no COBIT) planeja, constrói, executa e monitora. ITIL 4 foca na cocriação de valor por meio de serviços (SVS / Cadeia de Valor de Serviço).",
+      "wrong": {
+        "A": "COBIT 2019 tem 5 domínios (1 de Governança: EDM; 4 de Gestão: APO, BAI, DSS, MEA).",
+        "B": "ISO/IEC 38500 é norma de Governança Corporativa de TI.",
+        "C": "EDM é o domínio de GOVERNANÇA, não de Gestão.",
+        "E": "PMBOK (ou PRINCE2) é o guia de gestão de projetos."
+      },
+      "legalRef": "COBIT 2019, ISO/IEC 38500 e ITIL 4.",
+      "tip": "Decore: COBIT 2019 = EDM (Governança) + APO, BAI, DSS, MEA (Gestão). ISO 38500 = Avaliar, Dirigir e Monitorar (EDM)!"
+    }
+  },
+  {
+    "id": "ana-27",
+    "moduleId": "ana-ia-governanca-in94",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "ITIL 4 — Incidente vs. Problema",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Na ITIL 4, qual é a diferença entre Gerenciamento de Incidentes e Gerenciamento de Problemas?",
+    "options": {
+      "A": "Gerenciamento de Problemas só ocorre para sistemas fora do ar.",
+      "B": "São exatamente sinônimos sem distinção.",
+      "C": "Incidente busca restaurar a operação normal do serviço o mais rápido possível; Problema investiga e gerencia a causa raiz de um ou mais incidentes.",
+      "D": "Incidente nunca pode ser resolvido com solução de contorno (workaround).",
+      "E": "Problema atua apenas no atendimento telefônico inicial."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Prática de Gerenciamento de INCIDENTES = minimizar impacto negativo restaurando o serviço rapidamente (mesmo com workaround). Prática de PROBLEMAS = identificar a CAUSA RAIZ e reduzir a probabilidade/impacto de incidentes recorrentes.",
+      "wrong": {
+        "A": "Erros conhecidos e causas potenciais podem ser investigados preventivamente.",
+        "B": "Têm objetivos complementares, mas distintos.",
+        "D": "Workaround é amplamente usado para restaurar serviço rápido.",
+        "E": "Atendimento inicial pertence à Central de Serviço (Service Desk)."
+      },
+      "legalRef": "ITIL 4 — Práticas de Gerenciamento de Serviços.",
+      "tip": "Apagar o incêndio rápido = Incidente. Descobrir o que causou o incêndio = Problema."
+    }
+  },
+  {
+    "id": "ana-28",
+    "moduleId": "ana-ia-governanca-in94",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "Lei do Governo Digital (Lei nº 14.129/2021)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Nos termos da Lei do Governo Digital (Lei nº 14.129/2021), o princípio de que o cidadão NÃO deve precisar apresentar novamente documentos ou informações que já estejam disponíveis em bases de dados oficiais do próprio poder público chama-se princípio da:",
+    "options": {
+      "A": "Impressão física compulsória.",
+      "B": "Once-only (vedação de exigência de informação já constante em base oficial / desburocratização).",
+      "C": "Inexistência de dados abertos.",
+      "D": "Centralização de senhas em papel.",
+      "E": "Redundância obrigatória."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "A Lei nº 14.129/2021 (art. 3º) consagra a desburocratização, o uso de plataforma única, a interoperabilidade e o atendimento digital — vedando exigir do cidadão documentos ou provas já acessíveis diretamente por bases oficiais do governo (princípio 'once-only' / 'uma única vez').",
+      "wrong": {
+        "A": "Prioriza autosserviço e meio digital.",
+        "C": "A lei incentiva dados abertos (arts. 29–31).",
+        "D": "Prevê autenticação segura e assinatura eletrônica.",
+        "E": "Combate a redundância."
+      },
+      "legalRef": "Lei nº 14.129/2021 (Lei do Governo Digital), arts. 3º e 24.",
+      "tip": "Lembre também dos conceitos da Lei 14.129: Governo como Plataforma, Dados Abertos, Autosserviço e Laboratórios de Inovação."
+    }
+  },
+  {
+    "id": "ana-29",
+    "moduleId": "ana-ia-governanca-in94",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "IN SGD/ME nº 94/2022 — Fases da contratação de TIC",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Conforme a Instrução Normativa SGD/ME nº 94/2022, que dispõe sobre o processo de contratação de soluções de TIC no Poder Executivo Federal (SISP), as TRÊS fases do processo de contratação de TIC são:",
+    "options": {
+      "A": "Orçamento, Licitação e Auditoria Externa.",
+      "B": "Planejamento da Contratação, Seleção do Fornecedor e Gestão do Contrato.",
+      "C": "DFD, Homologação e Arquivo.",
+      "D": "Ideação, Codificação e Testes.",
+      "E": "Análise de Riscos, Compra Direta e Encerramento."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O art. 9º da IN SGD/ME nº 94/2022 divide o processo de contratação de soluções de TIC em exatamente três fases: I - Planejamento da Contratação; II - Seleção do Fornecedor; e III - Gestão do Contrato.",
+      "wrong": {
+        "A": "Não corresponde à nomenclatura oficial da IN 94.",
+        "C": "DFD (Documento de Formalização da Demanda) é artefato inicial do Planejamento.",
+        "D": "São etapas de engenharia de software, não da IN 94.",
+        "E": "Não corresponde à divisão do art. 9º."
+      },
+      "legalRef": "IN SGD/ME nº 94/2022, art. 9º.",
+      "tip": "Decore os 3 artefatos principais do Planejamento da IN 94: DFD → ETP (Estudo Técnico Preliminar) → TR (Termo de Referência) + Mapa de Gerenciamento de Riscos!"
+    }
+  },
+  {
+    "id": "ana-30",
+    "moduleId": "ana-ia-governanca-in94",
+    "area": "especificos",
+    "cargos": [
+      "analista"
+    ],
+    "topic": "IN SGD/ME nº 94/2022 — Equipe de Planejamento",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Na fase de Planejamento da Contratação da IN SGD/ME nº 94/2022, a Equipe de Planejamento da Contratação é composta pelos seguintes integrantes:",
+    "options": {
+      "A": "Product Owner, Scrum Master e DBA.",
+      "B": "Apenas o Reitor e o representante da empresa vencedora.",
+      "C": "Fiscal Técnico, Fiscal Setorial e Auditor do TCU.",
+      "D": "Apenas o Pregoeiro e um advogado externo.",
+      "E": "Integrante Técnico, Integrante Administrativo e Integrante Requisitante."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "O art. 2º e o art. 10 da IN SGD/ME nº 94/2022 definem que a Equipe de Planejamento da Contratação reúne três papéis: Integrante Requisitante (área demandante), Integrante Técnico (área de TIC) e Integrante Administrativo (área administrativa).",
+      "wrong": {
+        "A": "São papéis ágeis/técnicos, não da IN 94.",
+        "B": "O fornecedor jamais integra a Equipe de Planejamento!",
+        "C": "Fiscais atuam na Gestão do Contrato (e não há auditor do TCU na equipe interna).",
+        "D": "O pregoeiro atua na Seleção do Fornecedor, não substitui a equipe técnica/requisitante."
+      },
+      "legalRef": "IN SGD/ME nº 94/2022, arts. 2º e 10.",
+      "tip": "Decore o trio da IN 94: Requisitante + Técnico + Administrativo (e quem assina o ETP? Requisitante + Técnico; na Gestão do Contrato há Gestor + Fiscal Técnico + Fiscal Administrativo + Fiscal Requisitante!)."
+    }
+  }
+]

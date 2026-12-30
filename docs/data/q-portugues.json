@@ -1,0 +1,962 @@
+[
+  {
+    "id": "pt-01",
+    "moduleId": "pt-morfologia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Classes de palavras — Pronomes",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No período 'O relatório técnico que o analista entregou ontem precisa de revisão', a palavra destacada 'que' classifica-se morfologicamente como:",
+    "options": {
+      "A": "Conjunção integrante.",
+      "B": "Conjunção explicativa.",
+      "C": "Pronome indefinido.",
+      "D": "Advérbio de intensidade.",
+      "E": "Pronome relativo."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "A palavra 'que' retoma o substantivo antecedente 'O relatório técnico' e pode ser substituída por 'o qual', caracterizando um pronome relativo que introduz oração subordinada adjetiva restritiva.",
+      "wrong": {
+        "A": "A conjunção integrante não retoma termo anterior e introduz oração subordinada substantiva (substituível por 'isso').",
+        "B": "A conjunção explicativa ('pois', 'porque', 'que') justifica uma afirmação ou ordem anterior.",
+        "C": "Pronome indefinido refere-se de modo vago a seres (ex.: 'alguém', 'algum', 'tudo').",
+        "D": "Não modifica adjetivo, verbo ou advérbio com ideia de intensidade (como em 'Que lindo!')."
+      },
+      "legalRef": "Morfologia — Pronomes relativos vs. conjunções integrantes.",
+      "tip": "Teste rápido da banca: trocou 'que' por 'o qual/a qual' e fez sentido? É pronome relativo. Trocou toda a oração por 'isso'? É conjunção integrante."
+    }
+  },
+  {
+    "id": "pt-02",
+    "moduleId": "pt-morfologia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Classes de palavras — Verbos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Em 'Se a equipe mantivesse os backups atualizados, não teria perdido os registros', a forma verbal 'mantivesse' encontra-se flexionada no:",
+    "options": {
+      "A": "Pretérito perfeito do indicativo.",
+      "B": "Pretérito mais-que-perfeito do indicativo.",
+      "C": "Futuro do pretérito do indicativo.",
+      "D": "Pretérito imperfeito do subjuntivo.",
+      "E": "Futuro do subjuntivo."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "A terminação '-sse' combinada com a conjunção condicional 'se' caracteriza o pretérito imperfeito do subjuntivo, derivado do verbo 'manter' (conjugado como 'ter': se eu tivesse → se eu mantivesse).",
+      "wrong": {
+        "A": "No pretérito perfeito do indicativo seria 'manteve'.",
+        "B": "No mais-que-perfeito do indicativo seria 'mantivera'.",
+        "C": "No futuro do pretérito seria 'manteria'.",
+        "E": "No futuro do subjuntivo seria 'mantiver' (quando/se ela mantiver)."
+      },
+      "legalRef": "Morfologia — Conjugação dos verbos derivados de TER e VIR.",
+      "tip": "Cuidado com a forma incorreta 'mantesse' ou 'intervisse' (o certo é 'mantivesse' e 'interviewsse'? Não: 'interviesse'!). Verbos derivados seguem o primitivo."
+    }
+  },
+  {
+    "id": "pt-03",
+    "moduleId": "pt-morfologia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Conjunções",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "No trecho 'Embora o sistema apresentasse falhas intermitentes, os servidores concluíram o atendimento no prazo', a conjunção 'Embora' estabelece relação semântica de:",
+    "options": {
+      "A": "Causa.",
+      "B": "Concessão.",
+      "C": "Consequência.",
+      "D": "Finalidade.",
+      "E": "Condição."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "'Embora' é a principal conjunção subordinativa concessiva: introduz um fato real que contraria a expectativa da oração principal, sem impedir sua realização.",
+      "wrong": {
+        "A": "Causa seria expressa por 'porque', 'já que', 'visto que', 'como'.",
+        "C": "Consequência usa 'tão... que', 'de modo que', 'tamanho... que'.",
+        "D": "Finalidade usa 'para que', 'a fim de que'.",
+        "E": "Condição usa 'se', 'caso', 'contanto que'."
+      },
+      "legalRef": "Morfologia / Sintaxe — Conjunções subordinativas adverbiais.",
+      "tip": "Concessivas favoritas do ACCESS: embora, ainda que, mesmo que, conquanto, posto que, apesar de que."
+    }
+  },
+  {
+    "id": "pt-04",
+    "moduleId": "pt-morfologia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Formação de palavras",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "A palavra 'desgovernado' e a palavra 'anoitecer' são formadas, respectivamente, pelos processos de:",
+    "options": {
+      "A": "Derivação imprópria; derivação sufixal.",
+      "B": "Composição por justaposição; derivação regressiva.",
+      "C": "Derivação prefixal e sufixal; derivação parassintética.",
+      "D": "Derivação parassintética; derivação prefixal e sufixal.",
+      "E": "Composição por aglutinação; derivação prefixal."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Em 'desgovernado', tanto 'desgovernar' quanto 'governado' existem isoladamente — logo é derivação prefixal e sufixal. Em 'anoitecer', nem '*anoite' nem '*noitecer' existem sozinhos — prefixo e sufixo entraram simultaneamente: derivação parassintética.",
+      "wrong": {
+        "A": "Derivação imprópria muda a classe gramatical sem alterar a forma (ex.: 'o olhar').",
+        "B": "Não há junção de dois radicais (justaposição) nem redução de verbo em substantivo (regressiva).",
+        "D": "Inverte os dois processos de formação.",
+        "E": "Aglutinação funde radicais com perda fonética (ex.: 'planalto', 'aguardente')."
+      },
+      "legalRef": "Morfologia — Estrutura e formação das palavras.",
+      "tip": "Retire o prefixo e depois só o sufixo: se alguma das formas existir na língua, é prefixal e sufixal; se nenhuma existir, é parassintética."
+    }
+  },
+  {
+    "id": "pt-05",
+    "moduleId": "pt-morfologia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Substantivos e adjetivos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Assinale a alternativa em que a mudança de posição do adjetivo altera claramente o sentido da expressão:",
+    "options": {
+      "A": "Livro técnico / técnico livro.",
+      "B": "Grande servidor / servidor grande.",
+      "C": "Computador portátil / portátil computador.",
+      "D": "Código azul / azul código.",
+      "E": "Edital federal / federal edital."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "'Grande servidor' indica qualidade moral/profissional (admirável, notável), enquanto 'servidor grande' refere-se a tamanho físico. A anteposição do adjetivo gera sentido subjetivo/figurado.",
+      "wrong": {
+        "A": "Adjetivo de relação ('técnico') não costuma variar sentido quando anteposto (apenas soa estranho).",
+        "C": "'Portátil' mantém o mesmo sentido objetivo de mobilidade.",
+        "D": "Cor apenas muda estilisticamente a ênfase, mantendo o referente cromático.",
+        "E": "'Federal' é adjetivo relacional classificatório, sem mudança semântica típica."
+      },
+      "legalRef": "Morfologia e Semântica — Valor semântico dos adjetivos.",
+      "tip": "Clássicos de prova: 'homem pobre' (sem dinheiro) vs. 'pobre homem' (coitado); 'amigo velho' (idoso) vs. 'velho amigo' (de longa data)."
+    }
+  },
+  {
+    "id": "pt-06",
+    "moduleId": "pt-morfologia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Advérbio vs. Adjetivo",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa em que a palavra 'meio' funciona como advérbio e, portanto, deve permanecer invariável:",
+    "options": {
+      "A": "Eles chegaram ao meio da reunião técnica.",
+      "B": "O servidor encontrou um bom meio para otimizar o processo.",
+      "C": "Não há meio mais rápido de validar o protocolo.",
+      "D": "Ele pediu meio copo de água antes da prova.",
+      "E": "A candidata ficou meio nervosa antes do resultado."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Em 'meio nervosa', 'meio' modifica o adjetivo 'nervosa' com sentido de 'um pouco' — logo é advérbio e nunca varia para 'meia'.",
+      "wrong": {
+        "A": "Substantivo indicando 'metade/centro'.",
+        "B": "Substantivo sinônimo de 'recurso/forma'.",
+        "C": "Substantivo sinônimo de 'método/caminho'.",
+        "D": "Numeral fracionário ('metade de um copo'), concordando com 'copo'."
+      },
+      "legalRef": "Morfologia — Invariabilidade do advérbio.",
+      "tip": "Substitua por 'um pouco': se funcionar ('um pouco nervosa'), é advérbio e fica sempre 'meio'."
+    }
+  },
+  {
+    "id": "pt-07",
+    "moduleId": "pt-morfologia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Plural e feminino",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa que apresenta corretamente o plural de todos os substantivos compostos:",
+    "options": {
+      "A": "Os guardas-chuva, os decreto-leis, os pés-de-moleque.",
+      "B": "Os guarda-chuva, os decretos-leis, os pé-de-moleques.",
+      "C": "Os guardas-chuvas, os decretos-leis, os pés-de-moleques.",
+      "D": "Os guardas-chuvas, os decretos-lei, os pães-de-ló.",
+      "E": "Os guarda-chuvas, os decretos-leis, os pés-de-moleque."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "'guarda-chuva' (verbo + substantivo → só o 2º varia: guarda-chuvas); 'decreto-lei' (substantivo + substantivo → decretos-leis ou decretos-lei); 'pé-de-moleque' (composto ligado por preposição → só o 1º varia: pés-de-moleque).",
+      "wrong": {
+        "A": "'guardas-chuva' e 'decreto-leis' estão incorretos: verbo não varia em 'guarda-chuva'.",
+        "B": "'guarda-chuva' e 'pé-de-moleques' estão incorretos.",
+        "C": "'guardas-chuvas' e 'pés-de-moleques' estão incorretos: verbo e termo após preposição não variam.",
+        "D": "'guardas-chuvas' está errado: em composto com verbo + substantivo, o verbo ('guarda') não varia."
+      },
+      "legalRef": "Morfologia — Flexão de número dos substantivos compostos.",
+      "tip": "Verbo + substantivo: só o 2º varia (guarda-chuvas, beija-flores). Preposição no meio: só o 1º varia (pés-de-moleque, pães-de-ló)."
+    }
+  },
+  {
+    "id": "pt-08",
+    "moduleId": "pt-morfologia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Pronomes oblíquos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa em que o pronome pessoal oblíquo átono está empregado corretamente segundo a norma-padrão:",
+    "options": {
+      "A": "Entreguei o edital para ele ler antes da prova.",
+      "B": "Vou deixar-lhe em paz até amanhã.",
+      "C": "Eles viram nós saindo do laboratório.",
+      "D": "Informei ele sobre a manutenção do servidor.",
+      "E": "O diretor chamou-lhe à sala para elogiar o projeto."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Quando 'ele' é sujeito de um verbo no infinitivo ('ele ler'), a norma-padrão exige o pronome reto 'ele' após a preposição 'para' — nunca 'para si' ou 'para lhe'.",
+      "wrong": {
+        "B": "'Deixar' é transitivo direto: 'deixá-lo em paz'.",
+        "C": "'Ver' é transitivo direto: 'viram-nos saindo'.",
+        "D": "'Informar' exige objeto direto ou indireto; com pessoa como OD usa-se 'Informei-o' (ou 'Informei-lhe sobre...').",
+        "E": "'Chamar' (no sentido de convocar) é transitivo direto: 'chamou-o à sala'."
+      },
+      "legalRef": "Morfologia e Sintaxe — Emprego dos pronomes retos e oblíquos.",
+      "tip": "Nunca use pronome reto ('ele', 'ela', 'eu', 'nós') como objeto direto sem infinitivo! 'Chamaram ele' → 'Chamaram-no'."
+    }
+  },
+  {
+    "id": "pt-09",
+    "moduleId": "pt-morfologia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Valor dos tempos verbais",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Na frase 'Enquanto os técnicos configuravam o firewall, os analistas revisavam o código', o pretérito imperfeito do indicativo expressa:",
+    "options": {
+      "A": "Ações pontuais e totalmente concluídas antes de outra ação passada.",
+      "B": "Ações futuras em relação a um momento presente.",
+      "C": "Ações hipotéticas dependentes de condição.",
+      "D": "Ações simultâneas e contínuas no passado.",
+      "E": "Ações iniciadas no passado que se estendem exatamente até hoje."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "O pretérito imperfeito ('configuravam', 'revisavam') acompanhado de 'Enquanto' indica ações em curso, simultâneas e habituais ou durativas no passado.",
+      "wrong": {
+        "A": "Ação anterior a outra no passado é expressa pelo pretérito mais-que-perfeito.",
+        "B": "Ação futura em relação ao presente usa futuro do presente.",
+        "C": "Hipótese usa modo subjuntivo ou futuro do pretérito.",
+        "E": "Isso descreve o pretérito perfeito composto ('têm revisado')."
+      },
+      "legalRef": "Morfologia — Semântica dos tempos verbais.",
+      "tip": "Pretérito perfeito = ação concluída/pontual. Imperfeito = ação contínua/habitual/simultânea no passado."
+    }
+  },
+  {
+    "id": "pt-10",
+    "moduleId": "pt-morfologia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Palavras homônimas e parônimas",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Assinale a alternativa em que todos os vocábulos estão empregados corretamente quanto ao sentido:",
+    "options": {
+      "A": "O edital foi retificado para corrigir o erro material e ratificado pelo reitor.",
+      "B": "A eminente falta de espaço exigiu um relatório iminente da equipe.",
+      "C": "Ele foi absolvido da acusação após o juiz absorver o caso.",
+      "D": "A cessão do auditório foi deferida após a seção de ontem.",
+      "E": "O servidor agiu com descrição durante a sessão plenária."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "'Retificar' significa corrigir/consertar (o erro material), e 'ratificar' significa confirmar/validar (pelo reitor).",
+      "wrong": {
+        "B": "Inverteu: falta próxima de acontecer é 'iminente'; algo notável/elevado é 'eminente'.",
+        "C": "Inverteu: o juiz 'absolveu' (inocentou); não se usa 'absorver o caso' no sentido de absolver.",
+        "D": "'Seção' é divisão/setor; reunião tem nome de 'sessão'.",
+        "E": "'Descrição' é ato de descrever; reserva/prudência é 'discrição'."
+      },
+      "legalRef": "Semântica / Morfologia — Parônimos e homônimos.",
+      "tip": "Macete clássico: REtificar = REformar/corrigir; RAtificar = conFirmAr (ou RAtificar = validar)."
+    }
+  },
+  {
+    "id": "pt-11",
+    "moduleId": "pt-sintaxe",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Concordância verbal — Haver e Fazer",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa que está rigorosamente de acordo com a norma-padrão da concordância verbal:",
+    "options": {
+      "A": "Deve haver novas vagas durante a validade do concurso.",
+      "B": "Houveram muitos problemas na atualização do sistema.",
+      "C": "Fazem dois anos que o servidor foi implantado no campus.",
+      "D": "Existem pouca disponibilidade de memória nesse equipamento.",
+      "E": "Haviam muitas falhas pendentes no relatório mensal."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "O verbo 'haver' no sentido de 'existir' é impessoal (sem sujeito) e transmite sua impessoalidade ao verbo auxiliar em locuções verbais: 'Deve haver novas vagas' (singular).",
+      "wrong": {
+        "B": "Deveria ser 'Houve muitos problemas' (haver = existir é impessoal).",
+        "C": "Deveria ser 'Faz dois anos' (fazer indicando tempo decorrido é impessoal).",
+        "D": "'Existir' é pessoal e concorda com o sujeito singular 'pouca disponibilidade' → 'Existe'.",
+        "E": "No sentido de 'existir', 'haver' é impessoal e deve permanecer no singular: 'Havia muitas falhas pendentes'."
+      },
+      "legalRef": "Sintaxe — Concordância verbal com verbos impessoais.",
+      "tip": "'Haver' (existir/ocorrer) e 'Fazer' (tempo/clima) = sempre no singular, e arrastam o auxiliar junto ('Deve haver', 'Vai fazer'). 'Existir' sempre concorda!"
+    }
+  },
+  {
+    "id": "pt-12",
+    "moduleId": "pt-sintaxe",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Concordância verbal — Partícula SE",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Em 'Alugam-se equipamentos de rede' e 'Precisa-se de técnicos qualificados', a partícula 'se' funciona, respectivamente, como:",
+    "options": {
+      "A": "Partícula expletiva; pronome apassivador.",
+      "B": "Índice de indeterminação do sujeito; pronome apassivador.",
+      "C": "Pronome apassivador; pronome recíproco.",
+      "D": "Pronome apassivador; índice de indeterminação do sujeito.",
+      "E": "Pronome reflexivo; conjunção condicional."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "'Alugar' é verbo transitivo direto (alugar algo): 'se' é pronome apassivador e 'equipamentos de rede' é sujeito paciente, levando o verbo ao plural ('Alugam-se'). 'Precisar de' é transitivo indireto: 'se' é índice de indeterminação do sujeito e o verbo fica obrigatoriamente na 3ª pessoa do singular ('Precisa-se').",
+      "wrong": {
+        "A": "Partícula expletiva (de realce) pode ser retirada sem prejuízo sintático, o que não ocorre.",
+        "B": "Inverte exatamente a classificação dos dois casos.",
+        "C": "Não há ação mútua (reciprocidade) entre sujeitos.",
+        "E": "Equipamentos não alugam a si mesmos, e 'se' não indica condição aqui."
+      },
+      "legalRef": "Sintaxe — Voz passiva sintética vs. sujeito indeterminado.",
+      "tip": "VTD + SE = passiva sintética (verbo concorda com o termo sem preposição). VTI/VI/VL + SE = sujeito indeterminado (sempre no singular!)."
+    }
+  },
+  {
+    "id": "pt-13",
+    "moduleId": "pt-sintaxe",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Crase",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa em que o uso do acento indicativo de crase é obrigatório:",
+    "options": {
+      "A": "Ele estava disposto à colaborar com o novo projeto.",
+      "B": "O servidor enviou o arquivo à cada departamento do campus.",
+      "C": "A entrega foi feita à prazo pela empresa contratada.",
+      "D": "O técnico dirigiu-se à Brasília para o encontro nacional.",
+      "E": "A comissão chegou à conclusão esperada após horas de análise."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "O verbo 'chegar' rege a preposição 'a' e o substantivo feminino 'conclusão' admite o artigo definido 'a' → 'chegou à conclusão' (a + a = à).",
+      "wrong": {
+        "A": "Proibida crase antes de verbo no infinitivo ('colaborar').",
+        "B": "Não ocorre crase antes do pronome indefinido 'cada'.",
+        "C": "Proibida crase antes de palavra masculina ('prazo').",
+        "D": "Quem volta 'de Brasília' volta sem artigo → sem crase ('foi a Brasília'). Só há crase se especificado ('à Brasília dos arquitetos')."
+      },
+      "legalRef": "Sintaxe — Crase (fusão da preposição 'a' com artigo 'a').",
+      "tip": "Macete da cidade: 'Vou a, volto da → crase há! Vou a, volto de → crase pra quê?'."
+    }
+  },
+  {
+    "id": "pt-14",
+    "moduleId": "pt-sintaxe",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Crase — Casos facultativos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Em qual das alternativas o emprego da crase é FACULTATIVO segundo a norma-padrão?",
+    "options": {
+      "A": "O edital refere-se à contratação de novos analistas.",
+      "B": "A reunião começará às 14 horas em ponto.",
+      "C": "Saíram à procura de evidências no log do servidor.",
+      "D": "O documento foi enviado à Vossa Senhoria.",
+      "E": "O sistema retornou à sua configuração original."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Antes de pronome possessivo feminino singular ('sua configuração') a crase é facultativa, pois o uso do artigo definido 'a' antes de possessivos é opcional.",
+      "wrong": {
+        "A": "'Referir-se a' + 'a contratação' = crase obrigatória.",
+        "B": "Diante de hora exata determinada ('às 14 horas') a crase é obrigatória.",
+        "C": "Locução prepositiva feminina ('à procura de') = crase obrigatória.",
+        "D": "Antes de pronomes de tratamento (salvo senhora, senhorita, dona) a crase é proibida."
+      },
+      "legalRef": "Sintaxe — Casos facultativos de crase.",
+      "tip": "Os 3 facultativos clássicos: 'Até a/à' + nome próprio feminino + pronome possessivo feminino singular."
+    }
+  },
+  {
+    "id": "pt-15",
+    "moduleId": "pt-sintaxe",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Regência verbal",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa que obedece corretamente à regência verbal da norma-padrão:",
+    "options": {
+      "A": "O analista assistiu o filme técnico na sexta-feira.",
+      "B": "Ele preferiu mais estudar redes do que programar em Java.",
+      "C": "O sistema visa à integração dos bancos de dados acadêmicos.",
+      "D": "Todos os servidores aspiram um cargo estável na instituição.",
+      "E": "A mudança no cronograma implicou em atraso na entrega."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "No sentido de 'ter por objetivo/almejar', o verbo 'visar' é transitivo indireto e exige a preposição 'a' → 'visa à integração'.",
+      "wrong": {
+        "A": "'Assistir' no sentido de 'presenciar/ver' exige preposição 'a': 'assistiu ao filme'.",
+        "B": "'Preferir' não admite 'mais' nem 'do que': o correto é 'preferiu estudar redes a programar em Java'.",
+        "D": "'Aspirar' no sentido de 'desejar' exige preposição 'a': 'aspiram a um cargo'.",
+        "E": "'Implicar' no sentido de 'acarretar/resultar' é transitivo direto (sem 'em'): 'implicou atraso na entrega'."
+      },
+      "legalRef": "Sintaxe — Regência verbal (visar, assistir, aspirar, preferir).",
+      "tip": "Banca adora 'preferir X a Y' (sem 'mais' e sem 'do que') e 'assistir ao / visar ao / aspirar ao'."
+    }
+  },
+  {
+    "id": "pt-16",
+    "moduleId": "pt-sintaxe",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Pontuação — Vírgula",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa em que a vírgula está empregada de forma INCORRETA:",
+    "options": {
+      "A": "O campus precisa de servidores, switches e nobreaks novos.",
+      "B": "Maria, revise os logs de autenticação antes de subir a versão.",
+      "C": "O analista de sistemas, entregou o projeto antes do prazo previsto.",
+      "D": "Os servidores, que compareceram ao treinamento, receberam certificado.",
+      "E": "Ontem à noite, a equipe concluiu a migração do banco de dados."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "É proibido separar o sujeito ('O analista de sistemas') do seu verbo ('entregou') por apenas uma vírgula.",
+      "wrong": {
+        "A": "Vírgula correta separando termos coordenados em enumeração.",
+        "B": "Vocativo ('Maria,') é obrigatoriamente separado por vírgula.",
+        "D": "Oração subordinada adjetiva explicativa é obrigatoriamente isolada por vírgulas.",
+        "E": "Adjunto adverbial deslocado no início da frase ('Ontem à noite,') pode/deve ser separado por vírgula."
+      },
+      "legalRef": "Sintaxe — Emprego da vírgula.",
+      "tip": "Regra de ouro: nunca separe sujeito e verbo nem verbo e complemento por uma única vírgula (só valem duas vírgulas para isolar uma intercalação)."
+    }
+  },
+  {
+    "id": "pt-17",
+    "moduleId": "pt-sintaxe",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Orações adjetivas — Vírgula e sentido",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Compare as duas frases:\nI. Os alunos que estudaram passaram na prova.\nII. Os alunos, que estudaram, passaram na prova.\nSobre o sentido delas, é correto afirmar que:",
+    "options": {
+      "A": "Na I, apenas parte dos alunos estudou e passou; na II, todos os alunos estudaram e passaram.",
+      "B": "Ambas têm exatamente o mesmo sentido; as vírgulas são facultativas.",
+      "C": "A frase II está gramaticalmente incorreta.",
+      "D": "Na I, todos os alunos estudaram; na II, apenas um subconjunto passou.",
+      "E": "Na I, a oração subordinada é explicativa."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "Sem vírgulas (I), a oração adjetiva é RESTRITIVA: restringe o conjunto apenas aos alunos que estudaram. Com vírgulas (II), é EXPLICATIVA: generaliza e informa que todos os alunos estudaram e passaram.",
+      "wrong": {
+        "B": "A vírgula muda completamente o sentido lógico da afirmação.",
+        "C": "Ambas estão gramaticalmente corretas.",
+        "D": "Inverteu o sentido da restritiva e da explicativa.",
+        "E": "Sem vírgula, a oração é restritiva, não explicativa."
+      },
+      "legalRef": "Sintaxe — Período composto (orações subordinadas adjetivas).",
+      "tip": "Sem vírgula = restrição (só alguns). Com vírgula = explicação (todos)."
+    }
+  },
+  {
+    "id": "pt-18",
+    "moduleId": "pt-sintaxe",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Termos da oração — Complemento nominal vs. Adjunto adnominal",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Na frase 'A construção do sistema exigiu a leitura dos manuais do fabricante', as expressões destacadas 'do sistema' e 'do fabricante' exercem, respectivamente, função sintática de:",
+    "options": {
+      "A": "Objeto indireto; adjunto adnominal.",
+      "B": "Complemento nominal; complemento nominal.",
+      "C": "Adjunto adnominal; adjunto adnominal.",
+      "D": "Complemento nominal; adjunto adnominal.",
+      "E": "Adjunto adnominal; complemento nominal."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "'do sistema' completa o substantivo abstrato 'construção' e sofre a ação (o sistema é construído → paciente) = COMPLEMENTO NOMINAL. 'do fabricante' acompanha o substantivo concreto 'manuais' e indica posse/autoria (agente) = ADJUNTO ADNOMINAL.",
+      "wrong": {
+        "A": "Objeto indireto completa verbo, nunca substantivo.",
+        "B": "Substantivo concreto ('manuais') não admite complemento nominal.",
+        "C": "'do sistema' é paciente de substantivo abstrato derivado de verbo transitivo direto ('construir o sistema').",
+        "E": "Inverteu as duas funções sintáticas."
+      },
+      "legalRef": "Sintaxe — Complemento nominal vs. Adjunto adnominal.",
+      "tip": "Substantivo abstrato + termo PACIENTE (alvo da ação) = Complemento Nominal. Concreto ou agente/posse = Adjunto Adnominal."
+    }
+  },
+  {
+    "id": "pt-19",
+    "moduleId": "pt-sintaxe",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Concordância nominal",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa correta quanto à concordância nominal:",
+    "options": {
+      "A": "Seguem anexo as planilhas de patrimônio.",
+      "B": "Os fiscais estavam alertas na entrada da sala.",
+      "C": "É proibida a entrada de pessoas não autorizadas.",
+      "D": "As próprias técnicas ficaram bastantes satisfeitas com a entrega.",
+      "E": "Custou caro as licenças de software adquiridas."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Quando o substantivo vem determinado por artigo ('a entrada'), o adjetivo 'proibida' concorda obrigatoriamente com ele no feminino.",
+      "wrong": {
+        "A": "'Anexo' varia como adjetivo: 'Seguem anexas as planilhas' (invariável só em 'em anexo').",
+        "B": "Na expressão adverbial 'estar alerta', 'alerta' é invariável: 'estavam alerta'.",
+        "D": "Quando modifica o adjetivo 'satisfeitas', 'bastante' é advérbio e permanece invariável: 'bastante satisfeitas'.",
+        "E": "Deveria ser 'Custaram caro as licenças' ('custar' concorda com o sujeito plural 'as licenças')."
+      },
+      "legalRef": "Sintaxe — Concordância nominal (é proibido / anexo / bastante).",
+      "tip": "Sem artigo = invariável ('É proibido entrada'). Com artigo = concorda ('É proibida a entrada')."
+    }
+  },
+  {
+    "id": "pt-20",
+    "moduleId": "pt-sintaxe",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Colocação pronominal",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "De acordo com a norma-padrão da colocação pronominal, assinale a frase CORRETA:",
+    "options": {
+      "A": "Me encaminhe o relatório de incidentes até o fim do turno.",
+      "B": "Nunca se deve compartilhar credenciais de administrador.",
+      "C": "O edital se publicará na próxima segunda-feira.",
+      "D": "Não enviou-se o e-mail de confirmação aos inscritos.",
+      "E": "O técnico que informou-me o erro já corrigiu o script."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O advérbio de negação 'Nunca' é palavra atrativa e exige obrigatoriamente a próclise ('Nunca se deve').",
+      "wrong": {
+        "A": "Proibido iniciar período com pronome oblíquo átono ('Encaminhe-me').",
+        "C": "Verbo no futuro do presente não admite ênclise e evita-se próclise sem fator atrativo; exige mesóclise ('publicar-se-á').",
+        "D": "A negação 'Não' exige próclise ('Não se enviou').",
+        "E": "O pronome relativo 'que' exige próclise ('que me informou')."
+      },
+      "legalRef": "Sintaxe — Colocação pronominal (próclise, ênclise, mesóclise).",
+      "tip": "Palavras atrativas (próclise obrigatória): negação (não, nunca), advérbios, pronomes relativos/indefinidos/interrogativos e conjunções subordinativas."
+    }
+  },
+  {
+    "id": "pt-21",
+    "moduleId": "pt-interpretacao-ortografia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Acentuação gráfica (Novo Acordo)",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Segundo o Acordo Ortográfico vigente, assinale a alternativa em que TODAS as palavras estão acentuadas corretamente:",
+    "options": {
+      "A": "Feiúra, plateia, paranóia, órgão.",
+      "B": "Pólo, enjôo, heróico, hífen.",
+      "C": "Idéia, vírus, lâmpada, contém.",
+      "D": "Ideia, herói, assembleia, vôo.",
+      "E": "Jiboia, heroico, assembleia, voo."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Pelo Acordo Ortográfico, caíram os acentos nos ditongos abertos 'ei/oi' das paroxítonas (jiboia, heroico, assembleia) e nos hiatos 'oo' (voo, enjoo).",
+      "wrong": {
+        "A": "'feiúra' (hiato após ditongo em paroxítona → 'feiura') e 'paranóia' ('paranoia') perderam acento.",
+        "B": "'pólo' (agora 'polo'), 'enjôo' ('enjoo') e 'heróico' ('heroico') perderam acento.",
+        "C": "'idéia' perdeu o acento → 'ideia'.",
+        "D": "'vôo' perdeu o acento circunflexo → 'voo'."
+      },
+      "legalRef": "Fonologia e Ortografia — Novo Acordo Ortográfico.",
+      "tip": "Atenção: oxítonas e monossílabas tônicas com ditongo aberto MANTÊM acento (herói, papéis, troféu, céu)! Só paroxítonas perderam (ideia, heroico, jiboia)."
+    }
+  },
+  {
+    "id": "pt-22",
+    "moduleId": "pt-interpretacao-ortografia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Uso dos porquês",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Assinale a alternativa que preenche corretamente as lacunas:\n'Não entendemos o ______ de tanta demora, ______ todos os testes passaram. Você sabe ______ a implantação atrasou?'",
+    "options": {
+      "A": "por que – porque – porquê",
+      "B": "porquê – porque – por que",
+      "C": "porque – por que – porquê",
+      "D": "porquê – por quê – porque",
+      "E": "por quê – porque – por que"
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "1ª lacuna: substantivo antecedido de artigo ('o porquê'). 2ª lacuna: conjunção explicativa/causal ('porque todos os testes passaram'). 3ª lacuna: pergunta indireta ('por que motivo a implantação atrasou?').",
+      "wrong": {
+        "A": "Na 1ª lacuna exige junto e com acento (substantivado por 'o'); na 3ª não é substantivo.",
+        "C": "Troca todos os empregos.",
+        "D": "'por quê' (separado e com acento) só se usa em fim de frase/oração antes de pausa.",
+        "E": "'por quê' está errado antes de 'de tanta demora'."
+      },
+      "legalRef": "Ortografia — Emprego de por que / porque / por quê / porquê.",
+      "tip": "Substantivo ('o/um') = porquê. Fim de frase = por quê. Pergunta/'pelo qual' = por que. Resposta/explicação = porque."
+    }
+  },
+  {
+    "id": "pt-23",
+    "moduleId": "pt-interpretacao-ortografia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Fonologia — Dígrafos e encontros vocálicos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Na palavra 'computador' há encontro consonantal, mas NÃO há dígrafo. Assinale a alternativa em que a palavra possui simultaneamente dígrafo consonantal e hiato:",
+    "options": {
+      "A": "Chuva.",
+      "B": "Psicologia.",
+      "C": "Rainha.",
+      "D": "Mochila.",
+      "E": "Saída."
+    },
+    "correct": "C",
+    "explanation": {
+      "correct": "Em 'ra-i-nha', há hiato entre as vogais 'a' e 'i' (em sílabas separadas) e o dígrafo consonantal 'nh' (duas letras representando um único fonema).",
+      "wrong": {
+        "A": "'chu-va' tem dígrafo ('ch'), mas não tem hiato.",
+        "B": "'psi-co-lo-gi-a' tem encontro consonantal ('ps') e hiato ('i-a'), mas não tem dígrafo consonantal.",
+        "D": "'mo-chi-la' tem dígrafo ('ch'), mas não tem hiato.",
+        "E": "'sa-í-da' tem hiato, mas não tem dígrafo."
+      },
+      "legalRef": "Fonologia — Dígrafos, encontros consonantais e hiato.",
+      "tip": "Dígrafo = 2 letras, 1 som (ch, lh, nh, rr, ss, qu/gu antes de e/i). Encontro consonantal = 2 letras, 2 sons (pr, bl, ps)."
+    }
+  },
+  {
+    "id": "pt-24",
+    "moduleId": "pt-interpretacao-ortografia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Divisão silábica",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Assinale a alternativa em que a divisão silábica de TODAS as palavras está correta:",
+    "options": {
+      "A": "Sub-li-nhar, rit-mo, ex-ce-ção.",
+      "B": "Su-bli-nhar, rit-mo, ex-ce-ção.",
+      "C": "Sub-li-nhar, ri-ti-mo, ex-ce-ção.",
+      "D": "Su-bli-nhar, rit-mo, ex-ceç-ão.",
+      "E": "Su-bli-nhar, ri-tmo, e-xce-ção."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "'su-bli-nhar' (o encontro 'bl' é inseparável na pronúncia brasileira), 'rit-mo' (o 't' mudo fica na sílaba anterior) e 'ex-ce-ção' (o dígrafo 'xc' separa-se).",
+      "wrong": {
+        "A": "'Sub-li-nhar' é incorreto na divisão silábica (a separação gráfica segue a pronúncia: su-bli-nhar).",
+        "C": "Não se cria vogal inexistente ('ri-ti-mo').",
+        "D": "'ex-ceç-ão' quebra o ditongo nasal final 'ão'.",
+        "E": "'ri-tmo' e 'e-xce-ção' estão incorretos."
+      },
+      "legalRef": "Fonologia — Regras de translineação e divisão silábica.",
+      "tip": "Dígrafos que SEMPRE se separam: rr, ss, sc, sç, xc, xs. Dígrafos que NUNCA se separam: ch, lh, nh, qu, gu."
+    }
+  },
+  {
+    "id": "pt-25",
+    "moduleId": "pt-interpretacao-ortografia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Interpretação — Inferência vs. extrapolação",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Leia o fragmento:\n'A digitalização de serviços públicos reduz filas e custos operacionais, mas exige investimentos contínuos em acessibilidade digital para não excluir cidadãos com deficiência ou baixa escolaridade.'\nDepreende-se corretamente do texto que:",
+    "options": {
+      "A": "A digitalização sempre elimina totalmente qualquer forma de exclusão social.",
+      "B": "A modernização tecnológica traz benefícios, porém demanda ações paralelas de inclusão.",
+      "C": "Serviços públicos digitais são mais caros que os presenciais em longo prazo.",
+      "D": "O governo federal já concluiu todos os investimentos necessários em acessibilidade.",
+      "E": "Apenas cidadãos com deficiência sofrem dificuldades com serviços digitais."
+    },
+    "correct": "B",
+    "explanation": {
+      "correct": "O texto articula uma oposição ('mas'): reconhece benefícios (reduz filas e custos) e condiciona o sucesso a investimentos contínuos em acessibilidade para evitar exclusão.",
+      "wrong": {
+        "A": "Contradiz o texto e usa absoluto indevido ('sempre', 'totalmente').",
+        "C": "Extrapolação contrária ao texto, que diz que reduz custos operacionais.",
+        "D": "Informação inexistente no fragmento (extrapolação).",
+        "E": "Restrição indevida ('Apenas'): o texto também cita baixa escolaridade."
+      },
+      "legalRef": "Leitura e compreensão de textos.",
+      "tip": "No Instituto ACCESS, desconfie imediatamente de alternativas com 'sempre', 'nunca', 'apenas', 'totalmente' ou 'exclusivamente'."
+    }
+  },
+  {
+    "id": "pt-26",
+    "moduleId": "pt-interpretacao-ortografia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Semântica — Sinônimos e antônimos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Em 'O parecer técnico apresentou argumentos sólidos para mitigar os riscos da migração', o verbo 'mitigar' pode ser substituído, sem perda de sentido, por:",
+    "options": {
+      "A": "Agravação.",
+      "B": "Ocultar.",
+      "C": "Ignorar.",
+      "D": "Ampliar.",
+      "E": "Atenuar."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "'Mitigar' significa tornar mais brando, diminuir o impacto ou suavizar — sinônimo direto de 'atenuar' (ou amenizar/reduzir).",
+      "wrong": {
+        "A": "Além de ser substantivo, tem sentido oposto (piorar).",
+        "B": "'Ocultar' é esconder, não reduzir a severidade.",
+        "C": "'Ignorar' é desconsiderar o risco, não reduzi-lo.",
+        "D": "Antônimo (aumentar)."
+      },
+      "legalRef": "Semântica — Significação das palavras no contexto.",
+      "tip": "'Mitigar' aparece tanto em Português quanto em Segurança da Informação e Gestão de Riscos."
+    }
+  },
+  {
+    "id": "pt-27",
+    "moduleId": "pt-interpretacao-ortografia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Ortoépia e prosódia",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "dificil",
+    "statement": "Assinale a alternativa em que a palavra está corretamente classificada quanto à posição da sílaba tônica (prosódia):",
+    "options": {
+      "A": "Pudico — paroxítona (pu-di-co).",
+      "B": "Ibero — oxítona (i-be-rô).",
+      "C": "Rubrica — proparoxítona (rú-bri-ca).",
+      "D": "Gratuito — proparoxítona (gra-tu-í-to).",
+      "E": "Recém — paroxítona (ré-cem)."
+    },
+    "correct": "A",
+    "explanation": {
+      "correct": "'Pudico' é paroxítona (sílaba tônica em 'di': pu-DI-co), assim como 'rubrica' (ru-BRI-ca), 'gratuito' (gra-TUI-to) e 'ibero' (i-BE-ro).",
+      "wrong": {
+        "B": "'Ibero' é paroxítona (i-BE-ro).",
+        "C": "'Rubrica' é paroxítona (ru-BRI-ca), sem acento gráfico.",
+        "D": "'Gratuito' é paroxítona com ditongo decrescente (gra-TUI-to), não proparoxítona.",
+        "E": "'Recém' é oxítona terminada em -em (re-CÉM)."
+      },
+      "legalRef": "Fonologia — Prosódia (acentuação tônica).",
+      "tip": "As 4 campeãs de erro de prosódia em concurso: ruBRIca, puDIco, graTUIto e inTErim (proparoxítona: ÍNterim)."
+    }
+  },
+  {
+    "id": "pt-28",
+    "moduleId": "pt-interpretacao-ortografia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Acentuação — Diferenciais",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Assinale a alternativa em que o acento diferencial está corretamente empregado:",
+    "options": {
+      "A": "Para que a equipe pára o serviço sem aviso?",
+      "B": "Eles mantêm o servidor ativo enquanto ela mantem a documentação.",
+      "C": "Os gestores vem à reunião toda segunda.",
+      "D": "O campus póde atualizar os dados ontem.",
+      "E": "Os analistas têm acesso ao banco, mas o estagiário tem permissão restrita."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "O verbo 'ter' (e 'vir') recebe acento circunflexo na 3ª pessoa do plural do presente do indicativo ('têm', 'vêm') e não recebe no singular ('tem', 'vem').",
+      "wrong": {
+        "A": "O acento em 'pára' (verbo) foi abolido pelo Novo Acordo; hoje é 'para' nos dois casos.",
+        "B": "Derivados de ter/vir recebem agudo no singular ('mantém') e circunflexo no plural ('mantêm').",
+        "C": "Como o sujeito é plural ('Os gestores'), exige circunflexo: 'vêm'.",
+        "D": "O acento diferencial no passado é 'pôde' (circunflexo), nunca 'póde'."
+      },
+      "legalRef": "Ortografia — Acentos diferenciais obrigatórios.",
+      "tip": "Só restaram 4 acentos diferenciais obrigatórios: pôde/pode, pôr/por, têm/tem, vêm/vem (e seus derivados: mantém/mantêm)."
+    }
+  },
+  {
+    "id": "pt-29",
+    "moduleId": "pt-interpretacao-ortografia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Semântica — Coesão e conectivos",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "medio",
+    "statement": "Em 'O sistema caiu durante a madrugada; ______, os backups automáticos garantiram a integridade dos dados', qual conectivo expressa corretamente o valor adversativo/contrastivo?",
+    "options": {
+      "A": "Visto que.",
+      "B": "Por conseguinte.",
+      "C": "Portanto.",
+      "D": "Entretanto.",
+      "E": "Porquanto."
+    },
+    "correct": "D",
+    "explanation": {
+      "correct": "'Entretanto' (assim como 'porém', 'contudo', 'todavia', 'no entanto') é conjunção coordenativa adversativa, marcando o contraste entre a queda do sistema e a proteção pelos backups.",
+      "wrong": {
+        "A": "'Visto que' indica causa.",
+        "B": "'Por conseguinte' indica conclusão/consequência.",
+        "C": "'Portanto' indica conclusão.",
+        "E": "'Porquanto' indica causa/explicação (sinônimo de 'porque')."
+      },
+      "legalRef": "Coesão textual — Conectivos coordenativos e subordinativos.",
+      "tip": "Adversativas clássicas: mas, porém, contudo, todavia, entretanto, no entanto."
+    }
+  },
+  {
+    "id": "pt-30",
+    "moduleId": "pt-interpretacao-ortografia",
+    "area": "portugues",
+    "cargos": [
+      "tecnico",
+      "analista"
+    ],
+    "topic": "Sequência de fatos e coerência",
+    "source": "Inédita (estilo Instituto ACCESS)",
+    "difficulty": "facil",
+    "statement": "Ordene logicamente os quatro passos abaixo para garantir uma sequência coerente de resposta a um incidente em servidor:\n(1) Restabelecer o serviço e monitorar a estabilidade.\n(2) Detectar e registrar o alerta de falha.\n(3) Elaborar relatório pós-incidente com lições aprendidas.\n(4) Isolar a causa e conter o impacto inicial.\nA sequência cronológica correta é:",
+    "options": {
+      "A": "1 – 2 – 4 – 3.",
+      "B": "2 – 4 – 3 – 1.",
+      "C": "2 – 1 – 4 – 3.",
+      "D": "4 – 2 – 1 – 3.",
+      "E": "2 – 4 – 1 – 3."
+    },
+    "correct": "E",
+    "explanation": {
+      "correct": "Primeiro detecta-se/registra-se o alerta (2); em seguida contém-se e isola-se o impacto (4); depois restabelece-se o serviço (1); por fim documenta-se o aprendizado (3).",
+      "wrong": {
+        "A": "Inverte detecção e recuperação.",
+        "B": "O relatório pós-incidente é feito após restabelecer o serviço.",
+        "C": "Restabelecer antes de conter a causa pode reexpor o sistema à falha.",
+        "D": "Não é possível isolar uma causa antes de detectar o incidente."
+      },
+      "legalRef": "Língua Portuguesa — Item 8 do edital (sequência lógica de fatos).",
+      "tip": "No item 8 do edital do IF Sudeste MG, sempre verifique causa → ação imediata → efeito → encerramento."
+    }
+  }
+]
