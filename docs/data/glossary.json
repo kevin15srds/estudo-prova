@@ -1,0 +1,1735 @@
+[
+  {
+    "id": "pt-pronome-relativo",
+    "term": "Pronome Relativo",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "pronome relativo",
+      "pronomes relativos"
+    ],
+    "summary": "Palavra que retoma um termo anterior (antecedente) e introduz uma oração subordinada adjetiva.",
+    "details": "Os principais são: que, quem, onde, cujo, o qual (e flexões). Diferente da conjunção integrante, o pronome relativo desempenha função sintática na oração que introduz (sujeito, objeto direto etc.) e pode ser substituído por 'o qual / a qual'.",
+    "example": "'O relatório que entreguei' → 'O relatório o qual entreguei' (pronome relativo). Já 'Espero que passe' → 'Espero isso' (conjunção integrante)."
+  },
+  {
+    "id": "pt-conjuncao-integrante",
+    "term": "Conjunção Integrante",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "conjunção integrante",
+      "conjunções integrantes"
+    ],
+    "summary": "Conjunção ('que' ou 'se') que introduz uma oração subordinada substantiva.",
+    "details": "Não retoma nenhum substantivo anterior e não exerce função sintática interna. Toda a oração introduzida por ela equivale a um substantivo e pode ser trocada pelo pronome 'isso'.",
+    "example": "'É essencial que o servidor revise os logs' → 'É essencial isso' (oração subjetiva)."
+  },
+  {
+    "id": "pt-concessao",
+    "term": "Conjunção Concessiva",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "concessão",
+      "concessiva",
+      "concessivas",
+      "oração concessiva"
+    ],
+    "summary": "Introduz um fato que contraria uma expectativa, mas NÃO impede que a ação principal aconteça.",
+    "details": "Principais conectivos: embora, ainda que, mesmo que, conquanto, posto que, apesar de que, se bem que. Normalmente exigem o verbo no modo subjuntivo.",
+    "example": "'Embora chovesse muito, houve prova' (a chuva não impediu a realização da prova)."
+  },
+  {
+    "id": "pt-parassintese",
+    "term": "Derivação Parassintética",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "derivação parassintética",
+      "parassintética",
+      "parassíntese"
+    ],
+    "summary": "Formação de palavras em que prefixo e sufixo são anexados simultaneamente ao radical.",
+    "details": "Ao contrário da derivação prefixal e sufixal, se você retirar apenas o prefixo ou apenas o sufixo, a palavra restante não existe na língua portuguesa.",
+    "example": "'Anoitecer' (não existe '*anoite' nem '*noitecer'). Já 'desgovernado' é prefixal e sufixal porque 'governado' e 'desgovernar' existem."
+  },
+  {
+    "id": "pt-crase",
+    "term": "Crase",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "crase",
+      "acento indicativo de crase"
+    ],
+    "summary": "Fusão da preposição 'a' com o artigo definido feminino 'a(s)' ou com o 'a' inicial de demonstrativos (aquele, aquela, aquilo).",
+    "details": "É obrigatória diante de horas exatas, locuções femininas e verbos/nomes que regem 'a' seguidos de substantivo feminino determinado. É proibida antes de verbos, palavras masculinas, maioria dos pronomes e expressões repetidas. É facultativa antes de nome próprio feminino, pronome possessivo feminino singular e após 'até'.",
+    "example": "'Chegou à conclusão' (chegar a + a conclusão). 'Disposto a colaborar' (sem crase antes de verbo)."
+  },
+  {
+    "id": "pt-proclise",
+    "term": "Próclise",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "próclise",
+      "ênclise",
+      "mesóclise",
+      "colocação pronominal"
+    ],
+    "summary": "Regras que definem a posição do pronome oblíquo átono em relação ao verbo.",
+    "details": "Próclise (antes do verbo) é obrigatória quando há palavra atrativa (negação, advérbio, pronome relativo/indefinido/interrogativo, conjunção subordinativa). Ênclise (depois do verbo) é usada no início de período (nunca se inicia frase com pronome átono). Mesóclise (no meio do verbo) aplica-se ao futuro do presente ou futuro do pretérito sem palavra atrativa.",
+    "example": "'Nunca se deve compartilhar senhas' (próclise). 'Encaminhe-me o relatório' (ênclise). 'Publicar-se-á o edital' (mesóclise)."
+  },
+  {
+    "id": "pt-complemento-nominal",
+    "term": "Complemento Nominal",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "complemento nominal",
+      "adjunto adnominal"
+    ],
+    "summary": "Termo preposicionado que completa o sentido de um substantivo abstrato (como paciente), adjetivo ou advérbio.",
+    "details": "Para diferenciar de Adjunto Adnominal quando acompanha substantivo abstrato: se o termo SOFRE a ação (paciente), é Complemento Nominal; se PRATICA a ação (agente) ou indica posse/matéria de substantivo concreto, é Adjunto Adnominal.",
+    "example": "'Construção do sistema' (o sistema é construído → CN). 'Leitura do analista' (o analista lê → AA)."
+  },
+  {
+    "id": "pt-particula-se",
+    "term": "Pronome Apassivador vs. Índice de Indeterminação",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "pronome apassivador",
+      "índice de indeterminação do sujeito",
+      "voz passiva sintética",
+      "sujeito indeterminado"
+    ],
+    "summary": "Funções sintáticas distintas da partícula 'se' que mudam a concordância verbal.",
+    "details": "Com verbo transitivo direto (ou VTDI), 'se' é pronome apassivador: o termo sem preposição é sujeito paciente e o verbo concorda com ele ('Alugam-se equipamentos'). Com verbo transitivo indireto, intransitivo ou de ligação, 'se' é índice de indeterminação do sujeito e o verbo fica sempre no singular ('Precisa-se de técnicos').",
+    "example": "'Vendem-se servidores' (equivalente a 'Servidores são vendidos'). 'Trata-se de falhas' (singular obrigatório)."
+  },
+  {
+    "id": "pt-digrafo",
+    "term": "Dígrafo",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "dígrafo",
+      "dígrafo consonantal",
+      "encontro consonantal",
+      "hiato"
+    ],
+    "summary": "Dígrafo são duas letras representando um único fonema; encontro consonantal mantém sons distintos; hiato separa vogais em sílabas diferentes.",
+    "details": "Dígrafos inseparáveis: ch, lh, nh, qu, gu (antes de e/i). Dígrafos separáveis: rr, ss, sc, sç, xc, xs. No hiato, duas vogais vizinhas pertencem a sílabas distintas (ex.: sa-í-da, ra-i-nha).",
+    "example": "'Rainha' (ra-i-nha) tem hiato (a-i) + dígrafo consonantal (nh)."
+  },
+  {
+    "id": "pt-prosodia",
+    "term": "Prosódia e Ortoépia",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "prosódia",
+      "ortoépia",
+      "paroxítona",
+      "proparoxítona",
+      "oxítona"
+    ],
+    "summary": "Prosódia trata da posição correta da sílaba tônica; ortoépia trata da pronúncia correta dos sons.",
+    "details": "Erros clássicos cobrados em concursos: 'ruBRIca' (paroxítona, sem acento), 'puDIco' (paroxítona), 'graTUIto' (paroxítona), 'iBEro' (paroxítona) e 'ÍNterim' (proparoxítona).",
+    "example": "A forma correta é 'ru-BRI-ca', nunca 'rúbrica'."
+  },
+  {
+    "id": "pt-paronimos",
+    "term": "Parônimos e Homônimos",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "parônimos",
+      "homônimos",
+      "retificar",
+      "ratificar",
+      "iminente",
+      "eminente"
+    ],
+    "summary": "Parônimos têm grafia/som parecidos e sentidos diferentes; homônimos têm som e/ou grafia iguais.",
+    "details": "Pares favoritos de bancas: retificar (corrigir) × ratificar (confirmar); iminente (prestes a ocorrer) × eminente (notável); discrição (reserva) × descrição (ato de descrever); sessão (reunião) × seção (setor) × cessão (ato de ceder).",
+    "example": "O edital foi retificado (corrigido) e depois ratificado (confirmado) pelo reitor."
+  },
+  {
+    "id": "pt-adversativa",
+    "term": "Conjunção Adversativa",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "adversativa",
+      "adversativo",
+      "contrastivo"
+    ],
+    "summary": "Conjunção coordenativa que expressa oposição, contraste ou ressalva em relação à oração anterior.",
+    "details": "Principais: mas, porém, contudo, todavia, entretanto, no entanto, não obstante. Em geral, são precedidas por vírgula ou ponto-e-vírgula.",
+    "example": "'O servidor caiu; entretanto, o backup preservou os dados.'"
+  },
+  {
+    "id": "leg-autarquia",
+    "term": "Autarquia",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "autarquia",
+      "autarquias",
+      "administração indireta"
+    ],
+    "summary": "Entidade da Administração Indireta criada por lei específica, com personalidade jurídica de direito público e autonomia.",
+    "details": "Exerce atividades típicas de Estado sem subordinação hierárquica ao ente criador (apenas controle finalístico/tutela). Os Institutos Federais (Lei nº 11.892/2008) e as Universidades Federais têm natureza jurídica de autarquia.",
+    "example": "IF Sudeste MG, INSS e Banco Central são autarquias federais."
+  },
+  {
+    "id": "leg-impessoalidade",
+    "term": "Princípio da Impessoalidade",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "impessoalidade",
+      "LIMPE"
+    ],
+    "summary": "Determina que a Administração atue visando apenas ao interesse público, sem favorecimentos nem promoção pessoal.",
+    "details": "Integra o rol expresso do art. 37, caput, da CF/88 (LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência). Proíbe nomes, símbolos ou imagens que promovam autoridades em publicidade oficial (art. 37, § 1º).",
+    "example": "Inserir a foto do gestor em propaganda institucional viola a impessoalidade."
+  },
+  {
+    "id": "leg-desconcentracao",
+    "term": "Desconcentração vs. Descentralização",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "desconcentração",
+      "descentralização",
+      "outorga",
+      "delegação de serviço"
+    ],
+    "summary": "Desconcentração cria órgãos na mesma pessoa jurídica (com hierarquia); descentralização transfere atividades a outra pessoa jurídica (sem hierarquia).",
+    "details": "Na descentralização por outorga (lei) transfere-se titularidade e execução a entidade pública (ex.: autarquia). Na delegação (contrato/ato) transfere-se apenas a execução a particulares (ex.: concessão).",
+    "example": "Criar a Diretoria de TI dentro do IF Sudeste MG = desconcentração. Criar o próprio IF = descentralização por outorga."
+  },
+  {
+    "id": "leg-poder-disciplinar",
+    "term": "Poder Disciplinar",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "poder disciplinar",
+      "poder de polícia",
+      "poder regulamentar"
+    ],
+    "summary": "Prerrogativa de apurar infrações e punir servidores ou particulares com vínculo jurídico específico com a Administração.",
+    "details": "Contrasta com o Poder de Polícia, que restringe direitos de particulares em geral (sem vínculo especial) em prol da coletividade (ex.: multa de trânsito, vigilância sanitária). O Poder Regulamentar expede decretos para fiel execução da lei.",
+    "example": "Advertência/demissão a servidor ou penalidade a fornecedor contratado = Poder Disciplinar."
+  },
+  {
+    "id": "leg-cofifomob",
+    "term": "Elementos do Ato Administrativo (COFIFOMOB)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "COFIFOMOB",
+      "requisitos do ato administrativo",
+      "mérito administrativo",
+      "discricionariedade",
+      "discricionários"
+    ],
+    "summary": "Os 5 requisitos de validade: Competência, Finalidade, Forma, Motivo e Objeto.",
+    "details": "Competência, Finalidade e Forma são, em regra, VINCULADOS à lei. Motivo (pressuposto de fato e direito) e Objeto (conteúdo/efeito imediato) podem admitir margem de escolha (mérito administrativo: conveniência e oportunidade) nos atos discricionários.",
+    "example": "CO-FI-FO = vinculados; M-OB = admitem discricionariedade."
+  },
+  {
+    "id": "leg-imperatividade",
+    "term": "Imperatividade e Autoexecutoriedade (PATI)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "imperatividade",
+      "autoexecutoriedade",
+      "presunção de legitimidade",
+      "tipicidade",
+      "PATI"
+    ],
+    "summary": "Atributos que conferem força especial aos atos administrativos.",
+    "details": "Presunção de legitimidade (relativa / juris tantum), Autoexecutoriedade (executar sem ir ao Judiciário — nem todo ato tem!), Tipicidade (figura prevista em lei) e Imperatividade (impor obrigações unilateralmente a terceiros).",
+    "example": "Multa de trânsito tem imperatividade, mas sua cobrança forçada em dinheiro NÃO tem autoexecutoriedade."
+  },
+  {
+    "id": "leg-anulacao-revogacao",
+    "term": "Anulação vs. Revogação (Autotutela)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "anulação",
+      "revogação",
+      "autotutela",
+      "ex tunc",
+      "ex nunc"
+    ],
+    "summary": "Anulação desfaz ato ilegal (ex tunc); revogação desfaz ato válido inconveniente (ex nunc).",
+    "details": "Pela Súmula 473 do STF e art. 53 da Lei nº 9.784/1999, a Administração pode anular seus próprios atos ilegais ou revogar atos inconvenientes/inoportunos (respeitando direitos adquiridos). O Judiciário só controla legalidade (anula), nunca revoga mérito administrativo.",
+    "example": "tUnC = retroage ao início (anulação). NuNc = efeitos só para frente (revogação)."
+  },
+  {
+    "id": "leg-tcu",
+    "term": "Tribunal de Contas da União (TCU)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "TCU",
+      "controle externo",
+      "Tribunal de Contas"
+    ],
+    "summary": "Órgão técnico auxiliar do Congresso Nacional no exercício do controle externo (arts. 70 e 71 da CF/88).",
+    "details": "Fiscaliza legalidade, legitimidade e economicidade sob os aspectos contábil, financeiro, orçamentário, operacional e patrimonial. NÃO integra o Poder Judiciário nem é subordinado hierarquicamente ao Congresso.",
+    "example": "Julga as contas dos administradores e emite parecer prévio sobre as contas do Presidente."
+  },
+  {
+    "id": "leg-risco-adm",
+    "term": "Teoria do Risco Administrativo",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "risco administrativo",
+      "responsabilidade civil objetiva",
+      "responsabilidade objetiva",
+      "direito de regresso"
+    ],
+    "summary": "Responsabilidade civil objetiva do Estado (art. 37, § 6º, CF/88) que admite excludentes.",
+    "details": "A vítima não precisa provar dolo ou culpa do Estado (basta conduta + dano + nexo causal), mas o Estado pode se defender com culpa exclusiva da vítima, força maior ou fato de terceiro. Já na ação de regresso contra o agente público exige-se prova de DOLO ou CULPA (subjetiva).",
+    "example": "Vítima → Estado: objetiva. Estado → Servidor: subjetiva."
+  },
+  {
+    "id": "leg-censura",
+    "term": "Censura (Decreto nº 1.171/1994)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "censura",
+      "Comissão de Ética",
+      "Decreto nº 1.171/1994",
+      "Decreto 1.171"
+    ],
+    "summary": "Única penalidade aplicável pela Comissão de Ética ao servidor público federal.",
+    "details": "Conforme o item XXII do Código de Ética Profissional (Decreto nº 1.171/1994), sua fundamentação consta do parecer assinado por todos os integrantes da Comissão, com ciência ao faltoso. Advertência, suspensão e demissão pertencem ao regime da Lei nº 8.112/1990.",
+    "example": "Cai com frequência em provas federais: Comissão de Ética NÃO demite nem suspende."
+  },
+  {
+    "id": "leg-dolo-improbidade",
+    "term": "Dolo na Improbidade (Lei nº 14.230/2021)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "dolo",
+      "Lei nº 14.230/2021",
+      "Lei 14.230/2021",
+      "improbidade administrativa",
+      "Lei nº 8.429/1992",
+      "rol taxativo"
+    ],
+    "summary": "Desde a reforma de 2021, NÃO existe mais ato de improbidade administrativa culposo.",
+    "details": "O art. 1º, §§ 2º e 3º, da Lei nº 8.429/1992 exige vontade livre e consciente de alcançar o resultado ilícito (dolo). Além disso: arts. 9º (enriquecimento) e 10 (erário) são exemplificativos; art. 11 (princípios) é TAXATIVO e não gera mais suspensão de direitos políticos nem perda da função. A prescrição passou a ser de 8 anos contados do fato (intercorrente de 4 anos).",
+    "example": "Provas antigas falavam em 'lesão ao erário culposa' e 'prescrição de 5 anos' — ambos foram superados pela Lei 14.230/2021!"
+  },
+  {
+    "id": "leg-nepotismo",
+    "term": "Nepotismo",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "nepotismo",
+      "nepotismo cruzado"
+    ],
+    "summary": "Nomeação de cônjuge, companheiro ou parente até o 3º grau para cargo em comissão ou função de confiança.",
+    "details": "Vedado pela Súmula Vinculante nº 13 do STF e tipificado expressamente como ato de improbidade contra os princípios (art. 11, XI, da LIA, exigindo dolo). Inclui também a nomeação cruzada (troca recíproca de parentes entre autoridades).",
+    "example": "Parentes até o 3º grau: pais, filhos, avós, netos, irmãos, tios, sobrinhos, sogros e cunhados."
+  },
+  {
+    "id": "leg-habeas-data",
+    "term": "Habeas Data",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "habeas data"
+    ],
+    "summary": "Remédio constitucional para conhecer ou retificar informações PESSOAIS em bancos de dados públicos.",
+    "details": "Previsto no art. 5º, LXXII, da CF/88. É ação gratuita (art. 5º, LXXVII) e personalíssima, cabível apenas após recusa administrativa prévia (Súmula 2 do STJ).",
+    "example": "Dados pessoais = Habeas Data. Informações públicas gerais (LAI) = Mandado de Segurança."
+  },
+  {
+    "id": "leg-estabilidade",
+    "term": "Estabilidade (art. 41, CF/88)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "estabilidade",
+      "estágio probatório"
+    ],
+    "summary": "Garantia adquirida pelo servidor efetivo após 3 anos de efetivo exercício e avaliação especial de desempenho.",
+    "details": "A EC 19/1998 ampliou o prazo de 2 para 3 anos. A avaliação especial por comissão específica é condição obrigatória. Servidor estável só perde o cargo por sentença transitada em julgado, PAD (ampla defesa), avaliação periódica de desempenho ou limite de gastos (LRF, art. 169).",
+    "example": "O item 3.3 do Edital nº 10/2026 do IF Sudeste MG cita o estágio probatório de 3 anos."
+  },
+  {
+    "id": "leg-mp",
+    "term": "Medida Provisória (MP)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "medida provisória",
+      "medidas provisórias"
+    ],
+    "summary": "Ato normativo com força de lei editado pelo Presidente em caso de relevância e urgência (art. 62, CF/88).",
+    "details": "Tem vigência inicial de 60 dias, prorrogável uma vez por igual período (total 120 dias). É vedada em matérias como Direito Penal, Processual Penal, Processual Civil, Nacionalidade, Cidadania, Eleitoral e Orçamento (salvo créditos extraordinários).",
+    "example": "A MP nº 1.286/2024 reajustou a carreira PCCTAE e foi convertida na Lei nº 15.141/2025."
+  },
+  {
+    "id": "leg-dialogo-competitivo",
+    "term": "Diálogo Competitivo",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "diálogo competitivo"
+    ],
+    "summary": "Nova modalidade da Lei nº 14.133/2021 para contratações complexas ou de inovação tecnológica.",
+    "details": "A Administração dialoga com licitantes previamente selecionados para desenvolver alternativas capazes de atender às necessidades que o mercado não resolve com solução pronta. As 5 modalidades da Lei 14.133 são: pregão, concorrência, concurso, leilão e diálogo competitivo.",
+    "example": "Tomada de preços e convite foram EXTINTAS na Nova Lei de Licitações."
+  },
+  {
+    "id": "leg-inexigibilidade",
+    "term": "Inexigibilidade vs. Dispensa de Licitação",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "inexigibilidade",
+      "inexigível",
+      "dispensa de licitação",
+      "contratação direta"
+    ],
+    "summary": "Inexigibilidade = competição inviável (art. 74, exemplificativo); Dispensa = competição viável, mas facultada pela lei (art. 75, taxativo).",
+    "details": "Exemplos de inexigibilidade: fornecedor exclusivo, artista consagrado, serviços técnicos especializados com notória especialização. Exemplos de dispensa: baixo valor, emergência/calamidade pública, licitação deserta/fracassada.",
+    "example": "Software único sem concorrente → Inexigibilidade (art. 74)."
+  },
+  {
+    "id": "leg-procedimentos-auxiliares",
+    "term": "Procedimentos Auxiliares (Lei 14.133)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "credenciamento",
+      "procedimentos auxiliares",
+      "sistema de registro de preços",
+      "pré-qualificação"
+    ],
+    "summary": "Os 5 instrumentos do art. 78 que apoiam as licitações — não se confundem com modalidades.",
+    "details": "São eles: credenciamento, pré-qualificação, procedimento de manifestação de interesse (PMI), sistema de registro de preços (SRP) e registro cadastral.",
+    "example": "Concorrência é modalidade (art. 28); Credenciamento e SRP são procedimentos auxiliares (art. 78)."
+  },
+  {
+    "id": "leg-inidoneidade",
+    "term": "Declaração de Inidoneidade",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "declaração de inidoneidade",
+      "inidoneidade"
+    ],
+    "summary": "Sanção mais severa da Lei nº 14.133/2021 (3 a 6 anos em TODOS os entes federativos).",
+    "details": "Difere do impedimento de licitar e contratar (art. 156, § 4º), que dura até 3 anos e vale apenas no âmbito do ente federativo sancionador. A inidoneidade abrange União, Estados, DF e Municípios.",
+    "example": "Impedimento: até 3 anos (1 ente). Inidoneidade: 3 a 6 anos (todos os entes)."
+  },
+  {
+    "id": "leg-decadencia-9784",
+    "term": "Decadência Administrativa (5 anos)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "decadência",
+      "Lei nº 9.784/1999",
+      "art. 54"
+    ],
+    "summary": "Perda do direito da Administração anular atos favoráveis ao administrado após 5 anos (salvo má-fé).",
+    "details": "Prevista no art. 54 da Lei nº 9.784/1999 como expressão da segurança jurídica e da boa-fé objetiva. Contudo, havendo má-fé comprovada do beneficiário, o prazo decadencial de 5 anos não se aplica.",
+    "example": "Gratificação paga indevidamente por erro da Administração a servidor de boa-fé há 6 anos não pode mais ser anulada retroativamente."
+  },
+  {
+    "id": "leg-cenora",
+    "term": "CE-NO-RA (Vedações à Delegação)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "CE-NO-RA",
+      "delegação",
+      "art. 13"
+    ],
+    "summary": "Três matérias que NÃO podem ser delegadas segundo o art. 13 da Lei nº 9.784/1999.",
+    "details": "CE = Competência Exclusiva · NO = edição de atos NOrmativos · RA = decisão de Recursos Administrativos. Fora dessas três hipóteses, a delegação é possível até mesmo para órgão não subordinado hierarquicamente.",
+    "example": "O chefe não pode delegar ao assessor o julgamento de um recurso administrativo."
+  },
+  {
+    "id": "leg-lrf",
+    "term": "LRF — RCL e Limite Prudencial",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "LRF",
+      "LC nº 101/2000",
+      "limite prudencial",
+      "receita corrente líquida",
+      "RCL",
+      "RREO",
+      "RGF"
+    ],
+    "summary": "Lei de Responsabilidade Fiscal que estabelece tetos de despesa com pessoal e transparência fiscal.",
+    "details": "Limites globais sobre a RCL: União = 50%, Estados = 60%, Municípios = 60%. Ao atingir 90% do limite, há alerta do Tribunal de Contas; ao exceder 95% (limite prudencial), ficam vedados aumentos, criação de cargos e horas extras (salvo exceções legais como reposição em educação, saúde e segurança). Instrumentos: RREO (bimestral) e RGF (quadrimestral).",
+    "example": "União = 50% (Executivo 40,9% · Legislativo 2,5% · Judiciário 6% · MPU 0,6%)."
+  },
+  {
+    "id": "leg-suspeicao",
+    "term": "Impedimento vs. Suspeição (Lei 9.784)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "suspeição",
+      "impedimento"
+    ],
+    "summary": "Impedimento decorre de vínculo objetivo/fato (art. 18); suspeição decorre de amizade íntima ou inimizade notória (art. 20).",
+    "details": "Na Lei nº 9.784/1999, é impedido quem tem interesse direto/indireto, atuou como perito/testemunha ou litiga com o interessado. É suspeito quem mantém amizade íntima ou inimizade notória com o interessado ou seus parentes até 3º grau.",
+    "example": "Impedimento = fato objetivo (deve comunicar sob pena de falta grave). Suspeição = vínculo afetivo/hostil."
+  },
+  {
+    "id": "leg-motivacao-aliunde",
+    "term": "Motivação Aliunde (Per Relationem)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "aliunde",
+      "motivação",
+      "per relationem"
+    ],
+    "summary": "Motivação que declara concordância com fundamentos de pareceres ou decisões anteriores.",
+    "details": "Expressamente permitida pelo art. 50, § 1º, da Lei nº 9.784/1999: o parecer/informação passa a integrar o ato decisório como se nele estivesse transcrito.",
+    "example": "'Decido indeferir o recurso, acolhendo os fundamentos do Parecer Jurídico nº 12/2026.'"
+  },
+  {
+    "id": "leg-lai",
+    "term": "LAI (Lei nº 12.527/2011) e Dec. nº 7.724/2012",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "LAI",
+      "Lei nº 12.527/2011",
+      "transparência ativa",
+      "ultrassecreta",
+      "SIC"
+    ],
+    "summary": "Garante acesso à informação pública como regra e sigilo como exceção.",
+    "details": "Prazo de resposta: imediato; se impossível, até 20 dias (+ 10 dias com justificativa). Prazos máximos de sigilo: Reservada = 5 anos · Secreta = 15 anos · Ultrassecreta = 25 anos (informação pessoal de intimidade = até 100 anos). Transparência ativa = publicação espontânea na web; passiva = pedido via SIC.",
+    "example": "Escada fácil: 5 → 15 → 25 anos."
+  },
+  {
+    "id": "leg-lgpd",
+    "term": "LGPD — Dado Sensível e Encarregado (DPO)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "LGPD",
+      "Lei nº 13.709/2018",
+      "dado pessoal sensível",
+      "encarregado",
+      "DPO",
+      "ANPD"
+    ],
+    "summary": "Lei Geral de Proteção de Dados Pessoais: regula tratamento, direitos dos titulares e incidentes.",
+    "details": "Dado sensível (art. 5º, II): origem racial/étnica, convicção religiosa, opinião política, filiação sindical, saúde, vida sexual, genético ou biométrico. CPF, RG e endereço são dados pessoais COMUNS. Encarregado (DPO) é o canal entre controlador, titulares e ANPD. Incidente com risco/dano relevante deve ser comunicado à ANPD e ao titular (art. 48).",
+    "example": "Biometria e prontuário = sensíveis. CPF e e-mail = pessoais comuns."
+  },
+  {
+    "id": "leg-assedio",
+    "term": "Lei nº 14.540/2023 (Prevenção ao Assédio)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "Lei nº 14.540/2023",
+      "assédio sexual"
+    ],
+    "summary": "Programa de prevenção e enfrentamento ao assédio e violência sexual na Administração Pública.",
+    "details": "Aplica-se à Administração Pública direta e indireta de TODOS os entes (União, Estados, DF e Municípios) e a prestadores de serviço público por delegação, prevendo capacitação, acolhimento, canais de denúncia e sigilo da vítima.",
+    "example": "Não se limita ao Poder Executivo federal!"
+  },
+  {
+    "id": "leg-igualdade-racial",
+    "term": "Estatuto da Igualdade Racial (Lei nº 12.288/2010)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "Lei nº 12.288/2010",
+      "população negra",
+      "Estatuto da Igualdade Racial"
+    ],
+    "summary": "Define população negra como pessoas autodeclaradas pretas e pardas (quesito IBGE).",
+    "details": "Essa definição legal fundamenta as políticas de ações afirmativas e cotas em concursos públicos federais (incluindo a Lei nº 15.142/2025 aplicada no Edital nº 10/2026 do IF Sudeste MG).",
+    "example": "Critério é autodeclaração fenotípica, vedado laudo genético/ancestralidade."
+  },
+  {
+    "id": "ti-checked-unchecked",
+    "term": "Checked vs. Unchecked Exceptions (Java)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "checked",
+      "unchecked",
+      "RuntimeException",
+      "SQLException",
+      "IOException",
+      "Throwable"
+    ],
+    "summary": "Checked exigem tratamento ou declaração em compilação; Unchecked ocorrem em runtime.",
+    "details": "Throwable é a raiz da hierarquia, dividida em Error (falhas graves da JVM) e Exception. Subclasses de RuntimeException (ex.: NullPointerException) são unchecked. Demais subclasses de Exception (ex.: IOException, SQLException) são checked.",
+    "example": "finally executa sempre (com ou sem exceção), salvo System.exit() ou queda física da JVM."
+  },
+  {
+    "id": "ti-default-method",
+    "term": "Default Method (Java 8+)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "default",
+      "static methods",
+      "classe abstrata",
+      "classes abstratas"
+    ],
+    "summary": "Métodos com corpo em interfaces Java (a partir do Java 8) para evoluir APIs sem quebrar implementações.",
+    "details": "Java permite estender apenas 1 classe (abstrata ou concreta), mas implementar múltiplas interfaces. Atributos em interfaces são implicitamente public static final. Classes abstratas PODEM ter construtores (chamados via super()).",
+    "example": "Collection.stream() é um default method introduzido no Java 8."
+  },
+  {
+    "id": "ti-linkedhashset",
+    "term": "Java Collections (HashSet, LinkedHashSet, TreeSet)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "LinkedHashSet",
+      "HashSet",
+      "TreeSet",
+      "ArrayList",
+      "HashMap"
+    ],
+    "summary": "Implementações de coleções com diferentes garantias de unicidade e ordenação.",
+    "details": "Set não aceita duplicatas: HashSet (sem ordem), LinkedHashSet (mantém ordem de inserção) e TreeSet (mantém ordenado por Comparable/Comparator). List (ex.: ArrayList) aceita duplicatas e acesso por índice.",
+    "example": "Precisa de elementos únicos na exata ordem em que chegaram? LinkedHashSet."
+  },
+  {
+    "id": "ti-streams",
+    "term": "Streams API (Java 8+)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Streams",
+      "Stream",
+      "intermediárias",
+      "lazy",
+      "filter",
+      "map"
+    ],
+    "summary": "Pipeline funcional para processar coleções com operações intermediárias (lazy) e terminais.",
+    "details": "Operações intermediárias (filter, map, sorted, distinct, limit) retornam outro Stream e não executam até que uma operação terminal (collect, forEach, reduce, count, findFirst, anyMatch) dispare o fluxo.",
+    "example": "list.stream().filter(x -> x > 0).map(x -> x * 2).toList()"
+  },
+  {
+    "id": "ti-restcontroller",
+    "term": "@RestController (Spring Boot)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "@RestController",
+      "@ResponseBody",
+      "@Controller"
+    ],
+    "summary": "Combinação de @Controller + @ResponseBody para expor APIs REST que retornam JSON/XML no corpo HTTP.",
+    "details": "Enquanto @Controller tradicionalmente devolve o nome de uma view HTML (Thymeleaf/JSP), @RestController serializa diretamente o objeto retornado para o corpo da resposta HTTP via Jackson.",
+    "example": "Métodos com @GetMapping/@PostMapping dentro de @RestController devolvem JSON por padrão."
+  },
+  {
+    "id": "ti-ioc-di",
+    "term": "IoC e Injeção de Dependência (Spring)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Inversão de Controle",
+      "IoC",
+      "Injeção de Dependência",
+      "DI",
+      "@Autowired",
+      "escopo singleton"
+    ],
+    "summary": "O contêiner Spring cria e conecta os objetos (beans), reduzindo o acoplamento.",
+    "details": "Injeção via construtor é a boa prática recomendada (permite atributos final e facilita testes unitários). O escopo padrão de todo bean Spring é SINGLETON (uma única instância por ApplicationContext).",
+    "example": "Escopos web adicionais: request, session, prototype (nova instância a cada solicitação ao contêiner)."
+  },
+  {
+    "id": "ti-jakarta",
+    "term": "Jakarta EE (javax.* → jakarta.*)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Jakarta EE",
+      "javax.*",
+      "jakarta.*",
+      "Java EE"
+    ],
+    "summary": "Evolução do Java EE sob a Eclipse Foundation; a partir da versão 9 os pacotes mudaram para jakarta.*.",
+    "details": "Spring Boot 2.x ainda utilizava javax.persistence.*, javax.servlet.* etc. A partir do Spring Boot 3.x / Jakarta EE 9+, todas as importações passaram para jakarta.*.",
+    "example": "import jakarta.persistence.Entity; (no lugar de javax.persistence.Entity)."
+  },
+  {
+    "id": "ti-php-ops",
+    "term": "Operadores PHP 7+ (===, ??, <=>)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "spaceship",
+      "null coalescing",
+      "comparação idêntica"
+    ],
+    "summary": "Operadores modernos de comparação estrita, fallback de nulos e comparação ternária.",
+    "details": "'===' compara valor E tipo (sem coerção). '??' retorna o primeiro operando existente e não nulo. '<=>' (spaceship) retorna -1, 0 ou 1 conforme o lado esquerdo seja menor, igual ou maior.",
+    "example": "$nome = $_GET['nome'] ?? 'Visitante';"
+  },
+  {
+    "id": "ti-laravel",
+    "term": "Eloquent ORM, Blade e @csrf (Laravel)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Eloquent",
+      "Active Record",
+      "Blade",
+      "Artisan",
+      "CSRF",
+      "@csrf"
+    ],
+    "summary": "Principais componentes do framework PHP Laravel e sua proteção nativa contra CSRF.",
+    "details": "Eloquent é um ORM no padrão Active Record (cada Model mapeia uma tabela). Blade é o motor de templates (.blade.php). Artisan é a CLI. A diretiva @csrf injeta token oculto validado em requisições POST/PUT/DELETE para impedir Cross-Site Request Forgery.",
+    "example": "Migrations versionam o schema; Seeders inserem dados iniciais."
+  },
+  {
+    "id": "ti-mass-assignment",
+    "term": "Mass Assignment ($fillable)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "$fillable",
+      "Mass Assignment",
+      "$guarded",
+      "$hidden"
+    ],
+    "summary": "Allowlist de campos liberados para preenchimento em massa no Eloquent do Laravel.",
+    "details": "Impede que um usuário malicioso injete campos extras na requisição (como 'is_admin=true') em Model::create($request->all()). $guarded faz o inverso (denylist). $hidden apenas omite campos na saída JSON.",
+    "example": "protected $fillable = ['nome', 'email'];"
+  },
+  {
+    "id": "ti-js-scope",
+    "term": "let, const, var e Temporal Dead Zone",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Temporal Dead Zone",
+      "escopo de bloco",
+      "Object.freeze"
+    ],
+    "summary": "Regras de escopo e reatribuição de variáveis no JavaScript ES6+.",
+    "details": "var tem escopo de função e sofre hoisting inicializando como undefined. let e const têm escopo de bloco e ficam na Temporal Dead Zone até a linha de declaração (ReferenceError). const impede reatribuição da referência, mas não torna propriedades internas imutáveis.",
+    "example": "const arr = [1]; arr.push(2); // válido!"
+  },
+  {
+    "id": "ti-promise",
+    "term": "Promise (JavaScript ES6+)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Promise",
+      "pending",
+      "fulfilled",
+      "rejected"
+    ],
+    "summary": "Objeto que representa a conclusão ou falha eventual de uma operação assíncrona.",
+    "details": "Possui exatamente três estados: pending (inicial), fulfilled (sucesso) e rejected (falha). Depois que sai de pending (settled), seu estado é imutável.",
+    "example": "async/await é açúcar sintático elegante sobre Promises."
+  },
+  {
+    "id": "ti-flex-grid",
+    "term": "CSS Flexbox vs. CSS Grid",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Flexbox",
+      "CSS Grid",
+      "display: none",
+      "visibility: hidden"
+    ],
+    "summary": "Flexbox é unidimensional (1 eixo); Grid é bidimensional (linhas e colunas).",
+    "details": "Use Flexbox para barras, botões e alinhamento em linha ou coluna. Use Grid para layouts completos com linhas e colunas simultâneas. display: none remove o elemento do fluxo; visibility: hidden mantém o espaço ocupado.",
+    "example": "grid-template-columns: repeat(3, 1fr);"
+  },
+  {
+    "id": "ti-polimorfismo",
+    "term": "Polimorfismo",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "polimorfismo",
+      "encapsulamento",
+      "herança",
+      "override",
+      "overload"
+    ],
+    "summary": "Capacidade de tratar subclasses distintas sob uma mesma interface/superclasse com comportamento específico.",
+    "details": "Sobrescrita (override) gera polimorfismo dinâmico em tempo de execução. Sobrecarga (overload) define múltiplos métodos de mesmo nome com assinaturas diferentes (polimorfismo estático).",
+    "example": "Uma lista de Funcionario pode chamar calcularSalario() e executar regras distintas para Tecnico e Analista."
+  },
+  {
+    "id": "ti-composicao-agregacao",
+    "term": "Composição vs. Agregação (UML)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "composição",
+      "agregação",
+      "losango preenchido",
+      "losango vazado"
+    ],
+    "summary": "Composição (losango cheio) = ciclo de vida dependente; Agregação (losango vazio) = ciclo de vida independente.",
+    "details": "Ambas expressam relação 'todo-parte' no diagrama de classes. Na composição, destruir o todo destrói as partes (Pedido → ItemPedido). Na agregação, a parte sobrevive sem o todo (Turma → Aluno).",
+    "example": "Herança ('é-um') usa triângulo vazado; não confunda com losango."
+  },
+  {
+    "id": "ti-uml-include-extend",
+    "term": "<<include>> vs. <<extend>> (UML)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "<<include>>",
+      "<<extend>>",
+      "Casos de Uso",
+      "diagramas comportamentais"
+    ],
+    "summary": "<<include>> é obrigatório (base → incluído); <<extend>> é opcional/condicional (extensão → base).",
+    "details": "Na UML 2.x, Casos de Uso, Atividades, Estados e Sequência são diagramas comportamentais (dinâmicos). Classes, Componentes, Implantação e Pacotes são estruturais (estáticos).",
+    "example": "A seta pontilhada de <<extend>> SEMPRE aponta de volta para o caso de uso base."
+  },
+  {
+    "id": "ti-gof",
+    "term": "Padrões GoF (Singleton, Facade, Observer)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Singleton",
+      "Adapter",
+      "Observer",
+      "Facade",
+      "GoF",
+      "Strategy",
+      "Memento"
+    ],
+    "summary": "Soluções clássicas catalogadas em Criacionais, Estruturais e Comportamentais.",
+    "details": "Criacionais (Singleton, Factory Method, Abstract Factory, Builder, Prototype). Estruturais (Adapter compatibiliza interfaces; Facade simplifica subsistema complexo; Decorator/Proxy). Comportamentais (Observer notifica dependentes 1:N; Strategy troca algoritmos; Memento salva estado/undo).",
+    "example": "Criacional → como nasce. Estrutural → como compõe. Comportamental → como conversa."
+  },
+  {
+    "id": "ti-mvc",
+    "term": "MVC (Model-View-Controller)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "MVC",
+      "Model-View-Controller"
+    ],
+    "summary": "Padrão arquitetural que separa dados/regras (Model), interface (View) e coordenação de entrada (Controller).",
+    "details": "O Controller recebe a requisição do usuário, aciona o Model para processar/persistir dados e seleciona a View (ou resposta JSON) adequada. Aumenta coesão e testabilidade.",
+    "example": "No Django (MTV), o papel do Controller do MVC cabe à View + roteador URL."
+  },
+  {
+    "id": "ti-coesao-acoplamento",
+    "term": "Coesão e Acoplamento",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "coesão",
+      "acoplamento",
+      "alta coesão",
+      "baixo acoplamento"
+    ],
+    "summary": "Objetivo de bom design de software: ALTA coesão e BAIXO acoplamento.",
+    "details": "Coesão mede o quanto uma classe/módulo foca em uma única responsabilidade clara. Acoplamento mede o grau de dependência entre módulos diferentes (quanto menor, mais fácil testar e manter).",
+    "example": "Programe voltado a interfaces, não a implementações concretas."
+  },
+  {
+    "id": "ti-testes",
+    "term": "Níveis e Técnicas de Teste",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "caixa-preta",
+      "caixa-branca",
+      "regressão",
+      "particionamento de equivalência",
+      "valor limite",
+      "Stub",
+      "Mock"
+    ],
+    "summary": "Ordem clássica: Unidade → Integração → Sistema → Aceitação.",
+    "details": "Caixa-preta testa requisitos sem ler o código (equivalência, valor limite). Caixa-branca analisa a estrutura interna (cobertura de linhas/ramos, McCabe). Regressão garante que mudanças não quebraram o antigo. Stub devolve resposta pronta; Mock verifica também interações/chamadas.",
+    "example": "Na pirâmide de testes, a base larga deve ser composta por testes de unidade rápidos."
+  },
+  {
+    "id": "ti-git",
+    "term": "Git (fetch, pull, revert, reset, stash)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "git fetch",
+      "git pull",
+      "git revert",
+      "git reset",
+      "git stash"
+    ],
+    "summary": "Comandos essenciais do controle de versão distribuído Git.",
+    "details": "git fetch baixa novidades do remoto sem mesclar; git pull = fetch + merge. git revert desfaz um commit criando um NOVO commit inverso (seguro em branch compartilhado); git reset move o ponteiro reescrevendo histórico. git stash guarda alterações locais temporariamente.",
+    "example": "Nunca use git push --force em main compartilhado!"
+  },
+  {
+    "id": "ti-sql-grupos",
+    "term": "Subconjuntos SQL (DDL, DML, DQL, DCL, TCL)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "DDL",
+      "DML",
+      "DQL",
+      "DCL",
+      "TCL",
+      "TRUNCATE",
+      "SAVEPOINT"
+    ],
+    "summary": "Classificação dos comandos SQL por finalidade.",
+    "details": "DDL = estrutura (CREATE, ALTER, DROP, TRUNCATE). DML = manipulação (INSERT, UPDATE, DELETE). DQL = consulta (SELECT). DCL = permissões (GRANT, REVOKE). TCL = transações (COMMIT, ROLLBACK, SAVEPOINT). Destaque: no PostgreSQL até DDL/TRUNCATE suporta ROLLBACK!",
+    "example": "DROP apaga a tabela; TRUNCATE esvazia mantendo estrutura; DELETE apaga linhas e aceita WHERE."
+  },
+  {
+    "id": "ti-having",
+    "term": "WHERE vs. HAVING",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "HAVING",
+      "GROUP BY"
+    ],
+    "summary": "WHERE filtra linhas antes do agrupamento; HAVING filtra grupos após o GROUP BY.",
+    "details": "Funções agregadas (COUNT, SUM, AVG, MAX, MIN) não podem aparecer diretamente no WHERE — devem ser filtradas na cláusula HAVING.",
+    "example": "SELECT curso, COUNT(*) FROM aluno GROUP BY curso HAVING COUNT(*) > 5;"
+  },
+  {
+    "id": "ti-left-join",
+    "term": "LEFT JOIN vs. INNER JOIN",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "LEFT JOIN",
+      "INNER JOIN",
+      "RIGHT JOIN",
+      "CROSS JOIN"
+    ],
+    "summary": "LEFT JOIN preserva todos os registros da tabela à esquerda, preenchendo ausências com NULL.",
+    "details": "INNER JOIN retorna apenas registros com correspondência nas duas tabelas. RIGHT JOIN preserva a direita. CROSS JOIN gera o produto cartesiano.",
+    "example": "Listar alunos sem matrícula: SELECT * FROM aluno a LEFT JOIN matricula m ON m.aluno_id = a.id WHERE m.id IS NULL;"
+  },
+  {
+    "id": "ti-acid",
+    "term": "Propriedades ACID",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "ACID",
+      "Atomicidade",
+      "Isolamento",
+      "Durabilidade",
+      "integridade referencial",
+      "MVCC"
+    ],
+    "summary": "Garantias de confiabilidade em transações de bancos relacionais.",
+    "details": "Atomicidade ('tudo ou nada'), Consistência (regras/constraints sempre válidas), Isolamento (transações concorrentes não interferem entre si) e Durabilidade (após COMMIT, dados sobrevivem a quedas). No PostgreSQL, o isolamento concorrente usa MVCC (múltiplas versões de tuplas + VACUUM).",
+    "example": "Integridade referencial = toda FOREIGN KEY deve referenciar uma PK/UNIQUE existente (ou NULL)."
+  },
+  {
+    "id": "ti-sqli-xss",
+    "term": "SQL Injection e XSS",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "SQL Injection",
+      "Prepared Statements",
+      "XSS",
+      "Cross-Site Scripting",
+      "HttpOnly"
+    ],
+    "summary": "Duas das falhas web mais clássicas e como mitigá-las corretamente.",
+    "details": "SQL Injection injeta comandos SQL via entrada não parametrizada — previne-se com Prepared Statements (consultas parametrizadas). XSS (Cross-Site Scripting) injeta JavaScript executado no navegador da vítima — previne-se com escape/encoding de saída, sanitização, Content-Security-Policy (CSP) e cookies HttpOnly.",
+    "example": "Trocar GET por POST ou validar só no frontend NÃO protege contra SQLi nem XSS!"
+  },
+  {
+    "id": "ti-assinatura",
+    "term": "Assinatura Digital e Criptografia",
+    "category": "TI — Governança e Normas",
+    "aliases": [
+      "assinatura digital",
+      "chave privada",
+      "chave pública",
+      "não repúdio",
+      "hash",
+      "Ransomware"
+    ],
+    "summary": "Assinatura digital = hash cifrado com a chave PRIVADA do emissor.",
+    "details": "Garante integridade, autenticidade e não repúdio (qualquer pessoa verifica com a chave pública do emissor). Já para garantir confidencialidade, cifra-se a mensagem com a chave PÚBLICA do destinatário (só ele abre com sua privada). Ransomware ataca principalmente a Disponibilidade (e pode vazar dados).",
+    "example": "Base64 é apenas codificação reversível — nunca criptografia!"
+  },
+  {
+    "id": "ti-iso-27000",
+    "term": "Família ISO/IEC 27000 e 22301/15999",
+    "category": "TI — Governança e Normas",
+    "aliases": [
+      "ISO/IEC 27001",
+      "ISO/IEC 27002",
+      "ISO/IEC 27005",
+      "NBR 15999",
+      "ISO 22301",
+      "SGSI"
+    ],
+    "summary": "27001 = requisitos SGSI (certificável); 27002 = controles; 27005 = riscos; 15999/22301 = continuidade.",
+    "details": "A ISO/IEC 27001 define os requisitos para um Sistema de Gestão de Segurança da Informação (SGSI) e é a única certificável da família. A 27002 detalha boas práticas de controles. A 27005 trata de gestão de riscos de SI. A NBR 15999 (sucedida pela ISO 22301) trata de continuidade de negócios (GCN).",
+    "example": "27001 termina em 1 = certificável!"
+  },
+  {
+    "id": "tec-memoria",
+    "term": "Hierarquia de Memória",
+    "category": "TI — Infraestrutura e Redes",
+    "aliases": [
+      "Registradores",
+      "Cache L1",
+      "RAM",
+      "volátil",
+      "SSD",
+      "NVMe"
+    ],
+    "summary": "Registradores > Cache L1/L2/L3 > RAM (voláteis) > SSD/HD (não voláteis).",
+    "details": "Quanto mais próximo da CPU, maior a velocidade, menor a capacidade e maior o custo por bit. Cache L1 é a mais rápida e fica junto a cada núcleo; L3 é maior e compartilhada. RAM perde os dados ao desligar a energia.",
+    "example": "SSD NVMe ainda é muito mais lento que a RAM e a cache do processador."
+  },
+  {
+    "id": "tec-post",
+    "term": "POST (Power-On Self-Test) e GPT/MBR",
+    "category": "TI — Infraestrutura e Redes",
+    "aliases": [
+      "POST",
+      "Power-On Self-Test",
+      "UEFI",
+      "GPT",
+      "MBR"
+    ],
+    "summary": "POST é o autoteste inicial do hardware; GPT é a tabela de partições moderna que supera o MBR.",
+    "details": "Ao ligar, a BIOS/UEFI roda o POST para testar CPU, RAM e vídeo. No disco, o legado MBR limita-se a 2 TB e 4 partições primárias; o GPT (padrão UEFI) suporta discos muito maiores que 2 TB, 128 partições (no Windows) e possui cópia redundante com CRC32.",
+    "example": "Sequência de boot: POST → UEFI/BIOS → Bootloader (GRUB/Windows Boot Manager) → Kernel do SO."
+  },
+  {
+    "id": "tec-demorgan",
+    "term": "Leis de De Morgan",
+    "category": "TI — Infraestrutura e Redes",
+    "aliases": [
+      "De Morgan",
+      "álgebra booleana"
+    ],
+    "summary": "¬(A ∧ B) ≡ ¬A ∨ ¬B   e   ¬(A ∨ B) ≡ ¬A ∧ ¬B.",
+    "details": "Regras fundamentais de equivalência lógica e simplificação de circuitos digitais: ao distribuir a negação sobre um AND ou OR, nega-se cada operando e inverte-se o operador.",
+    "example": "'Não é verdade que estudei E passei' equivale a 'Não estudei OU não passei'."
+  },
+  {
+    "id": "tec-pilha-fila",
+    "term": "Pilha (LIFO) vs. Fila (FIFO) e BST",
+    "category": "TI — Infraestrutura e Redes",
+    "aliases": [
+      "LIFO",
+      "FIFO",
+      "Pilha",
+      "Fila",
+      "busca binária",
+      "BST",
+      "Árvore Binária de Busca"
+    ],
+    "summary": "Estruturas lineares e árvores fundamentais cobradas em Técnico de TI.",
+    "details": "Pilha (LIFO): último que entra é o primeiro que sai (ex.: chamadas de função/recursão). Fila (FIFO): primeiro que entra é o primeiro que sai. Busca binária exige vetor ORDENADO e custa O(log n). Em uma Árvore Binária de Busca (BST), o percurso em-ordem (esquerda, raiz, direita) imprime os valores em ordem crescente.",
+    "example": "Na busca binária em 1.024 itens ordenados, bastam ~10 comparações."
+  },
+  {
+    "id": "tec-smb",
+    "term": "SMB/CIFS (Samba)",
+    "category": "TI — Infraestrutura e Redes",
+    "aliases": [
+      "SMB/CIFS",
+      "Samba",
+      "SMB"
+    ],
+    "summary": "Protocolo (TCP 445) de compartilhamento de arquivos e impressoras entre Windows e Linux (Samba).",
+    "details": "Enquanto o SMB/Samba integra estações Windows e servidores Linux, o NFS (porta 2049) é tradicional em ambientes Unix/Linux. IPP (porta 631) é usado para impressão em rede.",
+    "example": "Pastas compartilhadas \\\\servidor\\arquivos usam SMB."
+  },
+  {
+    "id": "tec-typescript",
+    "term": "TypeScript",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "TypeScript",
+      "transpilado"
+    ],
+    "summary": "Superconjunto (superset) tipado de JavaScript transpilado para JS puro.",
+    "details": "Adiciona verificação estática de tipos em tempo de compilação (via tsc), interfaces e generics. Navegadores não executam .ts diretamente — os tipos são removidos na transpilação.",
+    "example": "Código JS válido também é TypeScript válido (configurável em tsconfig.json)."
+  },
+  {
+    "id": "tec-bash",
+    "term": "Shell Script (Variáveis e Redirecionamento)",
+    "category": "TI — Infraestrutura e Redes",
+    "aliases": [
+      "Shell Script",
+      "Bash",
+      "exit status",
+      "stdout",
+      "stderr"
+    ],
+    "summary": "$? guarda o código de saída (0 = sucesso); '>' sobrescreve, '>>' anexa e '2>&1' une erro à saída padrão.",
+    "details": "Outras variáveis especiais: $# (quantidade de argumentos), $0 (nome do script), $$ (PID do shell), $@ (todos os argumentos). Descritores padrão: 0 = stdin, 1 = stdout, 2 = stderr.",
+    "example": "script.sh >> app.log 2>&1 (salva saída e erros no fim do log)."
+  },
+  {
+    "id": "tec-nginx-http",
+    "term": "Nginx, HTTP/3 (QUIC) e Status HTTP",
+    "category": "TI — Infraestrutura e Redes",
+    "aliases": [
+      "Nginx",
+      "proxy_pass",
+      "proxy reverso",
+      "HTTP/3",
+      "QUIC",
+      "401",
+      "403"
+    ],
+    "summary": "Nginx atua como proxy reverso (proxy_pass); HTTP/3 roda sobre QUIC/UDP; 401 = autenticação, 403 = autorização.",
+    "details": "HTTP/1.1 usa texto sobre TCP; HTTP/2 trouxe multiplexação binária sobre TCP; HTTP/3 usa QUIC sobre UDP com TLS 1.3 integrado. Códigos: 201 (Created), 301 (Moved Permanently), 401 (Unauthorized — sem login), 403 (Forbidden — sem permissão), 404 (Not Found), 500 (Internal Server Error).",
+    "example": "nginx -t valida a sintaxe da configuração antes de recarregar o serviço."
+  },
+  {
+    "id": "tec-websocket",
+    "term": "WebSocket vs. WebHook",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "WebSocket",
+      "WebHook",
+      "full-duplex"
+    ],
+    "summary": "WebSocket é canal bidirecional persistente; WebHook é callback HTTP POST disparado por evento.",
+    "details": "WebSocket (ws:// / wss://) inicia via HTTP Upgrade (101) e mantém comunicação em tempo real nas duas direções. WebHook permite que um servidor avise outro via HTTP POST quando algo acontece (ex.: pagamento aprovado ou push no Git).",
+    "example": "Chat ao vivo = WebSocket. Aviso de commit para CI = WebHook."
+  },
+  {
+    "id": "tec-jsf-jpa",
+    "term": "JSF e JPA (Java EE)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "JSF",
+      "JPA",
+      "Hibernate",
+      "JavaServer Faces"
+    ],
+    "summary": "JSF = interface web MVC orientada a componentes; JPA = especificação padrão de ORM.",
+    "details": "JSF gerencia telas e eventos no servidor (ex.: com Facelets/PrimeFaces). JPA mapeia classes Java (@Entity, @Id) para tabelas relacionais, sendo implementada por motores como Hibernate e EclipseLink.",
+    "example": "JPA é especificação (contrato); Hibernate é uma implementação."
+  },
+  {
+    "id": "tec-trigger-sp",
+    "term": "Trigger vs. Stored Procedure e InnoDB",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "TRIGGER",
+      "Trigger",
+      "gatilho",
+      "STORED PROCEDURE",
+      "Stored Procedure",
+      "InnoDB",
+      "MyISAM"
+    ],
+    "summary": "Trigger dispara automaticamente por evento DML; Stored Procedure exige chamada explícita.",
+    "details": "No MySQL 8.x, o motor padrão é o InnoDB (suporta ACID, chaves estrangeiras e row-level locking), diferente do legado MyISAM (sem transações nem FK).",
+    "example": "Auditoria automática de alterações de salário → TRIGGER AFTER UPDATE."
+  },
+  {
+    "id": "tec-linux-perms",
+    "term": "Linux: chmod e /etc/shadow",
+    "category": "TI — Infraestrutura e Redes",
+    "aliases": [
+      "chmod",
+      "/etc/shadow",
+      "/etc/passwd"
+    ],
+    "summary": "chmod altera permissões (r=4, w=2, x=1); /etc/shadow protege os hashes das senhas.",
+    "details": "Cada dígito octal representa Dono / Grupo / Outros (ex.: 750 = rwx r-x ---). Os dados básicos das contas ficam em /etc/passwd (legível por todos), mas os hashes reais ficam em /etc/shadow (acesso restrito ao root).",
+    "example": "chown altera dono e grupo do arquivo."
+  },
+  {
+    "id": "tec-redes",
+    "term": "OSI, IPv6, VLAN e iptables",
+    "category": "TI — Infraestrutura e Redes",
+    "aliases": [
+      "OSI",
+      "TCP/IP",
+      "IPv6",
+      "VLAN",
+      "802.1Q",
+      "iptables",
+      "INPUT",
+      "FORWARD",
+      "OUTPUT"
+    ],
+    "summary": "Fundamentos de redes e firewall Linux cobrados em Técnico de TI.",
+    "details": "DNS(53), SSH(22), DHCP(67/68), SNMP(161/162) e HTTP(80)/HTTPS(443) pertencem à camada de Aplicação. IPv6 tem 128 bits (8 blocos hexadecimais, sem broadcast, loopback ::1). VLAN (IEEE 802.1Q) segmenta domínios de broadcast na camada 2. No iptables (tabela filter), INPUT trata tráfego destinado ao próprio host, OUTPUT o que sai dele e FORWARD o que é roteado através dele.",
+    "example": "iptables -A INPUT -p tcp --dport 22 -j ACCEPT"
+  },
+  {
+    "id": "tec-marco-civil",
+    "term": "Marco Civil da Internet (Lei nº 12.965/2014)",
+    "category": "TI — Governança e Normas",
+    "aliases": [
+      "Marco Civil da Internet",
+      "Marco Civil",
+      "Lei nº 12.965/2014",
+      "neutralidade de rede"
+    ],
+    "summary": "Guarda: Conexão = 1 ano · Acesso a aplicações = 6 meses · Neutralidade = tratamento isonômico.",
+    "details": "Art. 13 obriga provedores de conexão a guardar registros de conexão por 1 ano. Art. 15 obriga provedores de aplicação (pessoa jurídica com fins econômicos) a guardar registros de acesso por 6 meses. Art. 9º garante neutralidade de rede (exceto requisitos técnicos indispensáveis e serviços de emergência).",
+    "example": "Ordem alfabética ajuda: Aplicação (6m) vem antes de Conexão (1a)."
+  },
+  {
+    "id": "tec-gdpr",
+    "term": "GDPR (Regulamento UE 2016/679)",
+    "category": "TI — Governança e Normas",
+    "aliases": [
+      "GDPR"
+    ],
+    "summary": "Regulamento europeu de proteção de dados com alcance extraterritorial.",
+    "details": "Serviu de forte inspiração à LGPD brasileira. Aplica-se também a empresas fora da UE que ofereçam bens/serviços ou monitorem pessoas na União Europeia. Prevê notificação de violações em até 72h e multas de até 20 milhões de euros ou 4% do faturamento global.",
+    "example": "Um site brasileiro vendendo para clientes na Europa pode ter de cumprir o GDPR."
+  },
+  {
+    "id": "ana-requisitos",
+    "term": "Requisitos Funcionais vs. Não Funcionais",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "requisitos não funcionais",
+      "requisitos funcionais"
+    ],
+    "summary": "Funcionais descrevem o que o sistema faz; não funcionais descrevem qualidades e restrições.",
+    "details": "Desempenho (tempo de resposta), segurança, disponibilidade, escalabilidade, usabilidade e conformidade (eMAG, LGPD) são requisitos não funcionais e devem ser expressos de modo verificável/mensurável.",
+    "example": "'Responder em até 2 segundos para 1.000 usuários simultâneos' = não funcional."
+  },
+  {
+    "id": "ana-scrum-kanban-xp",
+    "term": "Scrum, Kanban e XP",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Product Owner",
+      "Scrum Master",
+      "Scrum",
+      "Kanban",
+      "WIP",
+      "Extreme Programming",
+      "XP",
+      "TDD"
+    ],
+    "summary": "Frameworks e métodos ágeis com focos complementares.",
+    "details": "Scrum (2020) define 3 responsabilidades (accountabilities): PO (valor e Product Backlog), Scrum Master (processo/impedimentos) e Developers (Incremento e Sprint Backlog). Kanban foca em fluxo contínuo, visualização e limite de WIP (Work in Progress). XP foca em práticas técnicas: pair programming, TDD, refatoração e integração contínua.",
+    "example": "Scrum = ciclos fixos (Sprints). Kanban = fluxo contínuo + limite de WIP."
+  },
+  {
+    "id": "ana-sast-coverage",
+    "term": "SAST (SonarQube) e Cobertura de Ramos",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "SAST",
+      "SonarQube",
+      "análise estática",
+      "DAST",
+      "cobertura de ramos",
+      "branch coverage"
+    ],
+    "summary": "SAST inspeciona código sem executar; branch coverage exige testar verdadeiro e falso de cada desvio.",
+    "details": "SAST (Static Application Security Testing) encontra bugs, code smells e falhas cedo no ciclo de vida. DAST testa a aplicação já em execução. A cobertura de ramos é mais forte que a cobertura simples de linhas/instruções, mas 100% de cobertura ainda não prova ausência total de erros lógicos.",
+    "example": "Use SAST no pipeline CI (ex.: SonarQube) antes do deploy."
+  },
+  {
+    "id": "ana-by-design",
+    "term": "Security & Privacy by Design (Shift-Left)",
+    "category": "TI — Governança e Normas",
+    "aliases": [
+      "Security by Design",
+      "Privacy by Design",
+      "Privacy by Default",
+      "Secure SDLC",
+      "shift-left"
+    ],
+    "summary": "Embutir segurança e privacidade desde os requisitos, com configurações padrão mais restritivas.",
+    "details": "Reforçado pelo PPSI 2.0 (guias oficiais do Gov.br) e pelo art. 46, § 2º, da LGPD. Trazer verificações de segurança para o início do SDLC (shift-left) reduz drasticamente o custo de correção.",
+    "example": "Coletar apenas dados estritamente necessários (minimização) já no formulário."
+  },
+  {
+    "id": "ana-owasp",
+    "term": "OWASP Top 10 e IDOR",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "OWASP Top 10",
+      "Broken Access Control",
+      "IDOR",
+      "STRIDE"
+    ],
+    "summary": "A01: Broken Access Control (incluindo IDOR) é a principal categoria do OWASP Top 10 (2021).",
+    "details": "IDOR ocorre quando o servidor confia em um ID da URL/body sem checar se o usuário logado tem permissão sobre aquele recurso. Já na modelagem de ameaças STRIDE: Spoofing, Tampering, Repudiation (não repúdio), Information Disclosure, Denial of Service e Elevation of Privilege.",
+    "example": "Trocar /alunos/123 por /alunos/456 e ver notas alheias = Broken Access Control (IDOR)."
+  },
+  {
+    "id": "ana-oauth-sso",
+    "term": "OAuth 2.0, OpenID Connect e SSO",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "OAuth 2.0",
+      "OpenID Connect",
+      "OIDC",
+      "SSO",
+      "Single Sign-On",
+      "JWT",
+      "Refresh Token"
+    ],
+    "summary": "OAuth 2.0 = autorização delegada; OIDC = autenticação com ID Token (JWT); SSO = login único.",
+    "details": "O OAuth 2.0 evita compartilhar senhas com terceiros emitindo Access Tokens curtos com escopos limitados (e Refresh Tokens mais longos). O OIDC adiciona identidade do usuário sobre o OAuth 2.0 — padrão adotado pelo login Gov.br.",
+    "example": "'Entrar com Gov.br' usa OAuth 2.0 + OpenID Connect."
+  },
+  {
+    "id": "ana-rest-idempotencia",
+    "term": "RESTful e Idempotência HTTP",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "RESTful",
+      "idempotência",
+      "IDEMPOTENTES",
+      "idempotente"
+    ],
+    "summary": "Métodos idempotentes produzem o mesmo estado final se repetidos: GET, HEAD, OPTIONS, PUT e DELETE.",
+    "details": "Métodos seguros (read-only) não alteram estado (GET, HEAD, OPTIONS). POST NÃO é idempotente: repetir a requisição tende a criar registros duplicados.",
+    "example": "PUT /alunos/10 chamado 3 vezes deixa o aluno 10 com exatamente os mesmos dados."
+  },
+  {
+    "id": "ana-eping-emag",
+    "term": "e-PING e eMAG (Governo Digital)",
+    "category": "TI — Governança e Normas",
+    "aliases": [
+      "e-PING",
+      "eMAG",
+      "interoperabilidade",
+      "SISP"
+    ],
+    "summary": "e-PING padroniza interoperabilidade (obrigatória no SISP); eMAG padroniza acessibilidade web federal.",
+    "details": "A e-PING prioriza padrões abertos e software público/livre em 5 áreas (Interconexão, Segurança, Meios de Acesso, Organização/Intercâmbio e Áreas de Integração). O eMAG v3.1 organiza recomendações em 6 seções: Marcação, Comportamento, Conteúdo/Informação, Apresentação/Design, Multimídia e Formulário.",
+    "example": "Todo portal federal deve seguir o eMAG para garantir acessibilidade a pessoas com deficiência."
+  },
+  {
+    "id": "ana-django-plone",
+    "term": "Django (MTV) e CMS Plone (ZODB)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Django",
+      "MTV",
+      "Plone",
+      "ZODB",
+      "Zope"
+    ],
+    "summary": "Django usa MTV (View = Controller do MVC); Plone é um CMS Python muito usado em IFs.",
+    "details": "No Django, Model cuida do ORM, Template cuida da tela HTML e View cuida da lógica da requisição. O CMS Plone roda em Python sobre o servidor Zope e persiste conteúdo no banco orientado a objetos ZODB.",
+    "example": "Grande parte dos portais institucionais da Rede Federal utiliza Plone."
+  },
+  {
+    "id": "ana-xsd",
+    "term": "XML Schema (XSD)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "XML Schema",
+      "XSD",
+      "DTD"
+    ],
+    "summary": "Define estrutura e tipos de dados de documentos XML usando a própria sintaxe XML.",
+    "details": "Supera o antigo DTD por suportar namespaces e tipagem rica (string, integer, date, expressões regulares/pattern e cardinalidade minOccurs/maxOccurs).",
+    "example": "NF-e e eSocial utilizam arquivos XSD rigorosos para validar XMLs."
+  },
+  {
+    "id": "ana-docker-cicd",
+    "term": "GitLab CI/CD e Docker",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "GitLab",
+      ".gitlab-ci.yml",
+      "CI/CD",
+      "Docker",
+      "namespaces",
+      "cgroups",
+      "Dockerfile"
+    ],
+    "summary": "Pipelines automatizados no .gitlab-ci.yml; Docker isola processos compartilhando o kernel do host.",
+    "details": "Diferente de VMs (que carregam SO convidado e kernel completo), contêineres Docker são leves porque compartilham o kernel Linux usando namespaces (isolamento de PID/rede/arquivos) e cgroups (limites de CPU/RAM). Para persistir dados após encerrar o contêiner, usam-se volumes.",
+    "example": "Dockerfile → docker build → Imagem imutável → docker run → Contêiner."
+  },
+  {
+    "id": "ana-normalizacao-dw",
+    "term": "Normalização (1FN/2FN/3FN) e Data Warehouse",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "1FN",
+      "2FN",
+      "3FN",
+      "Star Schema",
+      "Data Warehouse",
+      "Snowflake",
+      "OLAP",
+      "OLTP"
+    ],
+    "summary": "Normalização reduz redundância em OLTP; Star Schema desnormaliza dimensões em DW (OLAP).",
+    "details": "1FN: valores atômicos. 2FN: sem dependência parcial da chave primária composta. 3FN: sem dependência transitiva entre atributos não chave. No DW (Inmon): orientado a assunto, integrado, variante no tempo e NÃO volátil; tabela Fato guarda métricas numéricas e FKs para Dimensões.",
+    "example": "No esquema Estrela (Star), dimensões ficam desnormalizadas para consultas analíticas rápidas."
+  },
+  {
+    "id": "ana-pg-avancado",
+    "term": "PostgreSQL Avançado (dblink, EXPLAIN, Índices)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "dblink",
+      "EXPLAIN ANALYZE",
+      "tablespace",
+      "B-Tree",
+      "GIN",
+      "GiST",
+      "BRIN"
+    ],
+    "summary": "Recursos corporativos de consulta remota, otimização e indexação do PostgreSQL.",
+    "details": "dblink (ou postgres_fdw) consulta outros bancos PostgreSQL. EXPLAIN apenas estima o plano; EXPLAIN ANALYZE EXECUTA a query de verdade com tempos reais. Índices: B-Tree (padrão, = e faixas), GIN (JSONB, arrays e full-text), GiST (dados espaciais/PostGIS) e BRIN (tabelas gigantes fisicamente ordenadas).",
+    "example": "Sempre envolva EXPLAIN ANALYZE DELETE/UPDATE dentro de BEGIN ... ROLLBACK!"
+  },
+  {
+    "id": "ana-ml-llm",
+    "term": "Machine Learning, RAG e Overfitting",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "Machine Learning",
+      "supervisionado",
+      "RAG",
+      "LLM",
+      "LLMs",
+      "Overfitting",
+      "Underfitting",
+      "alucinações"
+    ],
+    "summary": "Classificação (rótulo categórico), RAG (LLMs fundamentados em fontes) e sobreajuste (overfitting).",
+    "details": "Aprendizado supervisionado usa dados rotulados (classificação = categorias; regressão = números contínuos). RAG (Retrieval-Augmented Generation) injeta trechos confiáveis no contexto do LLM reduzindo alucinações sem retreinar o modelo. Overfitting = excelente no treino, ruim em dados novos (baixa generalização). Underfitting = ruim nos dois.",
+    "example": "O NotebookLM é um exemplo prático de arquitetura baseada em RAG."
+  },
+  {
+    "id": "ana-governanca-itil",
+    "term": "COBIT 2019, ISO 38500 e ITIL 4",
+    "category": "TI — Governança e Normas",
+    "aliases": [
+      "COBIT",
+      "EDM",
+      "ISO/IEC 38500",
+      "ITIL",
+      "workaround",
+      "Cadeia de Valor de Serviço"
+    ],
+    "summary": "Governança (EDM) direciona e monitora; Gestão/ITIL entrega serviços e lida com incidentes/problemas.",
+    "details": "COBIT 2019 tem 1 domínio de Governança (EDM: Avaliar, Direcionar e Monitorar) e 4 de Gestão (APO, BAI, DSS, MEA). Na ITIL 4, Gerenciamento de Incidentes restaura o serviço o mais rápido possível (até com workaround); Gerenciamento de Problemas investiga a causa raiz para evitar recorrência.",
+    "example": "Reiniciar o servidor fora do ar = Incidente. Descobrir o vazamento de memória = Problema."
+  },
+  {
+    "id": "ana-govdigital-in94",
+    "term": "Lei do Governo Digital (14.129) e IN SGD/ME nº 94/2022",
+    "category": "TI — Governança e Normas",
+    "aliases": [
+      "Lei nº 14.129/2021",
+      "once-only",
+      "IN SGD/ME nº 94/2022",
+      "IN 94",
+      "DFD",
+      "ETP",
+      "PPSI 2.0"
+    ],
+    "summary": "14.129 consagra dados abertos e 'once-only'; IN 94 regula as 3 fases das contratações federais de TIC.",
+    "details": "Pela Lei 14.129/2021, é vedado exigir do cidadão documentos já existentes em bases oficiais (once-only). Pela IN SGD/ME nº 94/2022 (art. 9º), as 3 fases são: Planejamento da Contratação, Seleção do Fornecedor e Gestão do Contrato. A Equipe de Planejamento tem 3 papéis: Integrante Requisitante, Integrante Técnico e Integrante Administrativo (gerando DFD, ETP, TR e Mapa de Riscos).",
+    "example": "O fornecedor jamais integra a Equipe de Planejamento da Contratação!"
+  },
+  {
+    "id": "pt-subjuntivo-derivados-ter",
+    "term": "Pretérito Imperfeito do Subjuntivo",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "pretérito imperfeito do subjuntivo",
+      "mantivesse",
+      "derivados de ter",
+      "derivado do verbo"
+    ],
+    "summary": "Expressa hipótese ou condição no passado/futuro provável, com terminação característica -sse.",
+    "details": "Forma-se a partir da 3ª pessoa do plural do pretérito perfeito do indicativo (tiveram → tivesse, mantiveram → mantivesse, puseram → pusesse). Verbos derivados de ter, vir e pôr seguem rigorosamente a conjugação do primitivo.",
+    "example": "'Se a equipe mantivesse os backups...' (nunca 'mantesse')."
+  },
+  {
+    "id": "pt-adjetivo-posicao",
+    "term": "Posição do Adjetivo e Mudança de Sentido",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "anteposição do adjetivo",
+      "posição do adjetivo",
+      "grande servidor",
+      "servidor grande"
+    ],
+    "summary": "Anteposto ao substantivo, o adjetivo costuma assumir sentido figurado ou subjetivo; posposto, sentido literal.",
+    "details": "Alguns adjetivos mudam claramente de significado conforme vêm antes ou depois do substantivo: grande/pequeno, pobre/rico, novo/velho, simples, alto. Em provas, a banca cobra identificar quando essa inversão altera a semântica (não apenas a ênfase).",
+    "example": "'Grande servidor' (notável/admirável) vs. 'servidor grande' (estatura física)."
+  },
+  {
+    "id": "pt-adverbio-invariavel",
+    "term": "Advérbio (Invariável) vs. Adjetivo",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "advérbio",
+      "meio nervosa",
+      "invariável"
+    ],
+    "summary": "Advérbio modifica verbo, adjetivo ou outro advérbio e nunca varia em gênero ou número.",
+    "details": "Palavras como 'meio', 'bastante', 'muito', 'pouco' e 'caro' funcionam como advérbio (invariáveis) quando modificam adjetivo/verbo, e como adjetivo/numeral/pronome (variáveis) quando determinam um substantivo.",
+    "example": "'Ela está meio nervosa' (advérbio = um pouco) vs. 'meia hora' (numeral fracionário)."
+  },
+  {
+    "id": "pt-plural-compostos",
+    "term": "Plural dos Substantivos Compostos",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "substantivos compostos",
+      "guarda-chuva",
+      "decreto-lei",
+      "pé-de-moleque"
+    ],
+    "summary": "Classes variáveis (substantivo, adjetivo, numeral) vão ao plural; verbos e advérbios ficam invariáveis.",
+    "details": "Regra prática: verbo + substantivo → só o 2º varia (guarda-chuvas); substantivo + preposição + substantivo → só o 1º varia (pés-de-moleque); substantivo + substantivo → ambos variam (decretos-leis) ou só o 1º se o 2º especifica tipo (navios-escola).",
+    "example": "guarda-chuva → guarda-chuvas; pé-de-moleque → pés-de-moleque; decreto-lei → decretos-leis."
+  },
+  {
+    "id": "pt-pronome-reto-obliquo",
+    "term": "Pronome Reto vs. Oblíquo (Sujeito de Infinitivo)",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "pronome pessoal oblíquo",
+      "pronome oblíquo",
+      "pronome reto",
+      "oblíquo átono",
+      "para eu",
+      "para ele"
+    ],
+    "summary": "Quando o pronome exerce função de sujeito de verbo no infinitivo, usa-se pronome reto (eu, tu, ele), nunca oblíquo.",
+    "details": "Após preposição seguida de infinitivo, deve-se avaliar se o pronome é sujeito do verbo. Se houver ação a ser praticada por ele ('para eu ler', 'para ele analisar'), usa-se pronome reto; nunca 'para mim ler', 'para si ler' ou 'para lhe ler'.",
+    "example": "'Trouxe o relatório para ele ler' (correto) vs. 'para si/mim ler' (incorreto)."
+  },
+  {
+    "id": "pt-preterito-imperfeito-ind",
+    "term": "Pretérito Imperfeito do Indicativo",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "pretérito imperfeito do indicativo",
+      "pretérito imperfeito",
+      "ações simultâneas",
+      "durativas"
+    ],
+    "summary": "Indica ação contínua, habitual ou simultânea no passado, sem foco no momento exato de conclusão.",
+    "details": "Em contraste com o pretérito perfeito (ação pontual e encerrada), o imperfeito pinta o pano de fundo de uma narrativa, hábitos antigos ('estudava toda noite') ou ações paralelas no passado ('enquanto configuravam, revisavam').",
+    "example": "'Enquanto os técnicos configuravam o firewall, os analistas revisavam o código.'"
+  },
+  {
+    "id": "pt-regencia-verbal",
+    "term": "Regência Verbal (Visar, Assistir, Aspirar)",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "regência verbal",
+      "transitivo indireto",
+      "visa à",
+      "visar"
+    ],
+    "summary": "Relação de dependência entre um verbo e seus complementos, definindo se há (e qual) preposição exigida.",
+    "details": "Clássicos de banca: 'visar' (= almejar) exige 'a' (visar à meta); 'assistir' (= presenciar) exige 'a' (assistir ao filme); 'aspirar' (= desejar) exige 'a' (aspirar ao cargo); 'preferir' exige 'a' e dispensa 'do que'; 'obedecer/desobedecer' exigem 'a'.",
+    "example": "'O projeto visa à integração dos sistemas' (VTI + preposição 'a' + artigo 'a' = à)."
+  },
+  {
+    "id": "pt-virgula-sujeito-verbo",
+    "term": "Vírgula Proibida (Sujeito–Verbo–Complemento)",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "vírgula",
+      "separar o sujeito",
+      "ordem direta"
+    ],
+    "summary": "Nunca se separa sujeito de verbo, nem verbo de complemento, por apenas uma vírgula.",
+    "details": "Na ordem direta (Sujeito + Verbo + Complemento), mesmo que o sujeito seja muito longo, não cabe vírgula antes do verbo. Duas vírgulas só aparecem entre eles quando isolam um termo intercalado (aposto, adjunto deslocado, oração explicativa).",
+    "example": "Errado: 'O analista de sistemas, entregou o relatório.' Certo: sem vírgula."
+  },
+  {
+    "id": "pt-oracoes-adjetivas",
+    "term": "Oração Subordinada Adjetiva (Restritiva vs. Explicativa)",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "oração adjetiva",
+      "orações adjetivas",
+      "restritiva",
+      "explicativa"
+    ],
+    "summary": "Sem vírgulas (restritiva) delimita parte do conjunto; com vírgulas (explicativa) generaliza para todo o conjunto.",
+    "details": "Introduzidas por pronome relativo ('que', 'qual', 'cujo', 'onde'). Retirar ou colocar vírgulas não gera erro gramatical, mas muda radicalmente o sentido lógico — questão favorita do Instituto ACCESS e demais bancas federais.",
+    "example": "'Os alunos que estudaram passaram' (só esses). 'Os alunos, que estudaram, passaram' (todos estudaram e passaram)."
+  },
+  {
+    "id": "pt-concordancia-nominal",
+    "term": "Concordância Nominal (É proibido / É necessário)",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "concordância nominal",
+      "é proibida",
+      "é proibido",
+      "determinado por artigo"
+    ],
+    "summary": "Expressões como é proibido/é bom/é necessário só concordam em gênero se o substantivo vier determinado por artigo.",
+    "details": "Sem artigo determinante, a expressão fica no masculino invariável ('É proibido entrada', 'Água é bom'). Com artigo ou pronome demonstrativo/possessivo ('É proibida a entrada', 'A água é boa'), a concordância em gênero e número é obrigatória.",
+    "example": "'É proibido entrada de estranhos' vs. 'É proibida a entrada de estranhos'."
+  },
+  {
+    "id": "pt-uso-dos-porques",
+    "term": "Uso dos Porquês",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "porquê",
+      "por quê",
+      "uso dos porquês",
+      "pergunta indireta"
+    ],
+    "summary": "4 formas: porque (resposta/explicação), por que (pergunta/motivo), porquê (substantivo), por quê (fim de frase).",
+    "details": "'Por que' = 'por qual razão/pelo qual' (início/meio de pergunta direta ou indireta). 'Por quê' = fim de frase/antes de pontuação. 'Porque' = conjunção explicativa/causal ('pois'). 'Porquê' = substantivo com artigo/determinante ('o porquê', 'um porquê').",
+    "example": "'Não entendemos o porquê (subst.), porque (pois) passou. Sabe por que (razão) atrasou? Não sei por quê (fim).'"
+  },
+  {
+    "id": "pt-inferencia-extrapolacao",
+    "term": "Inferência vs. Extrapolação",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "inferência",
+      "extrapolação",
+      "acessibilidade digital"
+    ],
+    "summary": "Inferir é deduzir com apoio em pistas do texto; extrapolar é inventar ou ir além do que o texto sustenta.",
+    "details": "Em interpretação de texto, o erro mais comum é marcar alternativas verdadeiras no mundo real, mas não sustentadas pelo fragmento (extrapolação), ou que contradizem conectivos adversativos ('mas', 'porém', 'contudo') que articulam concessão/condição.",
+    "example": "'Reduz filas, mas exige acessibilidade' → não afirma que todos já têm acesso."
+  },
+  {
+    "id": "pt-semantica-mitigar",
+    "term": "Mitigar / Atenuar (Semântica e Sinônimos)",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "mitigar",
+      "atenuar",
+      "amenizar",
+      "sinônimo",
+      "antônimo"
+    ],
+    "summary": "Mitigar significa suavizar, reduzir o impacto ou tornar menos grave — sinônimo direto de atenuar e amenizar.",
+    "details": "Verbo muito frequente tanto em questões de Língua Portuguesa quanto em Governança de TI e Gestão de Riscos (mitigar riscos/vulnerabilidades). O antônimo é agravar, intensificar ou exacerbar.",
+    "example": "'Mitigar os riscos da migração' = 'atenuar os riscos da migração'."
+  },
+  {
+    "id": "pt-acento-diferencial",
+    "term": "Acento Diferencial (Tem/Têm, Vem/Vêm, Pôde/Pode)",
+    "category": "Língua Portuguesa",
+    "aliases": [
+      "acento diferencial",
+      "circunflexo",
+      "têm",
+      "vêm",
+      "pôde"
+    ],
+    "summary": "Distingue singular de plural nos verbos ter/vir (e derivados) e passado de presente em pôde/pode.",
+    "details": "Após o Novo Acordo Ortográfico, mantêm-se os acentos diferenciais em: pôde (passado) vs. pode (presente); pôr (verbo) vs. por (preposição); tem/vem (3ª sing.) vs. têm/vêm (3ª pl.). Nos derivados de ter/vir (mantém/mantêm, intervém/intervêm), o sing. leva agudo e o pl. leva circunflexo.",
+    "example": "'Ele tem/vem' (singular) vs. 'Eles têm/vêm' (plural)."
+  },
+  {
+    "id": "leg-fundamentos-objetivos-cf",
+    "term": "Fundamentos (art. 1º) vs. Objetivos (art. 3º) da CF/88",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "fundamentos da República",
+      "OBJETIVO fundamental",
+      "objetivos fundamentais",
+      "art. 1º",
+      "art. 3º",
+      "Erradicar a pobreza"
+    ],
+    "summary": "Art. 1º (SO-CI-DI-VA-PLU) são substantivos; art. 3º (CON-GA-ER-PRO) começam sempre com verbo no infinitivo.",
+    "details": "Fundamentos (art. 1º): Soberania, Cidadania, Dignidade da pessoa humana, Valores sociais do trabalho e da livre iniciativa, Pluralismo político. Objetivos (art. 3º): Construir sociedade livre/justa/solidária, Garantir desenvolvimento nacional, Erradicar pobreza/marginalização, Promover o bem de todos.",
+    "example": "Começou com verbo ('Erradicar', 'Construir', 'Garantir', 'Promover')? É objetivo do art. 3º!"
+  },
+  {
+    "id": "leg-acumulacao-cargos",
+    "term": "Acumulação Remunerada de Cargos (art. 37, XVI)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "acumulação remunerada",
+      "acumulação de cargos",
+      "compatibilidade de horários",
+      "art. 37, XVI"
+    ],
+    "summary": "Regra geral: vedada. Exceção (com compatibilidade de horários): 2 prof., 1 prof. + 1 téc./cient., ou 2 saúde.",
+    "details": "A Constituição Federal (art. 37, XVI) proíbe acumular cargos públicos remunerados, exceto nas 3 hipóteses taxativas (observado o teto constitucional e compatibilidade de horários): (a) dois de professor; (b) um de professor com outro técnico ou científico; (c) dois cargos/empregos privativos de profissionais de saúde com profissões regulamentadas.",
+    "example": "Técnico em TI + Professor (compatível) = permitido. Dois cargos de Técnico em TI = vedado."
+  },
+  {
+    "id": "leg-licitacao-fases-14133",
+    "term": "Fases da Licitação (Lei 14.133/2021, art. 17)",
+    "category": "Legislação e Adm. Pública",
+    "aliases": [
+      "art. 17 da Lei nº 14.133",
+      "fases do processo de licitação",
+      "HABILITAÇÃO",
+      "preparatória"
+    ],
+    "summary": "Na nova Lei de Licitações, julgamento vem ANTES da habilitação (inversão de fases virou regra geral).",
+    "details": "As 7 fases sequenciais do art. 17 são: I - preparatória; II - divulgação do edital; III - apresentação de propostas e lances; IV - julgamento; V - habilitação; VI - recursal; VII - homologação. A habilitação antes do julgamento exige ato motivado.",
+    "example": "Mnemônico: P-D-P-J-H-R-H (Julga primeiro, Habilita só o vencedor)."
+  },
+  {
+    "id": "tic-niveis-teste",
+    "term": "Níveis de Teste de Software (U–I–S–A)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "níveis de teste",
+      "teste de unidade",
+      "teste de integração",
+      "teste de sistema",
+      "teste de aceitação"
+    ],
+    "summary": "Sequência clássica do menor escopo ao maior: Unidade → Integração → Sistema → Aceitação.",
+    "details": "Unidade valida funções/classes isoladas (geralmente com mocks/stubs). Integração testa a comunicação entre módulos, APIs e banco de dados. Sistema verifica a aplicação completa ponta a ponta. Aceitação valida requisitos de negócio junto ao cliente ou usuário final.",
+    "example": "Testar cálculo de desconto isolado = Unidade; testar app inteiro = Sistema."
+  },
+  {
+    "id": "tic-er-cardinalidade-nn",
+    "term": "Relacionamento N:N e Tabela Associativa (DER)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "muitos-para-muitos",
+      "N:N",
+      "tabela associativa",
+      "modelo conceitual",
+      "modelo relacional lógico"
+    ],
+    "summary": "Relacionamentos N:N exigem uma nova tabela associativa contendo as chaves estrangeiras das duas entidades.",
+    "details": "No modelo relacional, uma única chave estrangeira só representa 1:1 ou 1:N. Para transformar N:N (ex.: Estudante × Disciplina), cria-se uma entidade associativa (ex.: Matrícula) com FK para cada lado — formando uma PK composta ou usando uma PK substituta.",
+    "example": "ESTUDANTE (1:N) MATRICULA (N:1) DISCIPLINA."
+  },
+  {
+    "id": "tic-java-pass-by-value",
+    "term": "Passagem de Parâmetros em Java (Pass-by-Value)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "pass-by-value",
+      "passagem de parâmetros",
+      "cópia da referência",
+      "primitivos"
+    ],
+    "summary": "Java é 100% pass-by-value: copia o valor de primitivos e copia o valor da referência de objetos.",
+    "details": "Como a referência (endereço) é copiada por valor, o método consegue alterar o estado interno (atributos) do objeto original, mas reatribuir o parâmetro local (obj = new X()) não muda a variável do chamador.",
+    "example": "'obj.setNome(\"A\")' altera o objeto original; 'obj = null' não afeta o chamador."
+  },
+  {
+    "id": "tec-perifericos-hibridos",
+    "term": "Periféricos Híbridos (Entrada e Saída)",
+    "category": "TI — Infraestrutura e Redes",
+    "aliases": [
+      "periféricos HÍBRIDOS",
+      "periférico híbrido",
+      "tela sensível ao toque",
+      "multifuncional",
+      "headset"
+    ],
+    "summary": "Dispositivos que realizam tanto entrada (input) quanto saída (output) de dados.",
+    "details": "Enquanto teclado/mouse/scanner são apenas entrada e monitor comum/impressora simples/caixa de som são apenas saída, periféricos híbridos combinam as duas funções no mesmo equipamento.",
+    "example": "Exemplos clássicos: touchscreen, impressora multifuncional, headset e modem/placa de rede."
+  },
+  {
+    "id": "tec-recursao-fatorial",
+    "term": "Recursão e Caso Base (Fatorial)",
+    "category": "TI — Desenvolvimento",
+    "aliases": [
+      "função recursiva",
+      "recursão",
+      "recursiva",
+      "fatorial",
+      "caso base"
+    ],
+    "summary": "Função que chama a si mesma até atingir o caso base que encerra as chamadas e evita stack overflow.",
+    "details": "Toda recursão exige: (1) caso base (condição de parada, ex.: n <= 1 retorna 1) e (2) passo recursivo que reduz o problema em direção ao caso base (ex.: n * f(n - 1)). Cada chamada empilha um frame na call stack.",
+    "example": "f(5) = 5 × f(4) = 5 × 4 × 3 × 2 × 1 = 120."
+  }
+]

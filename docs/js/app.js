@@ -2,6 +2,7 @@ import { loadCorpus, filterModulesByCargo, filterQuestionsByCargo, shuffle } fro
 import { defaultCardState, reviewCard, previewIntervals, isDue, isMastered } from './sm2.js';
 import { loadState, saveState, touchStreak, exportBackup, importBackup, defaultState } from './storage.js';
 import { buildSimuladoQuestions, scoreSimulado } from './simulado.js';
+import { initGlossaryPopover, renderTextWithGlossary, closeGlossaryPopover } from './glossary.js';
 
 const EXAM_DATE = new Date('2027-03-21T08:00:00-03:00');
 const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E'];
@@ -96,6 +97,7 @@ function updateChrome() {
 }
 
 function setView(view) {
+  closeGlossaryPopover();
   currentView = view;
   if (view !== 'sessao') activeSession = null;
   updateChrome();
@@ -105,6 +107,7 @@ function setView(view) {
 }
 
 function render() {
+  closeGlossaryPopover();
   const main = document.getElementById('app-main');
   main.replaceChildren();
 
@@ -360,6 +363,7 @@ function renderSession() {
   );
 
   const isCorrect = activeSession.answered && activeSession.selected === q.correct;
+  const glossaryActive = activeSession.answered;
   const cargoClass = q.cargos.length === 2 ? 'badge brand' : q.cargos[0] === 'tecnico' ? 'badge info' : 'badge warn';
 
   const card = el('article', { className: 'q-card' }, [
@@ -368,19 +372,29 @@ function renderSession() {
       el('span', { className: 'badge', textContent: AREA_LABELS[q.area] || q.area }),
       el('span', { className: 'badge', textContent: q.topic }),
       el('span', { className: 'badge', textContent: q.source }),
+      glossaryActive
+        ? el('span', { className: 'badge glossary-active-badge', textContent: '📖 Dicionário ativo (passe o mouse ou clique nos termos)' })
+        : null,
     ]),
-    el('p', { className: 'q-statement', textContent: q.statement }),
+    el('p', { className: 'q-statement' }, renderTextWithGlossary(q.statement, glossaryActive)),
     el('div', { className: 'options-list' }, OPTION_LETTERS.map((letter) => {
       let cls = 'option-btn';
-      if (activeSession.answered) {
+      if (glossaryActive) {
         if (letter === q.correct) cls += ' correct';
         else if (letter === activeSession.selected) cls += ' wrong';
         else cls += ' muted-opt';
+        // Use a non-button container after answering so inline glossary <button>s are valid HTML & clickable
+        return el('div', {
+          className: `${cls} option-revealed`,
+          'data-option': letter,
+        }, [
+          el('span', { className: 'option-letter', textContent: letter }),
+          el('span', { className: 'option-text' }, renderTextWithGlossary(q.options[letter], true)),
+        ]);
       }
       return el('button', {
         type: 'button',
         className: cls,
-        disabled: activeSession.answered,
         'data-option': letter,
         onClick: () => handleSelectOption(letter),
       }, [
@@ -441,27 +455,27 @@ function renderExplanationBox(q, isCorrect, selectedLetter) {
     el('div', { className: 'explanation-body' }, [
       el('div', { className: 'exp-section' }, [
         el('h4', { textContent: `Por que a alternativa ${q.correct} está correta` }),
-        el('p', { textContent: q.explanation.correct }),
+        el('p', {}, renderTextWithGlossary(q.explanation.correct, true)),
       ]),
       el('div', { className: 'exp-section' }, [
         el('h4', { textContent: 'Por que as demais estão incorretas' }),
         el('ul', { className: 'wrong-list' }, wrongLetters.map((l) =>
           el('li', { className: 'wrong-item' }, [
             el('strong', { textContent: `${l}) ` }),
-            q.explanation.wrong[l] || '',
+            renderTextWithGlossary(q.explanation.wrong[l] || '', true),
           ])
         )),
       ]),
       q.explanation.legalRef
         ? el('div', { className: 'callout legal' }, [
             el('strong', { textContent: 'Base / Referência: ' }),
-            q.explanation.legalRef,
+            renderTextWithGlossary(q.explanation.legalRef, true),
           ])
         : null,
       q.explanation.tip
         ? el('div', { className: 'callout tip' }, [
             el('strong', { textContent: 'Pegadinha da banca: ' }),
-            q.explanation.tip,
+            renderTextWithGlossary(q.explanation.tip, true),
           ])
         : null,
     ]),
@@ -750,8 +764,9 @@ function renderSimuladoView() {
             el('span', { className: 'badge', textContent: `Questão ${idx + 1}` }),
             el('span', { className: 'badge', textContent: AREA_LABELS[q.area] }),
             el('span', { className: 'badge', textContent: q.topic }),
+            el('span', { className: 'badge glossary-active-badge', textContent: '📖 Dicionário ativo' }),
           ]),
-          el('p', { className: 'q-statement', textContent: q.statement }),
+          el('p', { className: 'q-statement' }, renderTextWithGlossary(q.statement, true)),
           renderExplanationBox(q, ok, chosen || 'em branco'),
         ])
       );
@@ -1071,6 +1086,7 @@ async function init() {
 
   try {
     corpus = await loadCorpus();
+    initGlossaryPopover(corpus.glossary);
     updateChrome();
     render();
   } catch (err) {

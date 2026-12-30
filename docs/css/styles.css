@@ -1020,6 +1020,150 @@ dialog::backdrop {
   background: var(--surface-alt);
 }
 
+/* Interactive Glossary (active only AFTER answering) */
+.option-btn.option-revealed {
+  cursor: default;
+}
+
+.option-btn.option-revealed:hover {
+  background: var(--surface);
+  border-color: var(--border);
+}
+
+.option-btn.option-revealed.correct:hover {
+  background: var(--ok-bg);
+  border-color: var(--ok);
+}
+
+.option-btn.option-revealed.wrong:hover {
+  background: var(--err-bg);
+  border-color: var(--err);
+}
+
+.glossary-active-badge {
+  background: var(--info-bg);
+  color: var(--info);
+  border-color: transparent;
+}
+
+.glossary-term {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0 1px;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  line-height: inherit;
+  cursor: help;
+  text-decoration: underline dotted 2px var(--brand);
+  text-underline-offset: 3px;
+  border-radius: 3px;
+  transition: background-color 0.12s ease;
+}
+
+.glossary-term:hover,
+.glossary-term:focus-visible,
+.glossary-term.is-active {
+  background: var(--brand-soft);
+  color: var(--text);
+  text-decoration-style: solid;
+}
+
+.glossary-popover {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  z-index: 80;
+  max-width: min(360px, calc(100vw - 24px));
+  max-height: min(70dvh, 420px);
+  overflow-y: auto;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--brand);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.glossary-popover.is-mobile-sheet {
+  left: 12px !important;
+  right: 12px !important;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px)) !important;
+  top: auto !important;
+  width: auto !important;
+  max-width: none;
+  max-height: 60dvh;
+}
+
+.gp-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.gp-cat {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand);
+  margin-bottom: 4px;
+}
+
+.gp-title {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.gp-close {
+  min-width: 30px;
+  min-height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--muted);
+  font-size: 0.9rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.gp-close:hover {
+  color: var(--text);
+  border-color: var(--brand);
+}
+
+.gp-summary {
+  margin: 0 0 8px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.gp-details {
+  margin: 0 0 10px;
+  color: var(--muted);
+}
+
+.gp-example {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--warn-bg);
+  border-left: 3px solid var(--warn);
+  font-size: 0.82rem;
+  color: var(--text);
+}
+
 .toast {
   position: fixed;
   bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 12px);

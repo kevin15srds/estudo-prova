@@ -11,8 +11,9 @@ const DATA_FILES = [
 ];
 
 export async function loadCorpus() {
-  const [modulesRes, ...questionResponses] = await Promise.all([
+  const [modulesRes, glossaryRes, ...questionResponses] = await Promise.all([
     fetch('./data/modules.json'),
+    fetch('./data/glossary.json'),
     ...DATA_FILES.map((u) => fetch(u)),
   ]);
 
@@ -20,6 +21,7 @@ export async function loadCorpus() {
     throw new Error(`Falha ao carregar modules.json (HTTP ${modulesRes.status})`);
   }
   const modulesData = await modulesRes.json();
+  const glossary = glossaryRes.ok ? await glossaryRes.json() : [];
 
   const questions = [];
   for (let i = 0; i < questionResponses.length; i++) {
@@ -37,6 +39,7 @@ export async function loadCorpus() {
   return {
     tracks: modulesData.tracks || [],
     modules: modulesData.modules || [],
+    glossary,
     questions,
     questionMap,
   };

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ifsmg-quest-v2';
+const CACHE_NAME = 'ifsmg-quest-v3';
 
 const APP_ASSETS = [
   './',
@@ -10,8 +10,10 @@ const APP_ASSETS = [
   './js/storage.js',
   './js/data-loader.js',
   './js/simulado.js',
+  './js/glossary.js',
   './js/app.js',
   './data/modules.json',
+  './data/glossary.json',
   './data/q-portugues.json',
   './data/q-legislacao.json',
   './data/q-ti-comum.json',
